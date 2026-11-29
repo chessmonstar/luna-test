@@ -428,7 +428,9 @@ ${rest.length ? `<div class="posts">${rest.map((x) => postCard(x)).join('\n')}</
 }
 function blogPostPage(x, i) {
   const more = posts.filter((y) => y !== x).slice(0, 3);
-  const hero = x.thumb && !x.startsWithImg ? `<div class="posthero">${img(x.thumb, x.title, { sizes: '(max-width: 820px) 92vw, 760px', w: 1280, eager: true })}</div>` : '';
+  // No hero when the post itself opens with a picture (it is usually the same one, maybe as a banner).
+  const lead = x.html.includes('<img') ? x.html.split('<img')[0].replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim() : 'text';
+  const hero = x.thumb && !x.startsWithImg && lead ? `<div class="posthero">${img(x.thumb, x.title, { sizes: '(max-width: 820px) 92vw, 760px', w: 1280, eager: true })}</div>` : '';
   const meta = [x.date ? `<time datetime="${esc(x.date)}">${esc(niceDate(x.date))}</time>` : '', x.author ? esc(x.author) : '', x.words ? readTime(x.words) : ''].filter(Boolean).join('<span aria-hidden="true"> · </span>');
   const ask = `Question about the blog post "${x.title}": `;
   const body = `<article class="wrap post">
