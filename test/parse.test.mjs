@@ -1,5 +1,5 @@
 import * as cheerio from 'cheerio';
-import { parseProduct, parseCategory, parseHome, sanitize, toPath, imgKey } from '../scripts/parse.mjs';
+import { parseProduct, parseCategory, parseHome, parseBlogPost, blogDate, blogImg, sanitize, toPath, imgKey } from '../scripts/parse.mjs';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m); } };
 const prod = `<html><head><meta property="og:description" content="The trail bike">
 <meta property="product:price:amount" content="3499"><meta property="og:price:standard_amount" content="3750">
@@ -38,4 +38,24 @@ ok(c.next.includes('page=2'), 'next');
 ok(toPath('https://lunacycle.com/a/b') === '/a/b/' && toPath('https://other.com/x/') === '' && toPath('/x.html') === '/x.html', 'toPath');
 const home = parseHome(cheerio.load(`<div class="banners"><div class="banner">Black Friday is live</div></div><ul class="navPages-list"><li class="navPages-item"><a class="navPages-action" href="/e-motos/">E-Motos</a><ul><li><a class="navPage-subMenu-action" href="/talaria/">Talaria</a></li></ul></li><li class="navPages-item"><a href="/parts/">Parts</a></li></ul>`));
 console.log(JSON.stringify(home)); ok(home.nav.length === 2 && home.banner === 'Black Friday is live', 'home');
+
+// blog posts
+ok(blogDate('Sep 27th 2024') === '2024-09-27' && blogDate('Posted by Luna Cycle on Nov 26th 2026') === '2026-11-26' && blogDate('nothing') === '', 'blog dates');
+ok(blogImg('../../../product_images/uploaded_images/x.jpg', 'https://lunacycle.com/blog/a-post/') === 'https://cdn11.bigcommerce.com/s-9vkjq73s/images/stencil/1280w/uploaded_images/x.jpg', 'blog body image -> cdn 1280w');
+ok(blogImg('http://lunacycle.com/product_images/uploaded_images/y.png', 'https://lunacycle.com/blog/a/') === 'https://cdn11.bigcommerce.com/s-9vkjq73s/images/stencil/1280w/uploaded_images/y.png', 'blog http image');
+const post = `<html><head><meta property="og:title" content="OG title"></head><body><article class="blog">
+<div class="blog-post-figure"><figure class="blog-thumbnail"><a href="/blog/drop-1/"><img src="https://cdn11.bigcommerce.com/s-9vkjq73s/images/stencil/500x659/uploaded_images/drop.jpg?t=123"></a></figure></div>
+<div class="blog-post-body"><header><h1 class="blog-title"><a href="/blog/drop-1/">Pre Black Friday Sale</a></h1><p class="blog-date">Posted by Luna Cycle on Nov 23rd 2026</p></header>
+<div class="blog-post"><p>Drop 1 of 3 is live.</p><p><img src="../../../product_images/uploaded_images/rizzler.jpg" onerror="x"></p>
+<iframe src="https://www.youtube.com/embed/abcdefghijk"></iframe><iframe src="https://poll.example.com/x"></iframe>
+<p><a href="https://lunacycle.com/electro-co-rizzler/">Rizzler</a> <script>alert(1)</script></p>
+<div class="socialLinks">share</div></div></div></article></body></html>`;
+const bp = parseBlogPost(cheerio.load(post), 'https://lunacycle.com', 'https://lunacycle.com/blog/drop-1/');
+console.log(JSON.stringify(bp).slice(0, 700));
+ok(bp.title === 'Pre Black Friday Sale' && bp.date === '2026-11-23' && bp.author === 'Luna Cycle', 'blog title/date/author');
+ok(bp.thumb === 'uploaded_images/drop.jpg', 'blog thumb key: ' + bp.thumb);
+ok(bp.videos[0] === 'abcdefghijk' && bp.html.includes('[[yt:abcdefghijk]]'), 'blog video marker');
+ok(bp.html.includes('stencil/1280w/uploaded_images/rizzler.jpg') && !/onerror|script|iframe|share/.test(bp.html), 'blog body sanitized: ' + bp.html);
+ok(bp.html.includes('href="https://lunacycle.com/electro-co-rizzler/"') && bp.excerpt.startsWith('Drop 1 of 3 is live.') && bp.words >= 5 && !bp.startsWithImg, 'blog links/excerpt');
 console.log(fails ? `${fails} FAILED` : 'all parse checks pass');
+if (fails) process.exit(1);

@@ -246,3 +246,61 @@ export function sanitize(html, origin = 'https://lunacycle.com') {
   });
   return root.html().replace(/(&nbsp;| ){2,}/g, ' ').trim();
 }
+
+// ---------- blog posts ----------
+// lunacycle.com/blog/<slug>/ (Cornerstone): article.blog > .blog-post-figure (thumbnail)
+// + .blog-post-body > header (h1.blog-title, p.blog-date) + div.blog-post (the post).
+const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+const STORE_CDN = 'https://cdn11.bigcommerce.com/s-9vkjq73s/';
+
+// "Sep 27th 2024" or "Posted by Luna Cycle on Nov 26th 2026" -> "2024-09-27"
+export function blogDate(s) {
+  const m = String(s || '').match(/\b([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b/);
+  if (!m || !MONTHS[m[1].toLowerCase()]) return '';
+  return `${m[3]}-${String(MONTHS[m[1].toLowerCase()]).padStart(2, '0')}-${m[2].padStart(2, '0')}`;
+}
+
+// a post's image: made absolute (some are written "../../../product_images/..."), and the store's
+// own uploads point at the CDN's 1280-wide copy (the CDN never makes a small picture bigger)
+export function blogImg(src, pageUrl) {
+  if (!src) return '';
+  let x;
+  try { x = new URL(src.replace(/&amp;/g, '&').trim(), pageUrl); } catch { return ''; }
+  if (x.protocol === 'http:' && /(^|\.)(lunacycle\.com|bigcommerce\.com)$/.test(x.hostname)) x.protocol = 'https:';
+  const m = x.pathname.match(/\/product_images\/(uploaded_images\/.+)$/) || x.pathname.match(/\/images\/stencil\/[^/]+\/(uploaded_images\/.+)$/);
+  if (m && /(^|\.)(lunacycle\.com|bigcommerce\.com)$/.test(x.hostname)) return `${STORE_CDN}images/stencil/1280w/${m[1]}`;
+  return x.href;
+}
+
+export function parseBlogPost($, origin, pageUrl) {
+  const art = $('article.blog').first();
+  const root = art.length ? art : $('body');
+  const title = clean(root.find('.blog-title').first().text()) || clean($('meta[property="og:title"]').attr('content')) || clean($('h1').first().text());
+  const dateText = clean(root.find('.blog-date').first().text());
+  const author = (dateText.match(/Posted by\s+(.+?)\s+on\s+[A-Z]/i) || [])[1] || '';
+  const th = root.find('.blog-post-figure img, .blog-thumbnail img').first();
+  const thumbSrc = (th.attr('data-src') || th.attr('src') || '').replace(/&amp;/g, '&');
+  const thumb = /\/images\/stencil\//.test(thumbSrc) ? imgKey(thumbSrc.replace(/\?.*$/, '')) : (blogImg(thumbSrc, pageUrl) ? 'abs:' + blogImg(thumbSrc, pageUrl) : '');
+  let body = root.find('.blog-post').first();
+  if (!body.length) body = root;
+  body.find('.socialLinks, .blog-tags, .tags, script, style, noscript').remove();
+  // YouTube embeds become a marker in place; the builder turns it into the play button
+  const videos = [];
+  body.find('iframe').each((_, f) => {
+    const src = $(f).attr('src') || $(f).attr('data-src') || '';
+    const m = src.match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/);
+    if (m) { videos.push(m[1]); $(f).replaceWith(`<p>[[yt:${m[1]}]]</p>`); }
+  });
+  body.find('img').each((_, im) => {
+    const s = blogImg($(im).attr('data-src') || $(im).attr('src'), pageUrl);
+    if (s) $(im).attr('src', s); else $(im).remove();
+  });
+  const text = clean(body.text().replace(/\[\[yt:[\w-]+\]\]/g, ' '));
+  const words = text ? text.split(' ').length : 0;
+  let excerpt = text.slice(0, 220);
+  if (text.length > 220) excerpt = excerpt.replace(/\s+\S*$/, '') + '…';
+  const html = sanitize(body.html() || '', origin);
+  const first = cheerio.load(`<div id="f">${html}</div>`, null, false)('#f').children().first();
+  const startsWithImg = first.is('img') || (first.find('img').length > 0 && !clean(first.text()));
+  return { title, date: blogDate(dateText), author, thumb, html, excerpt, words, videos, startsWithImg };
+}

@@ -52,7 +52,12 @@ const products = cat.products.map((p) => ({ ...p, imgs: p.imgs && p.imgs.length 
 const byPath = new Map(products.map((p) => [p.path, p]));
 const cats = (cat.categories || []).filter((c) => c.path && c.name);
 const catByPath = new Map(cats.map((c) => [c.path, c]));
-const ourPath = (path) => byPath.has(path) || catByPath.has(path) || path === '/brands/';
+// the blog (data/blog.json, copied by scripts/fetch-blog.mjs); the site builds without it
+const BLOG_FILE = process.env.BLOG || 'data/blog.json';
+const blog = existsSync(BLOG_FILE) ? JSON.parse(await readFile(BLOG_FILE, 'utf8')) : null;
+const posts = (blog?.posts || []).filter((x) => x.path && x.title && x.html && !byPath.has(x.path) && !catByPath.has(x.path));
+const postByPath = new Map(posts.map((x) => [x.path, x]));
+const ourPath = (path) => byPath.has(path) || catByPath.has(path) || path === '/brands/' || postByPath.has(path) || (posts.length > 0 && path === '/blog/');
 
 // ---------- brands ----------
 // brand pages are the test site's own (lunacycle.com/brands/ lists BigCommerce's brand pages)
@@ -111,8 +116,9 @@ const navItems = (() => {
   // shop links only: the store's menu also holds policy, forum, blog and support links
   const nav = (cat.nav || []).filter((n) => n.name && !/^(home|shop all)$/i.test(n.name)
     && !/privacy|terms|forum|blog|support|contact|about|faq|warranty|shipping|return/i.test(n.name)).slice(0, 7);
-  if (nav.length) return nav.map((n) => ({ name: n.name, href: /^brands?$/i.test(n.name.trim()) ? u('/brands/') : link(n.href), sale: /sale|black friday|deal/i.test(n.name) }));
-  return cats.filter((c) => !c.parent).slice(0, 7).map((c) => ({ name: c.name, href: u(c.path) }));
+  const blogLink = posts.length ? [{ name: 'Blog', href: u('/blog/'), blog: true }] : [];
+  if (nav.length) return [...nav.map((n) => ({ name: n.name, href: /^brands?$/i.test(n.name.trim()) ? u('/brands/') : link(n.href), sale: /sale|black friday|deal/i.test(n.name) })), ...blogLink];
+  return [...cats.filter((c) => !c.parent).slice(0, 7).map((c) => ({ name: c.name, href: u(c.path) })), ...blogLink];
 })();
 
 function shell({ title, desc = '', canonical = '/', page = 'page', body, crumbs = null, head = '', tail = '' }) {
@@ -152,8 +158,8 @@ ${body}
 <footer class="site">
 <div class="wrap foot">
 <div><div class="logo">LUNA CYCLE</div><p>1475 E El Segundo Blvd, El Segundo, CA<br>Phone 866-655-LUNA (866-655-5862)</p></div>
-<div><h2>Shop</h2>${navItems.slice(0, 6).map((n) => `<a href="${esc(n.href)}">${esc(n.name)}</a>`).join('')}</div>
-<div><h2>Help</h2><a href="${ORIGIN}/support/" data-chat-href="${u('/support/')}">Support</a><a href="${PARTS_URL}">Part Finder</a><a href="${ORIGIN}/financing">Financing</a><a href="${ORIGIN}/cart.php">Cart</a></div>
+<div><h2>Shop</h2>${navItems.filter((n) => !n.blog).slice(0, 6).map((n) => `<a href="${esc(n.href)}">${esc(n.name)}</a>`).join('')}</div>
+<div><h2>Help</h2><a href="${ORIGIN}/support/" data-chat-href="${u('/support/')}">Support</a><a href="${PARTS_URL}">Part Finder</a><a href="${ORIGIN}/financing">Financing</a>${posts.length ? `<a href="${u('/blog/')}">Blog</a>` : ''}<a href="${ORIGIN}/cart.php">Cart</a></div>
 <div><h2>About this test site</h2><p>A faster copy of lunacycle.com, made to try a new design. It is not indexed by search engines. Prices, photos and stock are copied from lunacycle.com once a day, so they can be up to a day old. Orders are placed on lunacycle.com.</p></div>
 </div>
 </footer>
@@ -329,6 +335,7 @@ ${brands.length ? `<section class="wrap brands"><span class="label">Shop by bran
 <div class="btns"><a class="btn primary" href="${u('/xxx-oem-parts/')}">XXX parts on the drawings</a><a class="btn ghost" href="${u('/bafang-parts/')}">BBSHD and BBS02 parts</a><a class="btn ghost" href="${PARTS_URL}">Ask the Part Finder</a></div>
 </div></section>
 ${sale.length ? `<section class="wrap sec"><div class="sechead"><h2>On sale</h2></div>${grid(sale)}</section>` : ''}
+${posts.length >= 3 ? `<section class="wrap sec"><div class="sechead"><h2>From the blog</h2><a href="${u('/blog/')}">All posts →</a></div><div class="posts">${posts.slice(0, 3).map((x) => postCard(x)).join('\n')}</div></section>` : ''}
 ${tops.length ? `<section class="wrap sec"><div class="sechead"><h2>Shop by category</h2></div><div class="tiles">${tops.map((c) => { const p = c.items.find((x) => x.imgs.length); return `<a class="tile" href="${u(c.path)}"><div class="timg">${p ? img(p.imgs[0], '', { sizes: '200px', w: 320 }) : ''}</div><span class="tname">${esc(c.name)}</span><span class="muted">${c.items.length} products</span></a>`; }).join('')}</div></section>` : ''}`;
   return shell({ title: 'Electric dirt bikes, e-motos and parts', desc: 'Talaria, ERide and Luna e-motos, ebikes and parts.', canonical: '/', page: 'home', body });
 }
@@ -390,6 +397,54 @@ ${card(icon.wrench, 'Find a part', 'Pick the part off the factory drawing for th
   return shell({ title: 'Support', desc: 'Chat, call, email or visit Luna Cycle Support.', canonical: '/support/', page: 'support', body, crumbs: [['Support', '']] });
 }
 
+// ---------- blog ----------
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const niceDate = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ''); return m ? `${MON[+m[2] - 1]} ${+m[3]}, ${m[1]}` : ''; };
+const readTime = (w) => `${Math.max(1, Math.round((w || 0) / 220))} min read`;
+function postCard(x, { big = false, eager = false } = {}) {
+  const thumb = x.thumb ? img(x.thumb, '', { sizes: big ? '(max-width: 900px) 92vw, 640px' : '(max-width: 640px) 92vw, (max-width: 1000px) 45vw, 400px', w: big ? 960 : 640, eager, cls: 'pimgi' }) : `<span class="pimgnone" aria-hidden="true">LUNA CYCLE</span>`;
+  const H = big ? 'h2' : 'h3';
+  return `<a class="pcard${big ? ' big' : ''}" href="${u(x.path)}">
+<div class="pimg">${thumb}</div>
+<div class="pbody">${x.date ? `<time datetime="${esc(x.date)}">${esc(niceDate(x.date))}</time>` : ''}<${H}>${esc(x.title)}</${H}>${x.excerpt ? `<p>${esc(x.excerpt)}</p>` : ''}<span class="more">Read the post${arrow}</span></div>
+</a>`;
+}
+function postBody(x) {
+  let html = rewriteLinks(x.html);
+  html = html.replace(/<p>\s*\[\[yt:([\w-]{11})\]\]\s*<\/p>|\[\[yt:([\w-]{11})\]\]/g, (_, a, b) => {
+    const v = a || b;
+    return `<button type="button" class="video" data-yt="${esc(v)}" aria-label="Play video"><img src="https://i.ytimg.com/vi/${esc(v)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">${icon.play}</button>`;
+  });
+  return html;
+}
+function blogIndexPage() {
+  const [first, ...rest] = posts;
+  const body = `<div class="wrap blog">
+<div class="bloghead"><span class="eyebrow">From the shop in El Segundo</span><h1>The Luna Cycle blog</h1><p class="muted">New bikes, sales, how-tos and news. ${posts.length} posts.</p></div>
+${first ? postCard(first, { big: true, eager: true }) : ''}
+${rest.length ? `<div class="posts">${rest.map((x) => postCard(x)).join('\n')}</div>` : ''}
+</div>`;
+  return shell({ title: 'Blog', desc: 'The Luna Cycle blog: new bikes, sales, how-tos and news from the shop in El Segundo, California.', canonical: '/blog/', page: 'blog', body, crumbs: [['Blog', '']] });
+}
+function blogPostPage(x, i) {
+  const more = posts.filter((y) => y !== x).slice(0, 3);
+  const hero = x.thumb && !x.startsWithImg ? `<div class="posthero">${img(x.thumb, x.title, { sizes: '(max-width: 820px) 92vw, 760px', w: 1280, eager: true })}</div>` : '';
+  const meta = [x.date ? `<time datetime="${esc(x.date)}">${esc(niceDate(x.date))}</time>` : '', x.author ? esc(x.author) : '', x.words ? readTime(x.words) : ''].filter(Boolean).join('<span aria-hidden="true"> · </span>');
+  const ask = `Question about the blog post "${x.title}": `;
+  const body = `<article class="wrap post">
+<header class="posthead"><a class="eyebrow" href="${u('/blog/')}">Blog</a><h1>${esc(x.title)}</h1>${meta ? `<p class="meta">${meta}</p>` : ''}</header>
+${hero}
+<div class="rich postbody">${postBody(x)}</div>
+<aside class="postask" aria-label="Questions about this post">
+<div><span class="askbrand">Luna Support</span><h2>Questions about this post?</h2><p>Ask about a bike, a part or a sale. The chat answers in seconds, any time.</p></div>
+<div class="btns"><a class="btn primary" href="${ORIGIN}/support/" data-chat-ask="${esc(ask)}">${icon.chat}Ask Luna Support</a><a class="btn ghost" href="${ORIGIN}${x.path}">Read it on lunacycle.com</a></div>
+</aside>
+</article>
+${more.length ? `<section class="wrap rel"><div class="sechead"><h2>More from the blog</h2><a href="${u('/blog/')}">All posts →</a></div><div class="posts">${more.map((y) => postCard(y)).join('\n')}</div></section>` : ''}
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: x.title, datePublished: x.date || undefined, author: x.author ? { '@type': 'Organization', name: x.author } : undefined, image: x.thumb ? imgSrc(x.thumb, 1280) : undefined, url: ORIGIN + x.path }).replace(/</g, '\\u003c')}</script>`;
+  return shell({ title: x.title, desc: x.excerpt, canonical: x.path, page: 'post', body, crumbs: [['Blog', u('/blog/')], [x.title, '']] });
+}
+
 // ---------- parts pages (the store's own apps) ----------
 const PARTS = [
   { path: '/xxx-oem-parts/', store: 'xxx', chunks: ['talaria-xxx'] },
@@ -445,6 +500,8 @@ for (const p of products) { if (!p.path || catByPath.has(p.path) || special.has(
 await write('/search/', searchPage());
 if (!catByPath.has('/support/')) await write('/support/', supportPage());
 await write('/brands/', brandsPage());
+let nPosts = 0;
+if (posts.length) { await write('/blog/', blogIndexPage()); for (const x of posts) { await write(x.path, blogPostPage(x)); nPosts++; } }
 for (const b of brandList) if (!byPath.has(b.path) && !catByPath.has(b.path)) await write(b.path, brandPage(b));
 // the parts pages: the store's own apps, with a store file to answer them
 let nParts = 0;
@@ -470,5 +527,5 @@ await writeFile(`${OUT}/404.html`, notFound());
 await writeFile(`${OUT}/search.json`, JSON.stringify(products.filter((p) => p.path && p.name).map((p) => [p.path, p.name, p.brand || '', p.price ?? null, p.imgs[0] || '', p.avail || '?', p.sku || '', p.was || null])));
 await writeFile(`${OUT}/robots.txt`, 'User-agent: *\nDisallow: /\n');
 await writeFile(`${OUT}/.nojekyll`, '');
-await writeFile(`${OUT}/build.json`, JSON.stringify({ builtAt: new Date().toISOString(), fetchedAt: cat.fetchedAt, base: BASE, categories: nCat, products: nProd }, null, 1));
-console.log(`built ${OUT}/: home, ${nCat} categories, ${nProd} products, search, ${nParts} parts pages (base ${BASE})`);
+await writeFile(`${OUT}/build.json`, JSON.stringify({ builtAt: new Date().toISOString(), fetchedAt: cat.fetchedAt, base: BASE, categories: nCat, products: nProd, posts: nPosts }, null, 1));
+console.log(`built ${OUT}/: home, ${nCat} categories, ${nProd} products, search, ${nParts} parts pages, ${nPosts} blog posts (base ${BASE})`);
