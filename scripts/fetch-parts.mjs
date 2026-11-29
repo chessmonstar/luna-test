@@ -42,12 +42,17 @@ async function main() {
     if (!html) { console.log('no page ' + p); continue; }
     const m = html.match(/https:\/\/cdn11\.bigcommerce\.com\/s-[a-z0-9]+\/stencil\/[^/"']+\/e\/[^/"']+\//);
     if (m && !base) base = m[0];
-    await writeFile(`data/parts/raw/page${p.replace(/\//g, '_')}html`, strip(html));
+    await writeFile(`data/parts/raw/page${p.replace(/\//g, '_').replace(/_$/, '')}.html`, strip(html));
     console.log('page ' + p + ' ' + html.length);
   }
   if (!base) throw new Error('theme folder not found in the parts pages');
   console.log('theme ' + base);
-  for (const c of CHUNKS) {
+  // Every theme script chunk the main bundle can load: the parts data is split
+  // across named and numbered chunks.
+  const main = await get(base + 'dist/theme-bundle.main.js');
+  const ids = new Set(CHUNKS);
+  if (main) for (const m of main.matchAll(/\.e\((\d+)\)/g)) ids.add(m[1]);
+  for (const c of ids) {
     const js = await get(base + 'dist/theme-bundle.chunk.' + c + '.js');
     if (!js) { console.log('no chunk ' + c); continue; }
     await writeFile(`data/parts/raw/chunk.${c}.js`, js.replace(/eyJ[\w-]{10,}\.[\w-]{10,}\.[\w-]{10,}/g, '[token removed]'));
