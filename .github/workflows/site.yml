@@ -56,6 +56,11 @@ jobs:
           fi
           node scripts/fetch.mjs
 
+      - name: Copy the parts pages (XXX drawings, Bafang parts)
+        id: parts
+        continue-on-error: true
+        run: node scripts/fetch-parts.mjs
+
       - name: Say so if the copy failed
         if: steps.copy.outcome == 'failure'
         run: echo "::warning::Copying lunacycle.com failed. The site was built from the last good copy (if there is one)."
