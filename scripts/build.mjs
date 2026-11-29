@@ -5,12 +5,14 @@ import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import * as cheerio from 'cheerio';
 import { sanitize } from './parse.mjs';
+import { partsCss, partsBody, partsStore, entryModule } from './parts.mjs';
 
 const BASE = ('/' + (process.env.BASE_PATH || '/').replace(/^\/+|\/+$/g, '') + '/').replace(/\/+/g, '/');
 const OUT = process.env.OUT || 'dist';
 const ORIGIN = 'https://lunacycle.com';
 const CDN = process.env.CDN_BASE || 'https://cdn11.bigcommerce.com/s-9vkjq73s/images/stencil/';
-const PARTS_URL = 'https://luna-support-agent-608505638051.us-central1.run.app/parts';
+const PARTS_URL = 'https://help.lunacycle.com/parts';
+const RAW = 'data/parts/raw';
 const CATALOG = process.env.CATALOG || 'data/catalog.json';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -93,7 +95,7 @@ const navItems = (() => {
   return cats.filter((c) => !c.parent).slice(0, 7).map((c) => ({ name: c.name, href: u(c.path) }));
 })();
 
-function shell({ title, desc = '', canonical = '/', page = 'page', body, crumbs = null }) {
+function shell({ title, desc = '', canonical = '/', page = 'page', body, crumbs = null, head = '', tail = '' }) {
   const bc = crumbs ? `<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="${u('/')}">Home</a>${crumbs.map(([n, h], i) => `<span aria-hidden="true">/</span>${h && i < crumbs.length - 1 ? `<a href="${esc(h)}">${esc(n)}</a>` : `<span aria-current="page">${esc(n)}</span>`}`).join('')}</nav>` : '';
   return `<!doctype html>
 <html lang="en">
@@ -107,14 +109,14 @@ ${desc ? `<meta name="description" content="${esc(desc.slice(0, 160))}">` : ''}
 <link rel="preload" href="${u('/fonts/inter-latin-400-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${u('/fonts/manrope-latin-800-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://cdn11.bigcommerce.com">
-<link rel="stylesheet" href="${u('/site.css')}?v=${VERSION}">
+<link rel="stylesheet" href="${u('/site.css')}?v=${VERSION}">${head}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E1116'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='800' font-size='16' text-anchor='middle' fill='%23fff'%3EL%3C/text%3E%3C/svg%3E">
 </head>
 <body data-page="${page}" data-base="${BASE}" data-origin="${ORIGIN}" data-cdn="${CDN}">
 <a class="skip" href="#main">Skip to content</a>
 <div class="testbar">Test site for Luna Cycle. Prices and stock copied from lunacycle.com ${esc(fetchedText)}. Checkout happens on <a href="${ORIGIN}/">lunacycle.com</a>.</div>
 ${cat.banner ? `<div class="promo">${esc(cat.banner)}</div>` : ''}
-<header class="site">
+<header class="site header">
 <div class="wrap head">
 <button class="iconbtn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">${icon.menu}</button>
 <a class="logo" href="${u('/')}">LUNA CYCLE</a>
@@ -135,7 +137,7 @@ ${body}
 <div><h2>About this test site</h2><p>A faster copy of lunacycle.com, made to try a new design. It is not indexed by search engines. Prices, photos and stock are copied from lunacycle.com once a day, so they can be up to a day old. Orders are placed on lunacycle.com.</p></div>
 </div>
 </footer>
-<script src="${u('/site.js')}?v=${VERSION}" defer></script>
+<script src="${u('/site.js')}?v=${VERSION}" defer></script>${tail}
 </body>
 </html>`;
 }
@@ -243,7 +245,8 @@ function categoryPage(c) {
   const crumbs = chain(c); crumbs[crumbs.length - 1] = [c.name, ''];
   const items = c.items.length ? c.items : c.all;
   const kids = c.kids.length ? `<div class="chips" aria-label="Sections">${c.kids.map((k) => `<a class="chip" href="${u(k.path)}">${esc(k.name)}<span class="n">${k.all.length}</span></a>`).join('')}</div>` : '';
-  const xxx = /xxx/i.test(c.name) || /talaria/i.test(c.name) ? `<a class="finderband" href="${u('/xxx-pro-parts/')}"><strong>Talaria XXX Pro?</strong> Find your part on the factory drawings →</a>` : '';
+  const xxx = c.path !== '/xxx-oem-parts/' && (/xxx/i.test(c.name) || /talaria/i.test(c.name)) ? `<a class="finderband" href="${u('/xxx-oem-parts/')}"><strong>Talaria XXX, XXX Pro or Mini?</strong> Find your part on the factory drawings →</a>`
+    : /bafang|bbshd|bbs02/i.test(c.name) && !partsPaths.has(c.path) ? `<a class="finderband" href="${u('/bafang-parts/')}"><strong>Bafang BBSHD or BBS02?</strong> Find your part on the motor drawings →</a>` : '';
   const body = `<div class="wrap cat">
 <div class="cathead"><h1>${esc(c.name)}</h1><span class="muted" id="count">${items.length} ${items.length === 1 ? 'product' : 'products'}</span></div>
 ${kids}${xxx}
@@ -275,8 +278,8 @@ function homePage() {
 ${brands.length ? `<section class="wrap brands"><span class="label">Shop by brand</span>${brands.map((b) => `<a class="chip" href="${esc(brandHref(b))}">${esc(b)}</a>`).join('')}</section>` : ''}
 <section id="bikes" class="wrap sec"><div class="sechead"><h2>Shop bikes</h2></div>${grid(showBikes)}</section>
 <section class="band"><div class="wrap partsband">
-<div><h2>Find parts that fit your bike</h2><p>Talaria XXX Pro owners: tap where it broke on the bike and pick the part off Talaria's own factory drawing.</p></div>
-<div class="btns"><a class="btn primary" href="${u('/xxx-pro-parts/')}">XXX Pro parts on the drawings</a>${talariaParts ? `<a class="btn ghost" href="${u(talariaParts.path)}">All ${esc(talariaParts.name)}</a>` : ''}<a class="btn ghost" href="${PARTS_URL}">Ask the Part Finder</a></div>
+<div><h2>Find parts that fit your bike</h2><p>Talaria XXX, XXX Pro and Mini owners: tap where it broke and pick the part off Talaria's own factory drawing. Bafang BBSHD and BBS02 motors have their own parts drawings.</p></div>
+<div class="btns"><a class="btn primary" href="${u('/xxx-oem-parts/')}">XXX parts on the drawings</a><a class="btn ghost" href="${u('/bafang-parts/')}">BBSHD and BBS02 parts</a><a class="btn ghost" href="${PARTS_URL}">Ask the Part Finder</a></div>
 </div></section>
 ${sale.length ? `<section class="wrap sec"><div class="sechead"><h2>On sale</h2></div>${grid(sale)}</section>` : ''}
 ${tops.length ? `<section class="wrap sec"><div class="sechead"><h2>Shop by category</h2></div><div class="tiles">${tops.map((c) => { const p = c.items.find((x) => x.imgs.length); return `<a class="tile" href="${u(c.path)}"><div class="timg">${p ? img(p.imgs[0], '', { sizes: '200px', w: 320 }) : ''}</div><span class="tname">${esc(c.name)}</span><span class="muted">${c.items.length} products</span></a>`; }).join('')}</div></section>` : ''}`;
@@ -291,37 +294,38 @@ function searchPage() {
   return shell({ title: 'Search', canonical: '/search.php', page: 'search', body });
 }
 
-async function xxxPage() {
-  const data = JSON.parse(await readFile('src/xxx/xxx-pro.json', 'utf8'));
-  const shop = {};
-  for (const dg of Object.values(data.dg)) for (const pt of dg.parts) for (const s of [pt.s, pt.u]) {
-    if (!s || shop[s]) continue;
-    const p = byPath.get('/' + s + '/');
-    shop[s] = p ? { n: p.name, p: p.price, w: p.was, a: p.avail, u: u(p.path), i: p.imgs[0] ? imgSrc(p.imgs[0], 320) : '', c: p.id && p.avail !== 'out' && !p.opts.some((o) => o.req) && !p.otherOpts && !p.partial ? cartUrl(p) : '' } : { u: ORIGIN + '/' + s + '/' };
-  }
-  const bikeSvg = await readFile('src/xxx/bike.svg', 'utf8');
-  const nParts = Object.values(data.dg).reduce((n, d) => n + d.parts.length, 0);
-  const talariaParts = cats.find((c) => /talaria/i.test(c.name) && /part/i.test(c.name));
-  const crumbs = [...(talariaParts ? chain(talariaParts) : [['Parts', '']]), ['XXX Pro parts', '']];
-  const all = Object.entries(data.dg).map(([k, d]) => `<details><summary>${esc(d.t)} <span class="muted">(${d.parts.length} parts)</span></summary><table class="ptable"><thead><tr><th>No.</th><th>Part</th><th>Part number</th><th>At Luna</th></tr></thead><tbody>${d.parts.map((pt) => { const s = pt.s && shop[pt.s]; return `<tr><td>${esc(pt.p)}</td><td>${esc(pt.n)}</td><td class="mono">${esc(pt.pn)}</td><td>${s ? `<a href="${esc(s.u)}">${s.p ? money(s.p) : 'View'}</a>` : '<span class="muted">Not sold</span>'}</td></tr>`; }).join('')}</tbody></table></details>`).join('');
-  const body = `<div class="wrap xxx">
-<div class="cathead"><h1>Talaria XXX Pro parts</h1><span class="muted">${Object.keys(data.dg).length} factory drawings · ${nParts} parts</span></div>
-<section class="finder" aria-label="Find your part">
-<div class="bikebox">
-<div class="ftext"><span class="eyebrow">Part Finder</span><h2>Tap where it broke</h2><p>Pick the spot on your bike to open its factory drawing. Then tap a number on the drawing to see the part, the price and whether it's in stock.</p></div>
-<div class="bike" id="bike">${bikeSvg}${data.areas.map((a) => `<button type="button" class="spot" data-area="${esc(a.k)}" style="left:${a.x}%;top:${a.y}%" aria-pressed="false"><span class="sdot" aria-hidden="true"></span><span class="slabel">${esc(a.label)}</span></button>`).join('')}</div>
-</div>
-<aside class="askbox"><h2>Can't tell which part it is?</h2><p>Luna Support can look at a photo and find it for you.</p><a class="btn primary" id="asklink" href="${PARTS_URL}?bike=pro">Show and tell in the Part Finder</a></aside>
-</section>
-<section class="drawing" id="drawing" aria-label="Parts drawing" hidden>
-<div class="dhead"><div><h2 id="dtitle"></h2><p class="muted">Tap a number on the drawing, or pick the part from the list.</p></div><div class="tabs" id="tabs" role="tablist"></div></div>
-<div class="dgrid"><figure class="dfig" id="dfig"><img id="dimg" alt="" width="800" height="800"><div id="hots"></div></figure>
-<div class="dside"><div id="pick" class="pick" aria-live="polite"><p class="muted">Pick a number to see the part.</p></div><div class="plist" id="plist"></div></div></div>
-</section>
-<section class="allparts"><h2>Every XXX Pro part, by drawing</h2>${all}</section>
-</div>
-<script type="application/json" id="xxx-data">${JSON.stringify({ areas: data.areas, dg: data.dg, shop, img: u('/xxx/'), parts: PARTS_URL }).replace(/</g, '\\u003c')}</script>`;
-  return shell({ title: 'Talaria XXX Pro parts with factory drawings', desc: 'Every Talaria XXX Pro part on Talaria\'s factory drawings, with Luna Cycle prices and stock.', canonical: '/talaria-parts/', page: 'xxx', body, crumbs });
+// ---------- parts pages (the store's own apps) ----------
+const PARTS = [
+  { path: '/xxx-oem-parts/', store: 'xxx', chunks: ['talaria-xxx'] },
+  { path: '/bafang-parts/', store: 'bafang', chunks: ['75', 'bafang-parts'] },
+  { path: '/bbshd-parts/', store: 'bafang', chunks: ['75', 'bafang-parts'] },
+  { path: '/bbs02-parts/', store: 'bafang', chunks: ['75', 'bafang-parts'] },
+].filter((x) => existsSync(`${RAW}/page${x.path.replace(/\//g, '_').replace(/_$/, '')}.html`) && x.chunks.every((c) => existsSync(`${RAW}/chunk.${c}.js`)));
+const partsPaths = new Set(PARTS.map((x) => x.path));
+const STORES = {
+  xxx: { listings: ['/xxx-oem-parts/', '/upgrade-parts/'], apps: [{ chunk: 'talaria-xxx' }] },
+  bafang: { listings: ['/bbshd-parts/', '/bbs02-parts/', '/accs/', '/displays/', '/cables/', '/install-tools/', '/bbsxx-parts/', '/ultra-parts/', '/bafangparts/', '/bafang-parts/'], apps: [{ chunk: '75', listing: '/bafang-parts/' }] },
+};
+const PARTS_FONTS = 'https://fonts.googleapis.com/css?family=Montserrat:700,500%7CInter:400%7CBarlow+Condensed:700&display=swap';
+
+async function partsPage(x) {
+  const raw = await readFile(`${RAW}/page${x.path.replace(/\//g, '_').replace(/_$/, '')}.html`, 'utf8');
+  const got = partsBody(raw, link);
+  if (!got) return null;
+  const c = catByPath.get(x.path);
+  const crumbs = c ? chain(c) : [];
+  if (crumbs.length) crumbs[crumbs.length - 1] = [crumbs[crumbs.length - 1][0], ''];
+  const runs = [];
+  for (const ch of x.chunks) runs.push({ ch, entry: entryModule(await readFile(`${RAW}/chunk.${ch}.js`, 'utf8')) });
+  const cfg = { base: BASE, origin: ORIGIN, cdn: CDN, store: `${u('/lpx/' + x.store + '.json')}?v=${VERSION}`, run: runs.slice(-1).map((r) => r.entry).filter((n) => n !== null) };
+  const head = `\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="${PARTS_FONTS}">\n<link rel="stylesheet" href="${u('/lpx/parts.css')}?v=${VERSION}">`;
+  const tail = `\n<script>window.LUNA_PARTS=${JSON.stringify(cfg).replace(/</g, '\\u003c')};</script>\n<script src="${u('/lpx/parts-shim.js')}?v=${VERSION}" defer></script>`
+    + runs.map((r) => `\n<script src="${u('/lpx/chunk.' + r.ch + '.js')}?v=${VERSION}" defer></script>`).join('');
+  const title = (got.title || (c && c.name) || 'Parts').replace(/\s*[-|]\s*Luna Cycle.*$/i, '').trim();
+  return shell({ title, desc: got.desc, canonical: x.path, page: 'parts', body: `<div class="partswrap">${got.html}</div>`, crumbs: crumbs.length ? crumbs : null, head, tail });
+}
+function redirectPage(to, title) {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>${esc(title)}</title><meta http-equiv="refresh" content="0; url=${esc(to)}"><link rel="canonical" href="${esc(to)}"></head><body><p><a href="${esc(to)}">${esc(title)}</a></p><script>location.replace(${JSON.stringify(to)}+location.hash)</script></body></html>`;
 }
 
 function notFound() {
@@ -333,20 +337,38 @@ const VERSION = (cat.fetchedAt || '').replace(/\D/g, '').slice(0, 12) || String(
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
 await cp('src/fonts', `${OUT}/fonts`, { recursive: true });
-await mkdir(`${OUT}/xxx`, { recursive: true });
-for (let i = 1; i <= 22; i++) { const f = `src/xxx/pro-${String(i).padStart(2, '0')}.jpg`; if (existsSync(f)) await cp(f, `${OUT}/xxx/pro-${String(i).padStart(2, '0')}.jpg`); }
 await cp('src/site.css', `${OUT}/site.css`);
 await cp('src/site.js', `${OUT}/site.js`);
 
 await write('/', homePage());
 let nCat = 0, nProd = 0;
-for (const c of cats) { if (c.path === '/' || c.path === '/search/' || c.path === '/xxx-pro-parts/') continue; await write(c.path, categoryPage(c)); nCat++; }
-for (const p of products) { if (!p.path || p.path === '/' || catByPath.has(p.path) || p.path === '/search/' || p.path === '/xxx-pro-parts/') continue; await write(p.path, productPage(p)); nProd++; }
+const special = new Set(['/', '/search/', '/xxx-pro-parts/', ...partsPaths]);
+for (const c of cats) { if (special.has(c.path)) continue; await write(c.path, categoryPage(c)); nCat++; }
+for (const p of products) { if (!p.path || catByPath.has(p.path) || special.has(p.path)) continue; await write(p.path, productPage(p)); nProd++; }
 await write('/search/', searchPage());
-await write('/xxx-pro-parts/', await xxxPage());
+// the parts pages: the store's own apps, with a store file to answer them
+let nParts = 0;
+if (PARTS.length) {
+  await mkdir(`${OUT}/lpx`, { recursive: true });
+  const used = new Set(PARTS.flatMap((x) => x.chunks));
+  for (const ch of used) await cp(`${RAW}/chunk.${ch}.js`, `${OUT}/lpx/chunk.${ch}.js`);
+  await cp('src/parts-shim.js', `${OUT}/lpx/parts-shim.js`);
+  const themeBase = existsSync(`${RAW}/theme.txt`) ? (await readFile(`${RAW}/theme.txt`, 'utf8')).trim().split(/\s+/)[0] + 'css/theme.css' : '';
+  if (existsSync(`${RAW}/theme.css`)) await writeFile(`${OUT}/lpx/parts.css`, partsCss(await readFile(`${RAW}/theme.css`, 'utf8'), themeBase));
+  const pages = [...cats.map((c) => c.path), ...partsPaths];
+  for (const name of new Set(PARTS.map((x) => x.store))) {
+    const st = STORES[name];
+    const apps = [];
+    for (const a of st.apps) apps.push({ src: await readFile(`${RAW}/chunk.${a.chunk}.js`, 'utf8'), listing: a.listing });
+    await writeFile(`${OUT}/lpx/${name}.json`, JSON.stringify(partsStore({ products, catByPath, listings: st.listings, apps, pages })));
+  }
+  for (const x of PARTS) { const html = await partsPage(x); if (html) { await write(x.path, html); nParts++; } else if (catByPath.has(x.path)) await write(x.path, categoryPage(catByPath.get(x.path))); }
+}
+for (const x of ['/xxx-oem-parts/', '/bafang-parts/', '/bbshd-parts/', '/bbs02-parts/']) if (!partsPaths.has(x) && catByPath.has(x)) { await write(x, categoryPage(catByPath.get(x))); nCat++; }
+await write('/xxx-pro-parts/', redirectPage(u('/xxx-oem-parts/') + '?bike=pro', 'Talaria XXX Pro parts'));
 await writeFile(`${OUT}/404.html`, notFound());
 await writeFile(`${OUT}/search.json`, JSON.stringify(products.filter((p) => p.path && p.name).map((p) => [p.path, p.name, p.brand || '', p.price ?? null, p.imgs[0] || '', p.avail || '?', p.sku || '', p.was || null])));
 await writeFile(`${OUT}/robots.txt`, 'User-agent: *\nDisallow: /\n');
 await writeFile(`${OUT}/.nojekyll`, '');
 await writeFile(`${OUT}/build.json`, JSON.stringify({ builtAt: new Date().toISOString(), fetchedAt: cat.fetchedAt, base: BASE, categories: nCat, products: nProd }, null, 1));
-console.log(`built ${OUT}/: home, ${nCat} categories, ${nProd} products, search, XXX Pro parts (base ${BASE})`);
+console.log(`built ${OUT}/: home, ${nCat} categories, ${nProd} products, search, ${nParts} parts pages (base ${BASE})`);
