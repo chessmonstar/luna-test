@@ -65,6 +65,14 @@ for (const c of cats) {
   c.items = (c.products || []).map((p) => byPath.get(p)).filter(Boolean);
 }
 for (const c of cats) c.kids = cats.filter((k) => k.parent === c.path).sort((a, b) => a.name.localeCompare(b.name));
+// a parent section with no products of its own (Bafang Parts, BBS02 Parts) shows everything in its sections
+const rollUp = (c, depthLeft = 6) => {
+  if (c.all) return c.all;
+  const seen = new Set(c.items);
+  if (depthLeft > 0) for (const k of c.kids) for (const p of rollUp(k, depthLeft - 1)) seen.add(p);
+  return (c.all = [...seen]);
+};
+for (const c of cats) rollUp(c);
 const productCats = new Map();
 for (const c of cats) for (const p of c.items) { if (!productCats.has(p.path)) productCats.set(p.path, []); productCats.get(p.path).push(c); }
 const depth = (c) => { let d = 0, x = c; while (x && x.parent && d < 8) { x = catByPath.get(x.parent); d++; } return d; };
@@ -78,7 +86,9 @@ const fetched = new Date(cat.fetchedAt || Date.now());
 const fetchedText = fetched.toLocaleString('en-US', { timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' Pacific';
 
 const navItems = (() => {
-  const nav = (cat.nav || []).filter((n) => n.name && !/^(home|shop all)$/i.test(n.name)).slice(0, 8);
+  // shop links only: the store's menu also holds policy, forum, blog and support links
+  const nav = (cat.nav || []).filter((n) => n.name && !/^(home|shop all)$/i.test(n.name)
+    && !/privacy|terms|forum|blog|support|contact|about|faq|warranty|shipping|return/i.test(n.name)).slice(0, 7);
   if (nav.length) return nav.map((n) => ({ name: n.name, href: link(n.href), sale: /sale|black friday|deal/i.test(n.name) }));
   return cats.filter((c) => !c.parent).slice(0, 7).map((c) => ({ name: c.name, href: u(c.path) }));
 })();
@@ -159,6 +169,11 @@ function rewriteLinks(html) {
   });
   $('#r img').each((_, im) => { $(im).attr('loading', 'lazy'); $(im).attr('decoding', 'async'); });
   $('#r table').each((_, t) => { $(t).wrap('<div class="tablewrap"></div>'); });
+  // the store types its own bullet or check mark into many list items: drop the second dot
+  $('#r ul').each((_, ul) => {
+    const lis = $(ul).children('li');
+    if (lis.length && lis.toArray().every((li) => /^\s*[•✓✔·▪►\-–]/.test($(li).text()))) $(ul).addClass('plain');
+  });
   return $('#r').html();
 }
 
@@ -226,8 +241,8 @@ function chain(c) {
 
 function categoryPage(c) {
   const crumbs = chain(c); crumbs[crumbs.length - 1] = [c.name, ''];
-  const items = c.items;
-  const kids = c.kids.length ? `<div class="chips" aria-label="Sections">${c.kids.map((k) => `<a class="chip" href="${u(k.path)}">${esc(k.name)}<span class="n">${k.items.length}</span></a>`).join('')}</div>` : '';
+  const items = c.items.length ? c.items : c.all;
+  const kids = c.kids.length ? `<div class="chips" aria-label="Sections">${c.kids.map((k) => `<a class="chip" href="${u(k.path)}">${esc(k.name)}<span class="n">${k.all.length}</span></a>`).join('')}</div>` : '';
   const xxx = /xxx/i.test(c.name) || /talaria/i.test(c.name) ? `<a class="finderband" href="${u('/xxx-pro-parts/')}"><strong>Talaria XXX Pro?</strong> Find your part on the factory drawings →</a>` : '';
   const body = `<div class="wrap cat">
 <div class="cathead"><h1>${esc(c.name)}</h1><span class="muted" id="count">${items.length} ${items.length === 1 ? 'product' : 'products'}</span></div>

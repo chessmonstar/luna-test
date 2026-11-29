@@ -257,3 +257,5 @@ footer.site{background:var(--ink);color:#C6CCD4;margin-top:40px}
 .foot a{color:#C6CCD4;display:block;padding:4px 0}
 .foot a:hover{color:#fff}
 .foot p{margin:0;line-height:1.6}
+.rich ul.plain{list-style:none;padding-left:0}
+.rich ul.plain li{padding-left:0}
