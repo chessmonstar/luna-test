@@ -47,7 +47,22 @@ const products = cat.products.map((p) => ({ ...p, imgs: p.imgs && p.imgs.length 
 const byPath = new Map(products.map((p) => [p.path, p]));
 const cats = (cat.categories || []).filter((c) => c.path && c.name);
 const catByPath = new Map(cats.map((c) => [c.path, c]));
-const ourPath = (path) => byPath.has(path) || catByPath.has(path);
+const ourPath = (path) => byPath.has(path) || catByPath.has(path) || path === '/brands/';
+
+// ---------- brands ----------
+// brand pages are the test site's own (lunacycle.com/brands/ lists BigCommerce's brand pages)
+const FEATURED_BRANDS = ['Talaria', 'ERide', 'Electro & Co', 'Luna Cycle', 'SUR-RON', 'Bafang'];
+const brandSlug = (b) => String(b).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const brandPath = (b) => '/brands/' + brandSlug(b) + '/';
+const brandList = (() => {
+  const m = new Map();
+  for (const p of products) { const b = (p.brand || '').trim(); if (!b || !p.path) continue; if (!m.has(b)) m.set(b, []); m.get(b).push(p); }
+  const rank = (b) => { const i = FEATURED_BRANDS.findIndex((f) => f.toLowerCase() === b.toLowerCase()); return i < 0 ? 99 : i; };
+  return [...m.entries()].map(([name, items]) => ({ name, items, path: brandPath(name) }))
+    .filter((b) => brandSlug(b.name))
+    .sort((a, b) => rank(a.name) - rank(b.name) || b.items.length - a.items.length || a.name.localeCompare(b.name));
+})();
+const featuredBrands = brandList.filter((b) => FEATURED_BRANDS.some((f) => f.toLowerCase() === b.name.toLowerCase()));
 const link = (href) => {
   if (!href) return u('/');
   try {
@@ -91,7 +106,7 @@ const navItems = (() => {
   // shop links only: the store's menu also holds policy, forum, blog and support links
   const nav = (cat.nav || []).filter((n) => n.name && !/^(home|shop all)$/i.test(n.name)
     && !/privacy|terms|forum|blog|support|contact|about|faq|warranty|shipping|return/i.test(n.name)).slice(0, 7);
-  if (nav.length) return nav.map((n) => ({ name: n.name, href: link(n.href), sale: /sale|black friday|deal/i.test(n.name) }));
+  if (nav.length) return nav.map((n) => ({ name: n.name, href: /^brands?$/i.test(n.name.trim()) ? u('/brands/') : link(n.href), sale: /sale|black friday|deal/i.test(n.name) }));
   return cats.filter((c) => !c.parent).slice(0, 7).map((c) => ({ name: c.name, href: u(c.path) }));
 })();
 
@@ -261,10 +276,7 @@ function homePage() {
   const bikes = products.filter((p) => isBike(p) && p.imgs.length).sort((a, b) => inStockFirst(a, b) || (b.price || 0) - (a.price || 0));
   const hero = products.find((p) => /talaria xxx pro\b/i.test(p.name) && isBike(p) && p.imgs.length) || bikes[0];
   const showBikes = bikes.filter((p) => p !== hero).slice(0, 8);
-  const brandCount = {};
-  for (const p of products) if (p.brand) brandCount[p.brand] = (brandCount[p.brand] || 0) + 1;
-  const brands = Object.entries(brandCount).filter(([, n]) => n >= 4).sort((a, b) => b[1] - a[1]).slice(0, 7).map(([b]) => b);
-  const brandHref = (b) => { const c = cats.find((x) => x.name.toLowerCase() === b.toLowerCase() || x.name.toLowerCase() === (b + ' parts').toLowerCase()); return c ? u(c.path) : u('/search/') + '?q=' + encodeURIComponent(b); };
+  const brands = featuredBrands;
   const tops = cats.filter((c) => !c.parent && c.items.length).sort((a, b) => b.items.length - a.items.length).slice(0, 8);
   const talariaParts = cats.find((c) => /talaria/i.test(c.name) && /part/i.test(c.name)) || cats.find((c) => /talaria/i.test(c.name));
   const sale = products.filter((p) => p.was && p.was > p.price && p.imgs.length && p.avail !== 'out').sort((a, b) => (b.was - b.price) - (a.was - a.price)).slice(0, 4);
@@ -275,7 +287,7 @@ function homePage() {
 <div class="btns"><a class="btn primary" href="${u(hero.path)}">Shop the ${esc(hero.name.replace(/^talaria\s+/i, ''))}</a><a class="btn ghost" href="#bikes">See all bikes</a></div></div>
 <div class="heroimg">${img(hero.imgs[0], hero.name, { sizes: '(max-width: 900px) 92vw, 600px', w: 960, eager: true })}</div>
 </div></section>` : ''}
-${brands.length ? `<section class="wrap brands"><span class="label">Shop by brand</span>${brands.map((b) => `<a class="chip" href="${esc(brandHref(b))}">${esc(b)}</a>`).join('')}</section>` : ''}
+${brands.length ? `<section class="wrap brands"><span class="label">Shop by brand</span>${brands.map((b) => `<a class="chip" href="${u(b.path)}">${esc(b.name)}</a>`).join('')}<a class="chip" href="${u('/brands/')}">All brands</a></section>` : ''}
 <section id="bikes" class="wrap sec"><div class="sechead"><h2>Shop bikes</h2></div>${grid(showBikes)}</section>
 <section class="band"><div class="wrap partsband">
 <div><h2>Find parts that fit your bike</h2><p>Talaria XXX, XXX Pro and Mini owners: tap where it broke and pick the part off Talaria's own factory drawing. Bafang BBSHD and BBS02 motors have their own parts drawings.</p></div>
@@ -284,6 +296,26 @@ ${brands.length ? `<section class="wrap brands"><span class="label">Shop by bran
 ${sale.length ? `<section class="wrap sec"><div class="sechead"><h2>On sale</h2></div>${grid(sale)}</section>` : ''}
 ${tops.length ? `<section class="wrap sec"><div class="sechead"><h2>Shop by category</h2></div><div class="tiles">${tops.map((c) => { const p = c.items.find((x) => x.imgs.length); return `<a class="tile" href="${u(c.path)}"><div class="timg">${p ? img(p.imgs[0], '', { sizes: '200px', w: 320 }) : ''}</div><span class="tname">${esc(c.name)}</span><span class="muted">${c.items.length} products</span></a>`; }).join('')}</div></section>` : ''}`;
   return shell({ title: 'Electric dirt bikes, e-motos and parts', desc: 'Talaria, ERide and Luna e-motos, ebikes and parts.', canonical: '/', page: 'home', body });
+}
+
+function brandsPage() {
+  const body = `<div class="wrap cat"><div class="cathead"><h1>Brands</h1><span class="muted">${brandList.length} brands</span></div>
+<div class="tiles">${brandList.map((b) => { const p = b.items.find((x) => isBike(x) && x.imgs.length) || b.items.find((x) => x.imgs.length); return `<a class="tile" href="${u(b.path)}"><div class="timg">${p ? img(p.imgs[0], '', { sizes: '200px', w: 320 }) : ''}</div><span class="tname">${esc(b.name)}</span><span class="muted">${b.items.length} ${b.items.length === 1 ? 'product' : 'products'}</span></a>`; }).join('')}</div></div>`;
+  return shell({ title: 'Brands', desc: 'Shop Luna Cycle by brand: ' + brandList.slice(0, 8).map((b) => b.name).join(', ') + '.', canonical: '/brands/', page: 'brands', body, crumbs: [['Brands', '']] });
+}
+
+function brandPage(b) {
+  const items = [...b.items].sort((x, y) => (isBike(y) ? 1 : 0) - (isBike(x) ? 1 : 0) || inStockFirst(x, y) || (y.price || 0) - (x.price || 0));
+  const parts = cats.find((c) => c.name.toLowerCase() === (b.name + ' parts').toLowerCase() || c.name.toLowerCase().replace(/[^a-z]/g, '') === (b.name + 'parts').toLowerCase().replace(/[^a-z]/g, ''));
+  const band = /talaria/i.test(b.name) ? `<a class="finderband" href="${u('/xxx-oem-parts/')}"><strong>Talaria XXX, XXX Pro or Mini?</strong> Find your part on the factory drawings →</a>`
+    : /bafang/i.test(b.name) ? `<a class="finderband" href="${u('/bafang-parts/')}"><strong>Bafang BBSHD or BBS02?</strong> Find your part on the motor drawings →</a>` : '';
+  const body = `<div class="wrap cat">
+<div class="cathead"><h1>${esc(b.name)}</h1><span class="muted" id="count">${items.length} ${items.length === 1 ? 'product' : 'products'}</span></div>
+${parts ? `<div class="chips" aria-label="Sections"><a class="chip" href="${u(parts.path)}">${esc(parts.name)}<span class="n">${parts.all.length}</span></a></div>` : ''}${band}
+<div class="tools"><label class="check"><input type="checkbox" id="instock"> In stock only</label><label class="sortby">Sort<select id="sort"><option value="feat">Featured</option><option value="plh">Price, low to high</option><option value="phl">Price, high to low</option><option value="az">Name, A to Z</option></select></label></div>
+<div id="grid">${grid(items)}</div><p id="none" class="empty" hidden>Nothing in stock here right now. Untick "In stock only" to see everything.</p>
+</div>`;
+  return shell({ title: b.name, desc: b.name + ' at Luna Cycle: ' + items.slice(0, 4).map((p) => p.name).join(', ') + '.', canonical: '/brands/', page: 'category', body, crumbs: [['Brands', u('/brands/')], [b.name, '']] });
 }
 
 function searchPage() {
@@ -346,6 +378,8 @@ const special = new Set(['/', '/search/', '/xxx-pro-parts/', ...partsPaths]);
 for (const c of cats) { if (special.has(c.path)) continue; await write(c.path, categoryPage(c)); nCat++; }
 for (const p of products) { if (!p.path || catByPath.has(p.path) || special.has(p.path)) continue; await write(p.path, productPage(p)); nProd++; }
 await write('/search/', searchPage());
+await write('/brands/', brandsPage());
+for (const b of brandList) if (!byPath.has(b.path) && !catByPath.has(b.path)) await write(b.path, brandPage(b));
 // the parts pages: the store's own apps, with a store file to answer them
 let nParts = 0;
 if (PARTS.length) {
