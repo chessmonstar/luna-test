@@ -157,6 +157,7 @@ ${body}
 <div><h2>About this test site</h2><p>A faster copy of lunacycle.com, made to try a new design. It is not indexed by search engines. Prices, photos and stock are copied from lunacycle.com once a day, so they can be up to a day old. Orders are placed on lunacycle.com.</p></div>
 </div>
 </footer>
+${page === 'support' ? '' : `<a class="lt-launch" href="${ORIGIN}/support/">${icon.chat}<span>Chat with us</span></a>`}
 <script src="${u('/lunachat.js')}?v=${VERSION}" defer></script>
 <script src="${u('/site.js')}?v=${VERSION}" defer></script>${tail}
 </body>
@@ -207,7 +208,32 @@ async function write(path, html) {
   await writeFile(file, html);
 }
 
-const askText = (p) => `I have a question about the ${p.name}: `;
+// The "Questions about this part?" card under Add to cart (look B, canvas boards 13 and 14).
+// Everyone sees it. With Luna Chat on (team browsers), a question button opens the chat and sends
+// the question; for everyone else the buttons go to the Support page on lunacycle.com.
+const askKind = (p) => (isBike(p) ? 'bike' : PART_WORDS.test(p.name || '') ? 'part' : 'product');
+function askQuestions(p) {
+  const n = p.name;
+  const ship = p.avail === 'out'
+    ? ['When will it be back in stock?', `When will the ${n} be back in stock?`]
+    : ['When will it ship?', `When will the ${n} ship?`];
+  if (askKind(p) === 'bike') return [ship, ['Can I see it in person?', `Can I see the ${n} in person?`], ['Which one is right for me?', `Is the ${n} the right bike for me?`]];
+  return [['Will it fit my bike?', `Will the ${n} fit my bike?`], ship, ['How hard is it to install?', `How hard is the ${n} to install?`]];
+}
+const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+function askCard(p) {
+  const kind = askKind(p);
+  const id = `ask-${(p.id || p.path || '').toString().replace(/[^\w-]/g, '')}`;
+  return `<section class="askcard" aria-labelledby="${id}">
+<div class="askhead"><span class="askbrand">Luna Support</span><h2 id="${id}">Questions about this ${kind}?</h2><span class="asklive"><span class="dot" aria-hidden="true"></span>Answers in seconds, any time</span></div>
+<div class="askbody">
+<div class="askqs">${askQuestions(p).map(([label, q]) => `<a class="askq" href="${ORIGIN}/support/" data-chat-send="${esc(q)}">${esc(label)}${arrow}</a>`).join('')}</div>
+<form class="askform chat-only" data-name="${esc(p.name)}"><input type="text" name="q" aria-label="Type your own question" placeholder="Or type your own question" maxlength="500" autocomplete="off" enterkeyhint="send"><button type="submit">Ask</button></form>
+<a class="asklink chat-off" href="${ORIGIN}/support/">Or chat with Luna Support on lunacycle.com</a>
+</div>
+<p class="askfoot">A person on our team: Mon to Fri, 10am to 6pm Pacific · <a href="tel:+18666555862">866-655-LUNA</a></p>
+</section>`;
+}
 
 function productPage(p) {
   const pc = productCats.get(p.path) || [];
@@ -248,8 +274,8 @@ ${p.brand ? `<span class="brand">${esc(p.brand)}</span>` : ''}
 <div class="stock ${esc(p.avail || '')}">${availText ? `<span class="dot" aria-hidden="true"></span>${availText}${p.stock && p.avail === 'in' && p.stock < 6 ? `, only ${p.stock} left` : ''}` : 'Check stock on lunacycle.com'}</div>
 ${p.sku ? `<div class="sku">SKU ${esc(p.sku)}</div>` : ''}
 ${buy}
-<button type="button" class="btn ghost ask chat-only" data-chat-ask="${esc(askText(p))}">${icon.chat}${isBike(p) ? 'Ask about this bike' : 'Ask about this product'}</button>
-<ul class="perks"><li>Shipped from El Segundo, California</li><li>Questions? Call 866-655-LUNA or <a href="${ORIGIN}/support/" data-chat-ask="${esc(askText(p))}">chat with Luna Support</a></li>${/talaria/i.test(p.name) ? `<li>Can't name a part? <a href="${PARTS_URL}">Try the Part Finder</a></li>` : ''}</ul>
+${askCard(p)}
+<ul class="perks"><li>Shipped from El Segundo, California</li>${/talaria/i.test(p.name) ? `<li>Can't name a part? <a href="${PARTS_URL}">Try the Part Finder</a></li>` : ''}</ul>
 </div>
 </div>
 ${p.desc || videos ? `<section class="wrap pdesc"><h2>Details</h2>${videos ? `<div class="videos">${videos}</div>` : ''}<div class="rich">${rewriteLinks(p.desc)}</div>${p.partial ? `<p><a href="${ORIGIN}${p.path}">See the full details on lunacycle.com</a></p>` : ''}</section>` : p.partial ? `<section class="wrap pdesc"><p><a href="${ORIGIN}${p.path}">See the full details on lunacycle.com</a></p></section>` : ''}

@@ -52,6 +52,7 @@
     theme: 'ink',
     fonts: false,                        // the site serves Manrope and Inter itself
     label: 'Chat with us',
+    side: 'left',                        // where the site's own "Chat with us" button sits
     dock: dock ? '#lc-dock' : undefined,
     page: { url: (ORIGIN + path).slice(0, 300), title, type: page },
     onState(state) {
@@ -78,6 +79,19 @@
     e.preventDefault();
     if (el.dataset.chatSend) { window.LunaChat.open(); window.LunaChat.send(el.dataset.chatSend); }
     else window.LunaChat.prefill(el.dataset.chatAsk);
+  });
+
+  // the product page's "Or type your own question" box: opens the chat and sends it
+  document.addEventListener('submit', (e) => {
+    const f = e.target.closest('form.askform');
+    if (!f) return;
+    e.preventDefault();
+    const box = f.querySelector('input[name="q"]');
+    const text = ((box && box.value) || '').replace(/\s+/g, ' ').trim();
+    if (!text || !ready || !window.LunaChat) return;
+    window.LunaChat.open();
+    window.LunaChat.send(text);
+    box.value = '';
   });
 
   const s = document.createElement('script');

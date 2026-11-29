@@ -229,3 +229,40 @@ html.chat-test .nochat{display:none}
 .scard a{color:var(--accent);font-weight:600}
 .sic{flex:none;width:44px;height:44px;border-radius:12px;background:#EEF3FF;color:var(--accent);display:inline-flex;align-items:center;justify-content:center}
 [hidden]{display:none!important}
+
+/* "Questions about this part?" card under Add to cart (look B: ink header, blue line) */
+.askcard{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;margin-top:4px}
+.askhead{background:var(--ink);color:#fff;padding:16px 20px 15px;border-bottom:3px solid var(--accent);display:flex;flex-direction:column;gap:4px}
+.askbrand{font-family:var(--head);font-weight:800;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#C7CDD4}
+.askhead h2{margin:0;font-family:var(--head);font-weight:700;font-size:18px;letter-spacing:-.01em;color:#fff}
+.asklive{display:flex;align-items:center;gap:8px;font-size:13px;color:#C7CDD4}
+.asklive .dot{width:8px;height:8px;border-radius:50%;background:#3CCB7F;flex:none}
+.askbody{padding:16px 20px 8px;display:flex;flex-direction:column;gap:10px}
+.askqs{display:flex;flex-direction:column;gap:8px}
+.askq{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:10px 14px;border:1.5px solid var(--ink);border-radius:8px;font-weight:600;font-size:15px;color:var(--ink);background:#fff}
+.askq:hover{background:var(--ink);color:#fff}
+.askq svg{flex:none}
+.askform{display:flex;gap:8px;margin:2px 0 0}
+.askform input{flex:1;min-width:0;height:48px;padding:0 14px;border:1.5px solid var(--field);border-radius:8px;font-size:16px;background:#fff}
+.askform input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(20,80,245,.18)}
+.askform button{flex:none;height:48px;padding:0 20px;border:0;border-radius:8px;background:var(--ink);color:#fff;font-weight:600;cursor:pointer}
+.askform button:hover{background:var(--accent)}
+.asklink{font-size:15px;font-weight:600;color:var(--accent)}
+html.chat-on .chat-off{display:none}
+.askfoot{margin:0;padding:10px 20px 14px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.askfoot a{color:var(--ink2);font-weight:600;white-space:nowrap}
+@media (max-width:640px){
+  .askqs{flex-direction:row;overflow-x:auto;gap:8px;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}
+  .askqs::-webkit-scrollbar{display:none}
+  .askq{flex:none;border-radius:999px;min-height:42px;padding:8px 16px;font-size:14px}
+  .askq svg{display:none}
+}
+
+/* corner "Chat with us" button for visitors without Luna Chat: goes to the Support page on lunacycle.com.
+   In a team browser with Luna Chat on, the chat window's own button takes its place. */
+.lt-launch{position:fixed;left:20px;bottom:20px;z-index:30;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 22px 0 18px;border-radius:12px;border-bottom:3px solid var(--accent);background:var(--ink);color:#fff;font-weight:600;font-size:16px;box-shadow:0 8px 20px rgba(14,17,22,.25)}
+.lt-launch:hover{color:#fff;background:#1B2230}
+.lt-launch svg{width:22px;height:22px}
+html.chat-test .lt-launch{display:none}
+@media (max-width:640px){.lt-launch{left:16px;bottom:16px;height:52px;padding:0 18px 0 14px}}
+@media print{.lt-launch{display:none}}
