@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-29T07:29:46.819Z",
+ "fetchedAt": "2026-11-29T18:44:13.225Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [
@@ -116,10 +116,10 @@
  ],
  "counts": {
   "products": 739,
-  "categories": 51,
-  "requests": 934,
+  "categories": 50,
+  "requests": 907,
   "errors": 0,
-  "seconds": 111
+  "seconds": 118
  },
  "categories": [
   {
@@ -945,7 +945,7 @@
   },
   {
    "path": "/luna-bike-parts/",
-   "name": "Luna Bike Parts",
+   "name": "/ Luna Bike Parts",
    "crumbs": [
     [
      "Parts",
@@ -1643,7 +1643,7 @@
   },
   {
    "path": "/parts/",
-   "name": "Parts",
+   "name": "/ Parts",
    "crumbs": [
     [
      "Parts",
@@ -2062,353 +2062,8 @@
    ]
   },
   {
-   "path": "/stock-parts/",
-   "name": "Stock Parts",
-   "crumbs": [
-    [
-     "Parts",
-     "/parts/"
-    ],
-    [
-     "Talaria Parts",
-     "/talaria-parts/"
-    ],
-    [
-     "Stock Parts",
-     "/stock-parts/"
-    ]
-   ],
-   "desc": "",
-   "products": [
-    "/talaria-xxx-replacement-primary-belt/",
-    "/talaria-head-tube-bearing-32906/",
-    "/talaria-front-caliper-holder/",
-    "/talaria-brake-caliper-bolt-m6x30/",
-    "/talaria-socket-cap-screw-m6x14/",
-    "/talaria-disc-spring-25x3/",
-    "/talaria-socket-cap-bolt-m8x50/",
-    "/talaria-footpeg-connector-alignment-pin-4x10/",
-    "/talaria-socket-cap-bolt-m8x55/",
-    "/talaria-xxx-pro-screw-st4-2x19/",
-    "/talaria-pan-head-screw-st4-8x13/",
-    "/talaria-sting-harness-mounting-plate/",
-    "/talaria-button-head-screw-m6x14/",
-    "/talaria-button-head-screw-m6x12/",
-    "/talaria-button-head-screw-m6x10/",
-    "/talaria-sting-button-head-screw-m5x14/",
-    "/talaria-sting-upper-nylon-bushing/",
-    "/talaria-sting-gearbox-screw-m6x25/",
-    "/talaria-sting-stem-faceplate-bolt-with-washer-m6x20/",
-    "/talaria-sting-upper-linkage-spacer-m14-m10-29/",
-    "/talaria-sting-lower-linkage-spacer-m12-m8-29/",
-    "/talaria-rear-sprocket-bolt-m8x18/",
-    "/talaria-rear-rotor-bolt-m6x12/",
-    "/talaria-front-rotor-bolt-m5x10/",
-    "/talaria-flat-washer-m6x12/",
-    "/talaria-xxx-pro-screw-st4-8x12/",
-    "/talaria-sting-socket-cap-motor-screw-m8x75/",
-    "/talaria-nut-m10/",
-    "/talaria-sting-socket-cap-linkage-screw-m10x65/",
-    "/talaria-button-head-screw-m6x8/",
-    "/talaria-komodo-axle-bolt/",
-    "/talaria-button-head-screw-m5x12/",
-    "/talaria-button-head-screw-m5x10/",
-    "/talaria-button-head-screw-m5x8/",
-    "/talaria-komodo-replacement-rotor/",
-    "/talaria-komodo-rotor-bolt-kit/",
-    "/talaria-komodo-21-bare-front-wheel/",
-    "/talaria-komodo-18-bare-rear-wheel/",
-    "/talaria-komodo-maxxis-front-tire/",
-    "/talaria-komodo-maxxis-rear-tire/",
-    "/talaria-xxx-pro-swing-arm-bushing/",
-    "/talaria-sting-lower-frame-bushing-kit/",
-    "/talaria-mx5-battery-lead/",
-    "/talaria-peg-pin-kit/",
-    "/talaria-peg-spring/",
-    "/talaria-mx5-red-protective-cap/",
-    "/talaria-mx5-black-protective-cap/",
-    "/talaria-mx5-driving-sprocket/",
-    "/talaria-mx5-replacement-seat/",
-    "/talaria-sting-swingarm-hardware-kit/",
-    "/talaria-sting-battery-lid-latch/",
-    "/talaria-lower-headset-crown-race/",
-    "/talaria-mx5-handlebars/",
-    "/talaria-headset-split-ring/",
-    "/talaria-upper-headset-cap/",
-    "/talaria-rear-hub-assembly/",
-    "/talaria-19-bare-front-wheel/",
-    "/talaria-xxx-pro-17-bare-rear-wheel/",
-    "/talaria-m6x20-button-head-bolt/",
-    "/talaria-mx5-rear-brake-mount/",
-    "/talaria-rear-axle-motor-pulley-nut-m12x1-25/",
-    "/talaria-front-fender-mounting-hardware/",
-    "/talaria-wire-clip/",
-    "/talaria-xxx-pro-harness-guide-clip/",
-    "/talaria-xxx-pro-triangle-linkage-bushing/",
-    "/talaria-mx5-horn-cover/",
-    "/talaria-xxx-pro-charge-port-hardware/",
-    "/talaria-xxx-pro-upper-motor-bushing/",
-    "/talaria-xxx-pro-jackshaft-washer/",
-    "/talaria-mx5-front-battery-plate/",
-    "/talaria-sting-fuse/",
-    "/talaria-dnm-fork-upper-crown/",
-    "/talaria-xxx-pro-chain-slap-bumper/",
-    "/talaria-sting-upper-battery-cover/",
-    "/talaria-mx5-battery-tensioner/",
-    "/talaria-mx5-gearbox-brace/",
-    "/talaria-sting-toolkit/",
-    "/talaria-nylon-linkage-bushing/",
-    "/talaria-swing-arm-bumper-bushing/",
-    "/talaria-mx4-battery-latch-spacer/",
-    "/talaria-chain-tensioner-block/",
-    "/talaria-kickstand-spring-long-pin/",
-    "/talaria-sting-shock-mud-guard/",
-    "/talaria-mx5-battery-lid-pin/",
-    "/talaria-sting-swing-arm-bumper-bushing/",
-    "/talaria-xxx-pro-bash-guard-brackets/",
-    "/talaria-kickstand-mounting-bolt/",
-    "/talaria-xxx-pro-jackshaft-spacers/",
-    "/talaria-xxx-pro-harness-guide-6m7b/",
-    "/talaria-xxx-pro-battery-lid/",
-    "/talaria-17-rim-strip/",
-    "/talaria-xxx-pro-tilt-sensor-mount/",
-    "/talaria-xxx-pro-motor-cover-bracket/",
-    "/talaria-xxx-pro-battery-lid-bolt/",
-    "/talaria-xxx-pro-main-linkage-bolt/",
-    "/talaria-chain-tensioner-bolt/",
-    "/talaria-xxx-pro-harness-guide-clip-mgcl/",
-    "/talaria-xxx-pro-motor-flat-key/",
-    "/talaria-cable-management-straps/",
-    "/talaria-headset-spacer/",
-    "/talaria-headlight-mx4-5/",
-    "/talaria-xxx-pro-jackshaft-cover/",
-    "/talaria-xxx-pro-battery-lid-quick-release/",
-    "/talaria-xxx-pro-toolkit/",
-    "/talaria-fork-top-cap/",
-    "/talaria-xxx-pro-black-protective-cap/",
-    "/talaria-xxx-pro-red-protective-cap/",
-    "/talaria-mx5-battery-pack-holder/",
-    "/talaria-mx5-seat-plastic-cover/",
-    "/talaria-xxx-pro-front-subframe-zy0h/",
-    "/talaria-mx5-fork-lower-crown-assembly/",
-    "/talaria-mx5-chain-guide-assembly/",
-    "/talaria-sting-lower-chain-bumper/",
-    "/talaria-mx5-chain-tensioner-block/",
-    "/talaria-sting-lower-controller-bracket/",
-    "/talaria-kickstand-spring/",
-    "/talaria-xxx-rear-shock-quick-release/",
-    "/talaria-xxx-pro-rear-fender-mount/",
-    "/talaria-xxx-pro-chain-guard/",
-    "/talaria-sting-main-frame/",
-    "/talaria-xxx-pro-small-triangle-rear-linkage/",
-    "/talaria-xxx-pro-large-triangle-rear-linkage/",
-    "/talaria-xxx-pro-rear-light/",
-    "/talaria-xxx-pro-rear-fender/",
-    "/talaria-xxx-pro-number-plate/",
-    "/talaria-xxx-pro-rear-wheel-fender/",
-    "/talaria-xxx-pro-horn-cover/",
-    "/talaria-xxx-pro-seat-tray/",
-    "/talaria-xxx-pro-17-rear-tire/",
-    "/talaria-mx5-swing-arm/",
-    "/talaria-xxx-pro-main-harness/",
-    "/talaria-xxx-pro-bashguard/",
-    "/talaria-xxx-pro-rear-shock/",
-    "/talaria-mx5-dirt-wheelset/",
-    "/talaria-xxx-pro-mini-factory-fork/",
-    "/talaria-mx5-battery/",
-    "/talaria-xxx-pro-battery/",
-    "/talaria-xxx-pro-main-frame/",
-    "/super-moto-wheel-set-for-komodo/",
-    "/talaria-dnm-brake-adapter/",
-    "/talaria-xxx-pro-clip-nuts/",
-    "/talaria-xxx-pro-stock-48t-sprocket/",
-    "/talaria-xxx-pro-motor-tensioner-adjuster-pin/",
-    "/super-moto-wheel-set-for-mx5-pro/",
-    "/talaria-dnm-fork-lower-crown-with-steerer-tube/",
-    "/talaria-sting-mx3-main-harness/",
-    "/talaria-xxx-pro-primary-motor-pulley/",
-    "/talaria-xxx-pro-front-light/",
-    "/talaria-mx5-pro-rear-axle/",
-    "/talaria-mx5-pro-encoder/",
-    "/manitou-dorado-expert-for-talaria/",
-    "/talaria-mx5-pro-replacement-motor/",
-    "/talaria-mx5-pro-gearbox-assembly/",
-    "/talaria-mx5-pro-factory-fork-axle/",
-    "/talaria-mx5-pro-main-harness/",
-    "/talaria-mx5-pro-factory-fork/",
-    "/talaria-xxx-pro-swing-arm/",
-    "/talaria-xxx-factory-rear-spring-250-450-lbs/",
-    "/talaria-xxx-pedal-kit-hardware-kit/",
-    "/talaria-xxx-right-battery-panel/",
-    "/talaria-xxx-replacement-horn-switch/",
-    "/talaria-xxx-pro-rear-brake-mount/",
-    "/talaria-factory-fork-replacement-seals/",
-    "/talaria-xxx-pedal-kit-jackshaft/",
-    "/talaria-mx5-pro-front-wheel-bushings/",
-    "/talaria-sting-headset-bearing-kit/",
-    "/talaria-mx5-o428-chain/",
-    "/talaria-xxx-pro-motor/",
-    "/talaria-sting-tilt-sensor/",
-    "/talaria-xxx-pro-drive-sprocket/",
-    "/talaria-xxx-decorative-headlight-cover/",
-    "/talaria-xxx-pro-jackshaft-axle/",
-    "/talaria-fast-ace-fork-axle/",
-    "/talaria-xxx-pro-replacement-kickstand/",
-    "/talaria-horn/",
-    "/talaria-mx5-replacement-peg/",
-    "/talaria-xxx-pro-motor-encoder/",
-    "/talaria-xxx-pro-charge-port/",
-    "/talaria-surron-replacement-super-moto-tire-rear-17/",
-    "/talaria-mx4-xxx-black-replacement-spokes/",
-    "/talaria-sur-ron-17-wheelset-replacement-tube/",
-    "/talaria-brake-caliper/",
-    "/talaria-mx5-xxx-pro-display/",
-    "/talaria-horn-and-light-switch-for-xxx-pro-and-mx5/",
-    "/talaria-mx4-horn-switch/",
-    "/talaria-e-brake-cutoff-sensor/",
-    "/talaria-factory-fork-axle-bolt/",
-    "/talaria-mx5-brake-lever/",
-    "/talaria-sting-rear-fender/",
-    "/talaria-kickstand-sensor/",
-    "/talaria-replacement-fork-pinch-bolts/",
-    "/talaria-swing-arm-bearing-kit/",
-    "/float-seat-xxx/",
-    "/copy-of-luna-vinyl-seat-for-talaria-mx/",
-    "/talaria-sting-60v-45ah-spare-battery/",
-    "/talaria-sting-brake-hose-clip/",
-    "/talaria-sting-factory-fork-coil-leg/",
-    "/talaria-sting-mx3-replacement-rotor/",
-    "/talaria-sur-ron-rst-fork-replacement-seals/",
-    "/talaria-sting-brake-hose-with-barb-and-olive/",
-    "/talaria-sur-ron-rst-steering-bumper/",
-    "/talaria-sting-mx-fast-ace-rear-shock/",
-    "/talaria-mx3-rear-light/",
-    "/copy-of-talaria-sting-battery-bracket/",
-    "/copy-of-talaria-sting-gearbox-vent-tube-clip-bracket/",
-    "/talaria-xxx-main-harness/",
-    "/copy-of-luna-vinyl-seat-for-talaria/",
-    "/talaria-sur-ron-fastace-fork-replacement-seals/",
-    "/talaria-and-sur-ron-stock-19-wheelset-replacement-tube/",
-    "/copy-of-luna-gator-seat-for-surron-vinyl/",
-    "/talaria-sting-gearbox-mounts/",
-    "/talaria-xxx-pro-primary-drive-shaft-pulley/",
-    "/talaria-factory-fork-lower-plastic-guards/",
-    "/talaria-stock-replacement-brake-pads/",
-    "/talaria-xxx-pro-nfc-sensor/",
-    "/talaria-xxx-seat-support-bracket/",
-    "/talaria-xxx-pro-power-button/",
-    "/talaria-xxx-pro-power-button-plastic-cover/",
-    "/talaria-factory-fork-lower-leg-bolt/",
-    "/talaria-sting-gearbox-face-plate/",
-    "/talaria-sting-battery-rear-rubber-bumper/",
-    "/talaria-mx3-controller/",
-    "/talaria-horn-wire/",
-    "/talaria-mx3-throttle/",
-    "/talaria-xxx-pro-key-fob-kit/",
-    "/talaria-sting-controller-mount-plate-set/",
-    "/talaria-sting-battery-cushion/",
-    "/talaria-sting-rear-stock-fender/",
-    "/talaria-sting-dnm-fork-leg/",
-    "/talaria-sting-replacement-ignition-and-lock-set/",
-    "/talaria-sting-replacement-kickstand/",
-    "/talaria-sting-stock-bash-guard/",
-    "/talaria-sting-seat-plastic-cover/",
-    "/talaria-sting-front-battery-plate/",
-    "/talaria-battery-rear-lower-cover/",
-    "/talaria-wheel-bushing-set/",
-    "/talaria-handlebar-plug/",
-    "/talaria-sting-chain-upper-guard/",
-    "/talaria-sting-swing-arm/",
-    "/talaria-sting-battery-lid/",
-    "/talaria-sting-linkage-assembly/",
-    "/talaria-xxx-pro-battery-lead/",
-    "/talaria-sting-gearbox-drain-plug/",
-    "/fastace-fork-2-0-for-talaria-surron-with-custom-tuning/",
-    "/talaria-mx4-light-harness-adapter/",
-    "/talaria-gearbox-assembly/",
-    "/replacement-handlebars/",
-    "/talaria-sting-factory-fork-for-talaria-and-surron/",
-    "/talaria-xxx-pro-replacement-controller/",
-    "/luna-floating-rotor-for-the-talaria-per-set/",
-    "/talaria-sting-gearbox-mount-plate/",
-    "/talaria-sting-battery-tray/",
-    "/talaria-mx3-complete-e-brake-assembly-with-caliper/",
-    "/talaria-mx3-e-brake-assembly/",
-    "/talaria-sting-driving-sprocket/",
-    "/talaria-sting-mx4-harness/",
-    "/talaria-dnm-preload-knob/",
-    "/talaria-sting-mx4-circuit-breaker/",
-    "/talaria-mx4-stem/",
-    "/talaria-sting-gearbox-vent-tube/",
-    "/talaria-sting-peg-brace-bar/",
-    "/talaria-replacement-peg/",
-    "/talaria-e-brake-assembly/",
-    "/talaria-e-brake-lever/",
-    "/talaria-complete-e-brake-assembly-with-caliper/",
-    "/talaria-sting-gearbox-cover/",
-    "/talaria-mx4-horn-cover/",
-    "/talaria-sting-replacement-420-o-ring-chain/",
-    "/oem-super-moto-wheel-set-for-xxx/",
-    "/talaria-xxx-pro-replacement-420-o-ring-chain/",
-    "/talaria-xxx-seat-plate-with-reflector/",
-    "/talaria-xxx-pro-replacement-kickstand-side-peg-bracket/",
-    "/talaria-xxx-pro-replacement-right-side-peg-bracket/",
-    "/talaria-stubby-fender-for-sting/",
-    "/talaria-hand-grip-set/",
-    "/talaria-sting-ignition-plate/",
-    "/talaria-sting-rear-light/",
-    "/talaria-footpeg-mount-for-sting-and-xxx/",
-    "/talaria-rear-axle/",
-    "/talaria-sting-mx3-horn-switch/",
-    "/talaria-sting-factory-fork-upper-crown/",
-    "/talaria-sting-dc-converter/",
-    "/talaria-sting-subframe/",
-    "/talaria-sting-swing-arm-linkage/",
-    "/talaria-sting-gearbox-vent-tube-clip/",
-    "/talaria-battery-pack-tensioner-bracket/",
-    "/talaria-sting-gear-oil/",
-    "/talaria-sting-battery-anti-move-rubber/",
-    "/talaria-sting-rear-brake-mount-and-rotor-guard/",
-    "/talaria-battery-discharge-connector-for-xxx-and-sting/",
-    "/talaria-sting-chain-guard-and-mount/",
-    "/talaria-xxx-pro-subframe/",
-    "/talaria-sting-dc-converter-mount/",
-    "/talaria-sting-rear-fender-mount/",
-    "/talaria-sting-and-xxx-220mm-rotor/",
-    "/talaria-sting-plastic-subframe-cover-lower/",
-    "/talaria-stock-44t-chainring/",
-    "/talaria-large-color-display-for-xxx-and-mx4/",
-    "/talaria-factory-fork-axle/",
-    "/talaria-sting-gear-box-plug-with-dipstick/",
-    "/talaria-mx4-sticker-kit/",
-    "/talaria-sting-replacement-kickstand-side-peg-bracket/",
-    "/talaria-sting-replacement-right-side-peg-bracket/",
-    "/super-moto-wheel-set-for-talaria-sting/",
-    "/talaria-mx4-motor/",
-    "/talaria-mx4-controller/",
-    "/talaria-xxx-and-sting-charger/",
-    "/talaria-front-fender/",
-    "/talaria-xxx-rear-light/",
-    "/talaria-xxx-rear-fender/",
-    "/talaria-xxx-pro-replacement-seat/",
-    "/talaria-xxx-left-charger-side-panel/",
-    "/talaria-sting-mx-battery-lead/",
-    "/talaria-mx-front-hub/",
-    "/talaria-mx4-factory-rear-shock/",
-    "/talaria-replacement-seat/",
-    "/talaria-mx3-mx4-and-xxx-dash-display/",
-    "/talaria-throttle/",
-    "/luna-cnc-extendable-kickstand-for-talaria/",
-    "/talaria-surron-replacement-super-moto-tire-front-17/",
-    "/replacement-dnm-kke-axle-and-bolts/",
-    "/talaria-replacement-circuit-breaker/",
-    "/sur-ron-talaria-xxx-replacement-primary-belt/",
-    "/surron-mx3-stock-front-headlight-with-dual-leds/"
-   ]
-  },
-  {
    "path": "/sur-ron-parts/",
-   "name": "Sur-Ron Parts",
+   "name": "/ Sur-Ron Upgrades",
    "crumbs": [
     [
      "Parts",
@@ -2420,80 +2075,11 @@
     ]
    ],
    "desc": "",
-   "products": [
-    "/kool-stop-disc-brake-pad-for-surron/",
-    "/surron-talaria-mx-replacement-spokes/",
-    "/sur-ron-float-seat/",
-    "/shinko-sr-241-trials-tires-for-surron-talaria/",
-    "/luna-surron-stainless-steel-bash-guard/",
-    "/leather-float/",
-    "/chain-extension-kit-for-larger-sprockets/",
-    "/cane-creek-forty-surron-headset/",
-    "/talaria-segway-surron-x260-missing-axle-bushing/",
-    "/luna-surron-stainless-steel-bash-guard-v1-with-beauty-plate/",
-    "/luna-surron-belt-drive-upgrade-kit/",
-    "/sur-ron-talaria-xxx-replacement-primary-belt/",
-    "/sur-ron-pedal-system/",
-    "/replacement-dnm-kke-axle-and-bolts/",
-    "/floating-rotor/",
-    "/surron-upgraded-rst-front-axle/",
-    "/talaria-sur-ron-17-wheelset-replacement-tube/",
-    "/surron-peg-bracket-brace/",
-    "/luna-surron-upgraded-rear-spring-550-650-pounds/",
-    "/replacement-luna-surron-gates-belt/",
-    "/surron-stock-replacement-rotor/",
-    "/luna-cnc-footpegs-for-surron/",
-    "/luna-cnc-dash-relocator-for-surron/",
-    "/o-ring-420-master-link/",
-    "/luna-deluxe-21-18-complete-wheel-set-upgrade-for-surron-x/",
-    "/luna-cnc-footpeg-brackets-for-surron-x/",
-    "/gatorseat/",
-    "/luna-front-racing-plate-for-surron-mx/",
-    "/talaria-surron-replacement-super-moto-tire-rear-17/",
-    "/luna-heavy-duty-adjustable-surron-peg-bracer/",
-    "/surron-footpeg-assembly/",
-    "/surron-complete-ebrake-assembly/",
-    "/surron-mx3-stock-front-headlight-with-dual-leds/",
-    "/luna-cnc-seat-riser-kit/",
-    "/surron-chain-guard/",
-    "/luna-deluxe-16-complete-moto-set-upgrade-for-sur-ron/",
-    "/surron-talaria-sprocket-adapter-for-honda-sprockets/",
-    "/surron-diagnostic-and-programming-dongle/",
-    "/surron-replacement-tensioner-block/",
-    "/luna-rear-cnc-mud-flap/",
-    "/luna-surron-chain-guard/",
-    "/surron-billet-brake-reservoir-cap-left-and-right/",
-    "/surron-oem-replacement-rear-hub/",
-    "/surron-stock-rim-tape/",
-    "/talaria-xxx-pedal-kit-replacement-crank-arm/",
-    "/cnc-anodized-chain-tensioner-block-for-surron/",
-    "/luna-cnc-extendable-kickstand-for-surron/",
-    "/surron-replacement-kickstand/",
-    "/luna-rear-cnc-brake-guard-for-surron/",
-    "/copy-of-luna-220mm-front-rotor-upgrade-kit-for-talaria/",
-    "/surron-replacement-usb-output-terminal/",
-    "/talaria-sur-ron-rst-steering-bumper/",
-    "/luna-rear-suspension-triangle-linkage-upgrade/",
-    "/surron-replacement-handlebar-stem/",
-    "/surron-oem-replacement-front-hub/",
-    "/talaria-sur-ron-rst-fork-replacement-seals/",
-    "/surron-replacement-tilt-sensor/",
-    "/luna-rear-suspension-triangle/",
-    "/talaria-surron-replacement-super-moto-tire-front-17/",
-    "/sur-ron-talaria-dnm-volcano-replacement-fork/",
-    "/luna-cnc-chamfered-rear-suspension-linkage-riser-upgrade/",
-    "/surron-x-deluxe-wheel-21-inch-front-wheel-only/",
-    "/surron-replacement-bashguard/",
-    "/luna-surron-upgraded-rear-hub/",
-    "/luna-surron-upgraded-front-hub/",
-    "/talaria-dnm-fork-upper-crown/",
-    "/talaria-sting-fuse/",
-    "/talaria-front-rotor-bolt-m5x10/"
-   ]
+   "products": []
   },
   {
    "path": "/talaria-parts/",
-   "name": "Talaria Parts",
+   "name": "/ Talaria Parts",
    "crumbs": [
     [
      "Parts",
@@ -8293,7 +7879,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts/Seats",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -8473,7 +8058,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts/Seats",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -8516,7 +8100,6 @@
    "desc": "<ul>\n<li>Compatible with&nbsp;<a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R</a>&nbsp;</li>\n<li>M5 X10MM hardware not included</li>\n<li>Part No.&nbsp;43355-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -8712,7 +8295,6 @@
    "desc": "<ul>\n<li>Compatible with&nbsp;<a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R</a>&nbsp;and MX5</li>\n<li>Makes your bike race ready&nbsp;</li>\n<li>Black option is blank with no print at all&nbsp;</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -8757,7 +8339,6 @@
    "desc": "<ul>\n<li>Compatible with&nbsp;<a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R</a>&nbsp;</li>\n<li>Holds the plastic around battery compartment&nbsp;</li>\n<li>M6 X10MM hardware not included</li>\n<li>Part No.&nbsp;43411-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -9666,7 +9247,7 @@
    "was": 2199,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2773/17382/ELCTRO_CO_-_ETM_RTR_03__74889.1783374774.png?c=2",
@@ -10066,7 +9647,6 @@
     "JgSGYe1pNe8"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/Upgrade parts",
     "Parts/Sur-Ron Parts/Replacement Parts",
     "Parts/Sur-Ron Parts/Upgrades",
@@ -10136,7 +9716,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts/Seats",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -12462,8 +12041,7 @@
    "desc": "<ul>\n<li>Blingy CNC Kickstand&nbsp;</li>\n<li>6061 T6 Aluminum&nbsp;</li>\n<li>Black anodized</li>\n<li>Extendable and adjustable</li>\n<li>Fits MX3 / Mx4 (with 17'' Supermoto up to 21''-18'' dirt)</li>\n<li>Fits XXX (any wheel combination) NOT COMPATABLE WITH XXX PEDAL KIT</li>\n<li>Easy 10 minute install! <strong><a href=\"https://youtu.be/rtORE4KHLrI\"> See video for installation</a></strong></li>\n<li><strong>BOLTS ON THE EXTENSION CAN COME LOOSE AND CAUSE THE KICKSTAND TO BEND AND FAIL -CHECK THAT EXTENSION BOLTS ARE KEPT TIGHT</strong></li>\n<li><strong>DO NOT SIT ON THE BIKE WITH THE KICKSTAND DOWN </strong></li>\n</ul>\n<p>It has magnet installed so that you can retain the ability for the bike to shut off if the kickstand is left down.&nbsp;</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Upgrade parts",
-    "Parts/Talaria Parts/Stock Parts"
+    "Parts/Talaria Parts/Upgrade parts"
    ]
   },
   {
@@ -15586,7 +15164,6 @@
     "pV1b4R8cKBI"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -18866,7 +18443,6 @@
     "JgSGYe1pNe8"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/Upgrade parts",
     "Parts/Sur-Ron Parts/Replacement Parts",
     "Parts/Sur-Ron Parts/Upgrades",
@@ -19207,7 +18783,6 @@
     "3gEWPB4rTtA"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
@@ -20549,7 +20124,6 @@
    "desc": "<div>\n<p>Replacement axle · DNM and KKE forks</p>\n<p>A 20 x 110 mm front axle with its two end bolts for Sur-Ron X bikes with DNM or KKE forks. It also fits Talaria XXX bikes with a DNM fork.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Sur-Ron X with DNM or KKE fork</li>\n<li>✓Talaria XXX with DNM fork</li>\n<li>✕Fast Ace or RST forks (RST: <a href=\"https://lunacycle.com/sur-ron-rst-front-axle-replacement/\">get the RST axle</a>)</li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•20 x 110 mm axle</li>\n<li>•2 end bolts</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•KKE fork owners: replace the whole assembly, since the stock bolts will not work.</li>\n</ul>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
     "Parts/Sur-Ron Parts",
@@ -20616,7 +20190,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Handlebars</p>\n<p>Talaria's riser handlebar: 760 mm wide with a 20 mm rise and a 31.8 mm clamp. No branding, so it looks right on any bike.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria Sting MX3, MX4 and MX5</li>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Sur-Ron Light Bee X</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Aluminum alloy</li>\n<li>•31.8 mm clamp, 760 mm wide, 20 mm rise</li>\n<li>•Textured left side keeps the grip from slipping</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Handlebar</td>\n<td>35200-56A00-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 6 (Handlebar), item 1</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -21398,7 +20971,6 @@
     "iZ0rbgYiswg"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Wheels and Tires"
    ]
@@ -21443,7 +21015,6 @@
     "3gEWPB4rTtA"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Wheels and Tires"
    ]
@@ -21490,7 +21061,6 @@
     "3gEWPB4rTtA"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
     "Parts/Talaria Parts/Upgrade parts",
@@ -21965,9 +21535,7 @@
    "short": "Sur-Ron pedal conversion kit with chain drive: chain, pedals, bottom bracket and crank arms. Everything you need to add pedals.",
    "desc": "<ul>\n<li>&nbsp;Pedal conversion kit for the Sur-Ron with chain drive.</li>\n<li>Includes chain, pedals, bottom bracket, and crank arms.</li>\n<li><strong>Hardware is not included</strong>.</li>\n</ul>\n<p>Everything you need to switch your Sur-Ron MX to a working pedal system.&nbsp; A simple install that takes around an hour, this kit includes crank arms, pedals, chain, and bottom bracket with 28T chainring.&nbsp;</p>\n<p>For documentation and installation see <a href=\"https://electricbike.com/forum/forum/knowledge-base/surron/67934-sur-ron-modifications-adjustments-tips-tricks?p=78992#post78992\">this page</a></p>\n<p><strong>NOTE:</strong> The Pedal System also works with 42T, 48T, 54T &amp; 60T sprocket but you will need a chain extension that is not included!&nbsp; Bearings are not sealed so lube is required.</p>",
    "videos": [],
-   "cats": [
-    "Parts/Sur-Ron Parts"
-   ]
+   "cats": []
   },
   {
    "id": 2272,
@@ -22134,9 +21702,7 @@
    "short": "Sur-Ron- Talaria DNM Volcano Replacement Fork. Compatibility: This is an official OEM Replacement part for most Talaria models including XXX, XXX.",
    "desc": "<p>Compatibility: This is an official OEM Replacement part for most Talaria models including <strong>XXX, XXX Pro, MX3</strong>, and <strong>MX4</strong>. Also fits <strong>SurRon X</strong>.&nbsp;</p>\n<ul>\n<li><strong>STAR NUT NOT INCLUDED&nbsp;</strong></li>\n<li>Inverted Fork</li>\n</ul>",
    "videos": [],
-   "cats": [
-    "Parts/Sur-Ron Parts"
-   ]
+   "cats": []
   },
   {
    "id": 2120,
@@ -22221,7 +21787,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Sur-Ron Parts"
    ]
@@ -22727,7 +22292,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
     "Parts/Sur-Ron Parts",
     "Parts/Sur-Ron Parts/Replacement Parts"
@@ -23717,7 +23281,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -23786,7 +23349,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -23948,7 +23510,6 @@
    "desc": "<div>\n<p>OEM part · 19 inch tubes</p>\n<p>Replacement inner tubes for stock 19 inch Talaria and Sur-Ron wheels.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria 19 inch wheels</li>\n<li>✓Stock Sur-Ron 19 inch wheels</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Front tube fits 19 x 2.25 to 2.5 inch tires.</li>\n<li>•Rear tube fits 19 x 2.75 to 3 inch tires.</li>\n<li>•Ordering for a stock Sur-Ron? Choose front for both wheels.</li>\n</ul>\n<h3>Talaria part numbers</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Front tube, 19 inch</td>\n<td>31323-56000-000</td>\n</tr>\n<tr>\n<td>Rear tube, 19 inch</td>\n<td>31333-56000-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -23997,7 +23558,6 @@
    "desc": "<p>This connector is used on the battery side.&nbsp;</p>\n<p>Original Talaria Replacement Part</p>\n<p>DIFFICULT INSTALL - PROFESSIONAL INSTALL IS RECOMMENDED - DO NOT ATTEMPT TO INSTALL THIS IF YOU ARE UNSURE&nbsp;</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -24040,7 +23600,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3 and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;(discontinued on late 2025 MX3/4)&nbsp;</p>\n<p>Part No.&nbsp;43071-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -24085,7 +23644,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Lower cover , sits directly behind gearbox</li>\n<li>Mounts with M5x10mm hardware (not included)</li>\n<li>Compatible with the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;MX4<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a>&nbsp;and MX5</li>\n<li>Part No. 32892-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -24132,7 +23690,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -24178,7 +23735,6 @@
     "4KyJlm2zpC8"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -24224,7 +23780,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -24272,7 +23827,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -24320,7 +23874,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -24365,7 +23918,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -24413,7 +23965,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -24461,7 +24012,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -24555,7 +24105,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -24601,7 +24150,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -24649,7 +24197,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -24698,7 +24245,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -24931,7 +24477,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Complete brake</p>\n<p>A complete e-brake assembly for the Talaria Sting MX4 and XXX: master cylinder, hose, caliper and pads, ready to bolt on. These calipers have the OEM blue piston rings.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria Sting MX4</li>\n<li>✕MX3: <a href=\"https://lunacycle.com/talaria-mx3-complete-e-brake-assembly-with-caliper/\">get the MX3 version</a></li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•Master cylinder and lever</li>\n<li>•Hose</li>\n<li>•Caliper</li>\n<li>•Brake pads</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Just need the lever blade? <a href=\"https://lunacycle.com/talaria-e-brake-lever/\">Get it here</a>. Just the e-brake assembly? <a href=\"https://lunacycle.com/talaria-e-brake-assembly/\">Get it here</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Complete brake assembly</td>\n<td>35530-56A01-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -25060,7 +24605,7 @@
    "avail": "in",
    "stock": null,
    "imgs": [
-    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/6af2bc80-cd2e-013f-3a7a-1641809e4685/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
+    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/354b6d80-cdfe-013f-29e5-4a0edb588e5f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
    ],
    "crumbs": [
     [
@@ -25088,7 +24633,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -25133,7 +24677,6 @@
    "desc": "<div>\n<p>OEM Talaria part · DNM USD-8 fork</p>\n<p>The replacement brake adapter for the DNM USD-8 fork that came on some Talaria bikes.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria bikes with the DNM USD-8 fork</li>\n<li>✕Talaria Factory forks (most recent Talaria models ship with these)</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Hardware not included.</li>\n<li>•Check the brand on your fork before ordering.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>DNM brake adapter</td>\n<td>43751-56001-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
@@ -25181,7 +24724,6 @@
    "desc": "<div>\n<p>OEM Talaria part · DNM fork</p>\n<p>The lower crown with steerer tube for the DNM fork that came on some Talaria bikes.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria bikes with the DNM fork</li>\n<li>✕Talaria Factory forks (most recent Talaria models ship with these)</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Star nut and clamp hardware not included.</li>\n<li>•Have an RST fork? <a href=\"https://lunacycle.com/talaria-rst-fork-lower-crown-with-steerer-tube/\">Get the RST lower crown here</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>DNM lower crown</td>\n<td>40481-56001-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
@@ -25229,7 +24771,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
@@ -25277,7 +24818,6 @@
    "desc": "<div>\n<p>OEM part · DNM USD-8 fork</p>\n<p>The replacement preload knob for DNM USD-8 forks.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria MX3 and XXX with the DNM USD-8 fork</li>\n</ul>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -25350,7 +24890,6 @@
     "AGETrJn-hko"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -25399,7 +24938,6 @@
     "om_eki1oI9s"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -25464,7 +25002,6 @@
     "AGETrJn-hko"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -25511,7 +25048,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Factory fork</p>\n<p>The axle bolt for the Talaria Factory front fork.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Any Talaria with a Talaria Factory front fork</li>\n<li>✓Talaria XXX Mini</li>\n<li>✕DNM and RST forks</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Fast Ace axle bolts also work as a replacement.</li>\n<li>•Need the whole axle? <a href=\"https://lunacycle.com/talaria-factory-fork-axle/\">Get the Factory fork axle here</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Fork axle bolt</td>\n<td>40487-56005-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 8, item 10</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -25560,7 +25096,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Factory fork axle</p>\n<p>The replacement front axle for the stock Talaria Factory fork. Works on every model except the MX5 Pro.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria bikes with the <a href=\"https://lunacycle.com/talaria-sting-factory-fork-for-talaria-and-surron/\">stock Talaria Factory fork</a></li>\n<li>✓Talaria XXX, XXX Pro and XXX Mini with the stock Talaria Factory fork (every XXX Pro and XXX Mini came with it)</li>\n<li>✕MX5 Pro: <a href=\"https://lunacycle.com/talaria-sting-mx5-pro-factory-fork-axle/\">get the MX5 Pro axle</a></li>\n<li>✕XXX with a DNM fork: <a href=\"https://lunacycle.com/replacement-surron-axle-and-bolts/\">get the DNM axle</a></li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Factory fork axle</td>\n<td>40486-56005-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 8, item 9</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -25605,7 +25140,6 @@
    "desc": "<ul>\n<li>Compatible with both the&nbsp;<a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R</a>&nbsp;that have the Factory Talaria Fork</li>\n<li>This holds the fork to the damper / coil assembly - <strong>NOT AN AXLE BOLT <strong>WILL NOT FIT MX5</strong></strong></li>\n<li>Part No.&nbsp;42716-56A00-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -25651,7 +25185,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Factory fork</p>\n<p>The lower plastic fork guards for the stock Talaria Factory fork.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX, MX3 and MX4 R with the stock Talaria Factory fork</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria MX5 (will work in a pinch)</li>\n<li>✕DNM forks</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•M6 x 12 mm hardware not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Fork lower guards</td>\n<td>40499-56005-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 8, item 5</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -25697,7 +25230,6 @@
    "desc": "<ul>\n<li>OEM Main oil seals for the Talaria Factory Fork</li>\n<li>Dust seals not included</li>\n<li>Includes enough (2 pcs) for 1 fork.&nbsp;</li>\n<li>Fits Factory Forks which came installed on MX3, MX4 and MX5</li>\n<li>DOES NOT FIT MINI TALARIA FACTORY FORK WHICH CAME INSTALLED ON XXX</li>\n<li>Part No.&nbsp;40492-56005-000 </li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -25745,7 +25277,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fast Ace fork</p>\n<p>The front axle for Talaria bikes with a Fast Ace fork.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria bikes with a Fast Ace front fork</li>\n<li>✕DNM, RST or Talaria Factory forks</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Have a Talaria Factory fork? <a href=\"https://lunacycle.com/talaria-factory-fork-axle/\">Get the Factory fork axle here</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Fast Ace fork axle</td>\n<td>40486-56002-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -25793,7 +25324,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -25841,7 +25371,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -25901,7 +25430,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Footpeg mount</p>\n<p>The silver footpeg mount (connector) for the Talaria Sting and XXX. Mount only.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria Sting MX3, MX4 and MX5</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Hardware not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Footpeg mount (silver)</td>\n<td>40621-56000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 4 (Footpegs), item 4</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -25949,7 +25477,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -25997,7 +25524,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -26042,7 +25568,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26090,7 +25615,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits every Talaria</p>\n<p>The factory front fender. It fits every Talaria: MX3, MX4, MX5, XXX and XXX Pro.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX and XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria MX3, MX4 and MX5</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Mounting hardware not included. You need 3 M6 x 15 mm button head bolts: <a href=\"https://lunacycle.com/talaria-front-fender-mounting-hardware/\">get the fender hardware kit</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Front fender</td>\n<td>32010-56000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 8, item 19</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26138,7 +25662,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
@@ -26191,7 +25714,6 @@
     "G8u7_XrJBCI"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -26236,7 +25758,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits all Talaria bikes</p>\n<p>The factory Talaria grip set in black, left and right.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓All Talaria XXX models</li>\n<li>✓All Talaria Sting models</li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•Left grip</li>\n<li>•Right grip</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Grip set</td>\n<td>35250-56000-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26283,7 +25804,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits all Talaria models</p>\n<p>The alloy handlebar end plug. It wedges into the bar end to protect it.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓All Talaria XXX models</li>\n<li>✓All Talaria Sting models</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Handlebar end plug</td>\n<td>35220-56000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 6 (Handlebar), item 7</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26303,7 +25823,7 @@
    "avail": "in",
    "stock": null,
    "imgs": [
-    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/6af2bc80-cd2e-013f-3a7a-1641809e4685/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
+    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/354b6d80-cdfe-013f-29e5-4a0edb588e5f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
    ],
    "crumbs": [
     [
@@ -26331,7 +25851,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -26377,7 +25896,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -26423,7 +25941,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26471,7 +25988,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26519,7 +26035,6 @@
    "desc": "<p>OEM Talaria XXX PRO and MX5 Horn and Light Switch<br>Note: Light Function Switch only works on MX5 and the XXX PRO (<strong>will&nbsp;not&nbsp;work on the&nbsp;</strong>MX4 or XXX)<br>For XXX version click (&nbsp;<a href=\"https://lunacycle.com/talaria-xxx-replacement-horn-switch/?searchid=1786745\">HERE</a>&nbsp;)<br>For MX4 version click (&nbsp;<a href=\"https://lunacycle.com/talaria-mx4-horn-switch/?searchid=1786747\">HERE</a>&nbsp;)<br>For MX3 version click (&nbsp;<a href=\"https://lunacycle.com/talaria-sting-mx3-horn-switch/?searchid=1786748\">HERE</a>&nbsp;)</p>\n<p>Part No.&nbsp;50391-56C00-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -26564,7 +26079,6 @@
    "desc": "<p>There are 2 versions of the MX4 harness</p>\n<p>This adapter allows you to use the Black connector horn switch on bikes with the red connector coming out of the bike&nbsp;</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -26609,7 +26123,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits all Talaria models</p>\n<p>A plug-and-play replacement horn for every Talaria model.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓All Talaria XXX models</li>\n<li>✓All Talaria Sting models</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Horn</td>\n<td>50070-5600Z-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26659,7 +26172,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26707,7 +26219,6 @@
    "desc": "<ul>\n<li>OEM Talaria Kickstand cutoff sensor</li>\n<li>Compatible with all Talaria models</li>\n<li>Disables the throttle when kickstand is down&nbsp;</li>\n<li>Part No. 50200-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -26754,7 +26265,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26853,7 +26363,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -26885,10 +26394,6 @@
      "/talaria-parts/"
     ],
     [
-     "Stock Parts",
-     "/stock-parts/"
-    ],
-    [
      "Talaria Komodo 18'' Bare Rear wheel",
      "/talaria-komodo-18-bare-rear-wheel/"
     ]
@@ -26902,8 +26407,7 @@
    ],
    "cats": [
     "Parts",
-    "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts"
+    "Parts/Talaria Parts"
    ]
   },
   {
@@ -26931,10 +26435,6 @@
      "/talaria-parts/"
     ],
     [
-     "Stock Parts",
-     "/stock-parts/"
-    ],
-    [
      "Talaria Komodo 21'' Bare Front Wheel",
      "/talaria-komodo-21-bare-front-wheel/"
     ]
@@ -26948,8 +26448,7 @@
    ],
    "cats": [
     "Parts",
-    "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts"
+    "Parts/Talaria Parts"
    ]
   },
   {
@@ -26977,10 +26476,6 @@
      "/talaria-parts/"
     ],
     [
-     "Stock Parts",
-     "/stock-parts/"
-    ],
-    [
      "Talaria Komodo Axle Bolt",
      "/talaria-komodo-axle-bolt/"
     ]
@@ -26992,8 +26487,7 @@
    "videos": [],
    "cats": [
     "Parts",
-    "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts"
+    "Parts/Talaria Parts"
    ]
   },
   {
@@ -27021,10 +26515,6 @@
      "/talaria-parts/"
     ],
     [
-     "Stock Parts",
-     "/stock-parts/"
-    ],
-    [
      "Talaria Komodo Maxxis Front Tire",
      "/talaria-komodo-maxxis-front-tire/"
     ]
@@ -27038,8 +26528,7 @@
    ],
    "cats": [
     "Parts",
-    "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts"
+    "Parts/Talaria Parts"
    ]
   },
   {
@@ -27067,10 +26556,6 @@
      "/talaria-parts/"
     ],
     [
-     "Stock Parts",
-     "/stock-parts/"
-    ],
-    [
      "Talaria Komodo Maxxis Rear Tire",
      "/talaria-komodo-maxxis-rear-tire/"
     ]
@@ -27083,8 +26568,7 @@
     "65zTC_rQOvY"
    ],
    "cats": [
-    "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts"
+    "Parts/Talaria Parts"
    ]
   },
   {
@@ -27111,10 +26595,6 @@
     [
      "Talaria Parts",
      "/talaria-parts/"
-    ],
-    [
-     "Stock Parts",
-     "/stock-parts/"
     ],
     [
      "Talaria Komodo Replacement Rotor",
@@ -27145,8 +26625,7 @@
    "videos": [],
    "cats": [
     "Parts",
-    "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts"
+    "Parts/Talaria Parts"
    ]
   },
   {
@@ -27174,10 +26653,6 @@
      "/talaria-parts/"
     ],
     [
-     "Stock Parts",
-     "/stock-parts/"
-    ],
-    [
      "Talaria Komodo Rotor Bolt Kit",
      "/talaria-komodo-rotor-bolt-kit/"
     ]
@@ -27189,8 +26664,7 @@
    "videos": [],
    "cats": [
     "Parts",
-    "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts"
+    "Parts/Talaria Parts"
    ]
   },
   {
@@ -27297,7 +26771,6 @@
    "desc": "<div>\n<p>Talaria large color display · XXX and MX4</p>\n<p>The larger color display from European Talaria models. It replaces the small stock display on US-market XXX and MX4 bikes, is easier to read, and comes with a handlebar switch that adds high and low beam on the XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria Sting MX4</li>\n<li>✕Talaria MX3 and MX5</li>\n<li>✕Early MX4s with the blue display connector</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Large color display</td>\n<td>50391-54001-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Full details and setup instructions</h3>\n<div>\n<ul>\n<li>Blacked out Talaria logo for subtlety</li>\n<li>Compatible with MX4 Talaria <a href=\"https://lunacycle.com/XXX/\">XXX</a>&nbsp;and XXX Pro</li>\n<li>Compatible with MX4 NOTE : Not compatible on early MX4s that use the blue display connector</li>\n<li>High contrast OLED display for clear view day and night&nbsp;</li>\n<li><strong>DOES NOT WORK ON MX5 OR MX3 !!!</strong></li>\n</ul>\n\n<p>This is a larger display option popular in European Talaria models. This will replace the smaller display that comes stock with USA mx4 and xxx.&nbsp; The displays is controlled by an included handlebar switch... the switch will also enable the XXX to have both high and low beam lights.&nbsp;</p>\n<p>This is a more featured display with more options and easier to read.</p>\n<p>Incompatibility note: May not be compatible with aftermarket handlebars like Warp9, or any other bars that are larger than normal</p>\n<p><strong>SETUP INSTRUCTIONS</strong></p>\n<p>Once you install the display you need to change the wheel size and the gear ratio depending on you bike model and wheel set.</p>\n<p>By default it is set for a stock Mx4</p>\n<p>Stock XXX / XXX Pro is 17 inch wheels and 1:6.9 gear ratio</p>\n<p>Stock Mx4 is 19 inch and 1:8.4 gear ratio</p>\n<p>Part No.&nbsp;50391-54001-000 (display)&nbsp;50391-54001-000 (switch)</p>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/Upgrade parts"
@@ -27344,7 +26817,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -27392,7 +26864,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -27461,7 +26932,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Front hub</p>\n<p>The factory front hub for Talaria MX wheels.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria Sting MX3 and MX4 R</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Front hub</td>\n<td>31021-5600Z-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -27525,7 +26995,6 @@
     "AGETrJn-hko"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -27569,7 +27038,6 @@
    "desc": "<p>Stock OEM Replacement part.<br>Compatible with Talaria <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;Only<br>For the Talaria MX4 Controller (<a href=\"https://lunacycle.com/talaria-mx4-controller/\">Click Here</a>)<br>For the Talaria XXX Controller (<a href=\"https://lunacycle.com/talaria-xxx-replacement-controller/\">Click Here</a>)</p>\n<p>Part No. 24000-56015-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -27625,7 +27093,6 @@
    "desc": "<p>E-Brake Assembly compatible with Talaria STING MX3<br>For the MX4 Version (<a href=\"https://lunacycle.com/talaria-e-brake-assembly/\">Click Here</a>)</p>\n<p>For a Complete Brake that includes a hose and caliper (<a href=\"https://lunacycle.com/talaria-black-e-brake-assembly/\">Click Here</a>)<br>For just the Lever Blade (<a href=\"https://lunacycle.com/talaria-e-brake-lever/\">Click Here</a>)</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -27733,7 +27200,6 @@
     "Aj07S2gOdUk"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -27779,7 +27245,6 @@
    "desc": "<p>Fits Talaria <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and Old MX4 check pics of connector before ordering&nbsp;<br><br></p>\n<p>Part No.&nbsp;51080-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -27824,7 +27289,6 @@
    "desc": "<p>Fits Talaria <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a> Only<br>Throttle for the Talaria XXX and MX4 can be purchased <a href=\"https://lunacycle.com/talaria-mx4-xxx-throttle/\">here</a><br>Grip not included<br>OEM Replacement of stock Talaria MX3 throttle</p>\n<p>Part No.&nbsp;50180-5601B-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -27869,7 +27333,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -27916,7 +27379,6 @@
    "desc": "<ul>\n<li>Stock OEM Replacement part.</li>\n<li>Compatible with Talaria <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a><a href=\"https://lunacycle.com/talaria-sting-mx3/\"><br></a></li>\n<li>Part No.&nbsp;24000-56A03-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -27961,7 +27423,6 @@
    "desc": "<ul>\n<li><strong>Official OEM Replacement part</strong></li>\n<li><strong>Compatible with the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp; MX4&nbsp; (Also fits Sur-Ron) Will NOT fit XXX PRO</strong></li>\n<li><strong>550lb Spring</strong></li>\n<li><strong>10.5'' Eye to Eye</strong></li>\n<li><strong>3.5'' Stroke</strong></li>\n<li><strong>23.88x8mm bushings</strong></li>\n<li><strong>Compression and Rebound adjustments</strong></li>\n<li><strong>No decals so it looks good on any model bike&nbsp;</strong></li>\n<li><strong>Part No.&nbsp;42600-56003-000</strong></li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -28006,7 +27467,6 @@
    "desc": "<p>OEM Replacement Part for the Talaria MX3 MX4&nbsp;</p>\n<p>Part No.&nbsp;42053-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -28054,7 +27514,6 @@
    "desc": "<p>OEM Talaria MX4 Horn switch&nbsp;</p>\n<p>For MX3 version click&nbsp;<a href=\"https://lunacycle.com/talaria-sting-mx3-horn-switch/\">HERE</a></p>\n<p>For MX5 version click&nbsp;<a href=\"https://lunacycle.com/talaria-mx5-horn-and-light-switch/\">HERE</a></p>\n<p>For XXX version click <a href=\"https://lunacycle.com/talaria-xxx-replacement-horn-switch/?searchid=1786745\">HERE</a></p>\n<p>Part No.&nbsp;50077-56A00-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -28097,7 +27556,6 @@
    "desc": "<p>Compatible with Talaria Mx4 bikes that have BLUE display connector<br>This adapter converts your harness to the modern MX4 Black connectors including the use of XXX style headlight&nbsp;<br>For the XXX headlight and adapter click <a href=\"https://lunacycle.com/talaria-sting-front-headlight-conversion-kit/?searchid=2348951&amp;search_query=light\">HERE&nbsp;</a></p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -28143,7 +27601,6 @@
    "desc": "<ul>\n<li>Stock Official OEM Replacement Motor</li>\n<li>Compatible with Talaria <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a><a href=\"https://lunacycle.com/talaria-sting-mx3/\"><br></a></li>\n<li>IPM Motor</li>\n<li>Part No.&nbsp;20000-56A00-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -28188,7 +27645,6 @@
    "desc": "<p>Official OEM Replacement Stem for the Talaria STING MX3 , MX4 .<br>Includes Hardware</p>\n<p>Part No.&nbsp;35230-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -28224,8 +27680,8 @@
      "/talaria-parts/"
     ],
     [
-     "Stock Parts",
-     "/stock-parts/"
+     "MX4 OEM Parts",
+     "/mx4-oem-parts/"
     ],
     [
      "Talaria MX4 Sticker Kit",
@@ -28259,7 +27715,6 @@
    "desc": "<p>Official Talaria Sticker kit for the Sting&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>.</p>\n<p>Now Available in Red, Olive and Blue</p>\n<p>Made from high quality 3M material.&nbsp;</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -28329,7 +27784,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Black spokes</p>\n<p>Factory black spokes for the stock Talaria XXX and MX4 wheels, sold one at a time. Pick the length that matches your wheel.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria Sting MX3 and MX4</li>\n<li>✕Talaria MX5</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•17 inch rear (184 mm): all XXX rear wheels, supermoto or dirt</li>\n<li>•17 inch front (192 mm): any XXX with the supermoto front wheel</li>\n<li>•19 inch front (215 mm): stock XXX Pro, XXX with MX off-road wheels, or any MX3 or MX4 front</li>\n<li>•19 inch rear (212 mm): MX3 and MX4 only</li>\n<li>•Spokes are black; nipples are silver. Price is per spoke.</li>\n<li>•Spoke lengths are not measured tip to tip.</li>\n<li>•Need all-silver spokes? <a href=\"https://lunacycle.com/surron-talaria-mx-replacement-spokes/\">Get the silver version here</a>.</li>\n</ul>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Sur-Ron Parts/Replacement Parts"
@@ -28377,7 +27831,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -28422,7 +27875,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -28513,7 +27965,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -28560,7 +28011,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -28622,7 +28072,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -28668,7 +28117,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -28734,7 +28182,6 @@
     "uIGMEzQqmh4"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -28780,7 +28227,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -28825,7 +28271,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29063,7 +28508,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29108,7 +28552,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29196,7 +28639,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29285,7 +28727,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29330,7 +28771,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29463,7 +28903,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29508,7 +28947,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29553,7 +28991,6 @@
    "desc": "<p>OEM Replacement Chain for Talaria MX5</p>\n<p>428 Chain 108 links&nbsp;</p>\n<p>Includes Master Link</p>\n<p>Fits stock 48 Tooth sprocket only&nbsp;</p>\n<p>For the&nbsp;<a href=\"https://lunacycle.com/talaria-mx5-pro/\">Talaria MX5</a> Only (For the MX3/MX4&nbsp;<a href=\"https://lunacycle.com/talaria-sting-replacement-420-o-ring-chain/\">Click Here</a>, and for the XXX <a href=\"https://lunacycle.com/talaria-xxx-replacement-420-o-ring-chain/\">Click Here</a>)<br><br></p>\n<p>Part No.&nbsp;31356-56C00-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29782,7 +29219,6 @@
     "rb0s6gfokNc"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29828,7 +29264,6 @@
    "desc": "<p>Replacement Front Axle for the Talaria <a href=\"https://lunacycle.com/talaria-mx5-pro/\">Sting MX5 Pro</a>.<br>If you&nbsp;need a Talaria Factory Fork Front Axle for another Model of Bike (<a href=\"https://lunacycle.com/talaria-factory-fork-axle/\">Click Here</a>)<br>Comes with both axle and bolt<br>Part No.&nbsp;40486-56C05-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29879,7 +29314,6 @@
     "JgSGYe1pNe8"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29923,7 +29357,6 @@
    "desc": "<p>OEM Replacement Front Wheel Bushings for Talaria MX5</p>\n<p>20mm front wheel spacers for the MX5</p>\n<p>Includes Left and Right&nbsp;</p>\n<p>See video <a href=\"https://youtu.be/5gk6TQyeQmQ?si=hZ_oeDAeoWcbhLHM\">HERE </a>for correct placement and install&nbsp;</p>\n<p>Part No.&nbsp;31026-56C00-000 (left)</p>\n<p>Part No.&nbsp;31027-56C00-000 (right)</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -29974,7 +29407,6 @@
     "G8u7_XrJBCI"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30023,7 +29455,6 @@
     "4BGMLQ3G0Q0"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30068,7 +29499,6 @@
    "desc": "<p>Original Talaria Replacement Axle for the Talaria&nbsp;<a href=\"https://lunacycle.com/talaria-mx5-pro/\">MX5 Pro</a><br>Axle nut&nbsp;<strong>not</strong> included&nbsp;(M12x1.25)<br>For other Talaria Models please ( <a href=\"https://lunacycle.com/talaria-sting-rear-axle/\">click here</a> )<br>Part No. 13191-56C00-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30168,7 +29598,6 @@
     "G8u7_XrJBCI"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30302,7 +29731,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30413,7 +29841,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30483,7 +29910,6 @@
    "desc": "<p>OEM Replacement Peg for the MX5</p>\n<p>Select side needed or save on a set.</p>\n<p>Mounting hardware and spring not included&nbsp;</p>\n<p>Part No.&nbsp;40620-56A03-000 (left)</p>\n<p>Part No.&nbsp;40640-56A03-000 (right)</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30575,7 +30001,6 @@
     "Parts",
     "Parts/Talaria Parts",
     "Parts/Talaria Parts/Seats",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30622,7 +30047,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30667,7 +30091,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30712,7 +30135,6 @@
    "desc": "<p>OEM Replacement Color Display from Talaria</p>\n<p>OEM For the <a href=\"https://lunacycle.com/talaria-mx5-pro/\">Talaria MX5</a>&nbsp;and XXX Pro (For Other Models <a href=\"https://lunacycle.com/talaria-mx3-mx4-and-xxx-dash-display/\">Click Here</a>)</p>\n<p>Gear ratio for MX5 with stock 48t sprocket is 1:9.1 19'' wheel&nbsp;</p>\n<p>Gear ratio for XXX Pro with stock sprocket 1: 6.9 17'' rear wheel&nbsp;</p>\n<p>For an protective alloy case click <a href=\"https://lunacycle.com/luna-cnc-chamfered-talaria-display-holder/?showHidden=true\">HERE</a></p>\n<p>Part No.&nbsp;50300-56C00-000</p>\n<p><strong>Compatibility</strong></p>\n<p>Can be installed as an upgrade on standard XXX and MX4 (speed will show slightly less than black and white dash due to changes in saved gear ratios )</p>\n<p>Also usable with XXX Mini, but you would lose the regen brake lever function</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -30757,7 +30179,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -30805,7 +30226,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -30853,7 +30273,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -30904,7 +30323,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -30954,7 +30372,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -31002,7 +30419,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -31049,7 +30465,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Rear axle</p>\n<p>The factory rear axle and its M12 x 1.25 nut for the Talaria XXX, MX3 and MX4.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria Sting MX3 and MX4</li>\n<li>✕Talaria MX5</li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•Rear axle</li>\n<li>•Axle nut, M12 x 1.25</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Want to save weight? <a href=\"https://lunacycle.com/talaria-titanium-upgraded-rear-axle/\">See the titanium rear axle</a>.</li>\n</ul>\n<h3>Talaria part numbers</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Rear axle</td>\n<td>13191-56A00-000</td>\n</tr>\n<tr>\n<td>Axle nut</td>\n<td>10045-56000-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -31117,7 +30532,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -31164,7 +30578,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -31212,7 +30625,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -31260,7 +30672,6 @@
     "8psK9nuiVPs"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -31303,7 +30714,6 @@
    "desc": "<ul>\n<li>Compatible with XXX&nbsp;<a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R</a>&nbsp;and MX5 that have the Factory Talaria Fork</li>\n<li>Also fits Fastace fork and most crown bolts&nbsp;</li>\n<li>Does not fit DNM&nbsp;</li>\n<li>Includes 4 bolts&nbsp;</li>\n<li>M6x20mm Socket head</li>\n<li>Made from&nbsp;18-8&nbsp;stainless&nbsp;steel,&nbsp;these screws have good chemical resistance</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -31373,7 +30783,6 @@
    "desc": "<p>Official OEM Replacement PEG for the Talaria STING. Fits all Talaria models including MX5</p>\n<p>Part No. 40640-5600Z-000 (right)&nbsp;40620-5600Z-000 (kickstand left)</p>\n\n<p>Part No. 40640-5600Z-002&nbsp;(black - right)&nbsp;40620-56000-002&nbsp;(black - kickstand left)</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -31423,7 +30832,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts/Seats",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -31608,7 +31016,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -31653,7 +31060,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -31698,7 +31104,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -31821,7 +31226,6 @@
    "desc": "<ul>\n<li>OEM 60v 43.2ah (45ah) Talaria Mx4 Battery&nbsp;</li>\n<li>LG 50LT cells</li>\n<li>Advanced smart BMS for the ultimate in reliability and protection</li>\n<li>State of charge meter on the battery</li>\n<li>Aluminum enclosure protects your cells from shock, vibration and repels water</li>\n<li>31 pounds</li>\n<li>15\"x6.75\"x5.5\"&nbsp;</li>\n</ul>\n<p>This will work as an extra battery in the Talaria MX4 and MX3 . Those with an MX3 will see an increase in range (not power)</p>\n<p>Charger not included. Add the Talaria XXX and Sting Charger above for $100, or buy it separately <a href=\"https://lunacycle.com/talaria-xxx-and-sting-charger/\">here</a>&nbsp;</p>\n<p>Part No.&nbsp;23000-56A00-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -31882,7 +31286,6 @@
    "desc": "<div>\n<p>OEM Talaria part · 220 mm rotors</p>\n<p>Factory 220 mm brake rotors for the Talaria XXX, MX4 and 2025 MX3. The rear only fits wheels with Talaria's special bolt pattern.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX and XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria Sting MX4</li>\n<li>✓2025 Talaria MX3</li>\n<li>✕Smaller 203 mm setups: <a href=\"https://lunacycle.com/talaria-sting-mx3-replacement-rotor/\">get the 203 mm rotor</a></li>\n<li>✕MX5: <a href=\"https://lunacycle.com/talaria-mx5-replacement-rotor/\">get the MX5 rotor</a></li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Mounting hardware not included (front M5 x 10, rear M6 x 12).</li>\n<li>•Check your rotor size before you order.</li>\n</ul>\n<h3>Talaria part numbers</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Front rotor, 220 mm</td>\n<td>35470-56A70-000</td>\n</tr>\n<tr>\n<td>Rear rotor, 220 mm</td>\n<td>35591-56A70-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -31927,7 +31330,6 @@
    "desc": "<p>These Rubber Inserts Prevent Battery from Moving and Rattling Around During Rides.</p>\n<p>Original Talaria Replacement Part works&nbsp; for the Sting MX3 and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>.</p>\n<p>Part No.&nbsp;12127-56000-000 and&nbsp;12126-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -31971,7 +31373,6 @@
    "desc": "<ul>\n<li>OEM Replacement Part</li>\n<li>Helps prevent battery movement&nbsp;</li>\n<li>Includes double sided 3M adhesive </li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R</a></li>\n<li>Part No.&nbsp;12121-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -32063,7 +31464,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -32108,7 +31508,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a> and MX4<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a>&nbsp;<strong>WILL NOT FIT MX5</strong></li>\n<li>Part No.&nbsp;32871-56001-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -32152,7 +31551,6 @@
    "desc": "<p>OEM Replacement Part<br>Used to prevent battery movement from the backside<br>Mounts using M5x15mm hardware (not included)<br>Compatible with both the MX3 and MX4</p>\n<p>Part No. 12124-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -32197,7 +31595,6 @@
    "desc": "<ul>\n<li>Official OEM replacement battery tray.&nbsp;</li>\n<li>Compatible with the Talaria STING <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;,&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;and MX5</li>\n<li>Hardware not included (QTY: 5 m6x12mm)&nbsp;</li>\n<li>Part No.&nbsp;42092-56001-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -32244,7 +31641,6 @@
    "desc": "<p>This clip secures the rear brake hose to the swingarm and the rear light wires to the frame&nbsp;</p>\n<p>M6x10mm hardware included</p>\n<p>Original Talaria Replacement Part for the Sting <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>.</p>\n<p>Part No.&nbsp;43352-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -32320,7 +31716,6 @@
     "AGETrJn-hko"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -32367,7 +31762,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -32414,7 +31808,6 @@
    "desc": "<p>Includes Plastic Chain Guard and the Metal Mounting Bracket (Hardware not included)</p>\n<p>Original Talaria Replacement Part for the Sting MX3 and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>.</p>\n<p>Part No.&nbsp;40436-56000-002 (mount)&nbsp;43010-56000-000 (guard)</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -32458,7 +31851,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Compatible with the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;MX4&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a>&nbsp;and MX5</li>\n<li>Protects the underside of the swingarm from chain slap&nbsp;</li>\n<li>Part No.&nbsp;12631-56A00-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -32502,7 +31894,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Includes a Left and Right Mount&nbsp;</li>\n<li>Mounts using m6x10mm hardware (not included)</li>\n<li>Part No.&nbsp;43842-56000-000 (left)&nbsp;43843-56000-000 (right)</li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R</a></li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -32546,7 +31937,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3 4 5&nbsp;</p>\n<p>Part No.&nbsp;43921-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -32593,7 +31983,6 @@
    "desc": "<div>\n<p>OEM Talaria part · DC converter</p>\n<p>The DC converter that steps battery voltage down to power the lights, horn and display.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria Sting MX3, MX4 and MX5</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>DC converter</td>\n<td>50030-54001-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 15, item 17</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -32662,7 +32051,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Fork leg only&nbsp;</li>\n<li><a href=\"https://lunacycle.com/replacement-dnm-kke-axle-and-bolts/\">Axle</a> and crowns are NOT included&nbsp;</li>\n<li>Compatible with all Dnm USD-8 forks for Sur-Ron lbx XXX the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a> and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a></li>\n<li>Choose Left (Kickstand side) or Right (Red knob, Damper side)&nbsp;</li>\n<li>Part No.&nbsp;40490-56001-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -32705,7 +32093,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Sting</p>\n<p>The factory 13 tooth driving sprocket for the Talaria Sting MX3 and MX4.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria Sting MX3 and MX4</li>\n<li>✕Talaria MX5</li>\n<li>✕Talaria XXX: <a href=\"https://lunacycle.com/talaria-xxx-pro-drive-sprocket/\">get the XXX 14T sprocket</a></li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Driving sprocket, 13T</td>\n<td>22090-56000-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -32753,7 +32140,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Left Fork leg only (kickstand side of bike)</li>\n<li><a href=\"https://lunacycle.com/talaria-factory-fork-axle/\">Axle</a> and crowns are NOT included&nbsp;</li>\n<li>Compatible with all Factory forks which came on the&nbsp;<a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a> and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a></li>\n<li>Does not fit smaller XXX Factory fork&nbsp;</li>\n<li>Part No.&nbsp;40490-56005-000-L</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -32801,7 +32187,6 @@
     "JgSGYe1pNe8"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -32846,7 +32231,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Factory fork on Sting&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;and 2024 MX3 (Will not fit&nbsp;XXX)</p>\n<p>Fits 45mm Factory fork legs <strong>(will not fit XXX Mini Factory fork with 42mm legs)</strong></p>\n<p>Part No.&nbsp;40496-56005-000</p>\n<p><strong>DOES NOT FIT DNM FASTACE OR MINI FACTORY FORK (XXX)</strong></p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -32891,7 +32275,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Sits in front of battery and mounts Circuit breaker</li>\n<li>Mounts using M6x12mm hardware (not included)</li>\n<li>Alloy plate only to purchase adhesive rubber bumper click <a href=\"https://lunacycle.com/talaria-sting-battery-cushion/?ctk=f1ef9946-8fcc-4f8d-a142-2e6758530deb&amp;showHidden=true\">here</a></li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and MX4&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a></li>\n<li>Part No.&nbsp;43091-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -33021,7 +32404,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
@@ -33069,7 +32451,6 @@
    "desc": "<p>Used to Check Oil Levels inside the Gearbox</p>\n<p>Original Talaria Replacement Part for the Sting MX3 <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;MX5</p>\n<p>Part No.&nbsp;22074-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33116,7 +32497,6 @@
     "B5ncsuLL-3U"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33161,7 +32541,6 @@
    "desc": "<p>Replacement gearbox cover for the Talaria STING MX4 MX5 and MX3</p>\n<p>Part No.&nbsp;42052-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33207,7 +32586,6 @@
    "desc": "<p>Official OEM Replacement Gearbox oil drain plug.<br>Fits any Talaria STING with a gearbox (MX3, MX4 ,and MX5)</p>\n<p>Part No. 22073-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33256,7 +32634,6 @@
     "G8u7_XrJBCI"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -33300,7 +32677,6 @@
    "desc": "<p>Official OEM replacement part for the Talaria STING MX4.&nbsp; <br>Replacement Gearbox Mounting plate.<br><br></p>\n<p>Part No.&nbsp;43846-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -33345,7 +32721,6 @@
    "desc": "<ul>\n<li>Compatible with <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;,&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;and MX5</li>\n<li>Includes ONE Mount Only</li>\n<li>m6x10mm hardware not included</li>\n<li>Part No.&nbsp;43951-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33392,7 +32767,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -33436,7 +32810,6 @@
    "desc": "<p>This clip closes the gearbox vent tube to prevent oil loss during transport.</p>\n<p>Original Talaria Replacement Part for the Sting MX3 and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>.</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -33480,7 +32853,6 @@
    "desc": "<p>Official OEM Replacement Gearbox Tube with Clip for the Talaria STING.&nbsp;</p>\n<p>Part No. 22085-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33527,7 +32899,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -33581,7 +32952,6 @@
     "JgSGYe1pNe8"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -33625,7 +32995,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3 MX4 and MX5</p>\n<p>Part&nbsp;No.&nbsp;32841-56002-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33670,7 +33039,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Includes bearings, seals and bushings</li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a> and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a></li>\n<li>Part No.&nbsp;42800-5600Z-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -33715,7 +33083,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33762,7 +33129,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33809,7 +33175,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33856,7 +33221,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33903,7 +33267,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -33999,7 +33362,6 @@
     "8psK9nuiVPs"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -34046,7 +33408,6 @@
    "desc": "<ul>\n<li><strong>Official OEM Replacement part</strong></li>\n<li><strong>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;MX4<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a>&nbsp;and MX5&nbsp;(Also fits Sur-Ron)<strong>Will NOT fit XXX PRO</strong></strong></li>\n<li><strong>450lb Spring</strong></li>\n<li><strong>10.5'' Eye to Eye</strong></li>\n<li><strong>3.5'' Stroke</strong></li>\n<li><strong>23.88x8mm bushings</strong></li>\n<li><strong>Compression and Rebound adjustments</strong></li>\n<li><strong>Part No.&nbsp;42600-56003-000</strong></li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -34089,7 +33450,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3 only.</p>\n<p>Not compatible with MX4 or XXX</p>\n<p>Part No.&nbsp;50077-56000-000</p>\n<p>For MX4 version click <a href=\"https://lunacycle.com/talaria-mx4-horn-switch/?searchid=1786749\">HERE</a></p>\n<p>For XXX version click <a href=\"https://lunacycle.com/talaria-xxx-replacement-horn-switch/?searchid=1786752\">HERE</a></p>\n<p>For MX5 version click <a href=\"https://lunacycle.com/talaria-mx5-horn-and-light-switch/?searchid=1786753\">HERE</a></p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -34137,7 +33497,6 @@
     "4BGMLQ3G0Q0"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -34198,7 +33557,6 @@
    "desc": "<ul>\n<li>Replacement Rotors for the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">Talaria Sting MX3</a>&nbsp;203mm&nbsp;</li>\n<li>Does not include hardware</li>\n<li>Original Talaria Replacement part</li>\n<li>Will not fit Sur-Ron rear wheel&nbsp;</li>\n<li>Part No.&nbsp;35591-56000-000&nbsp; (rear)&nbsp;35470-56000-000&nbsp; (front)</li>\n<li><strong>NOTE: <a href=\"https://lunacycle.com/220rotor/\">Upgraded Part is available for this product!</a></strong><br><br></li>\n<li><strong>Please note MX3 bikes purchased after 6-24 have bigger 220mm brake rotors from the factory (check your current size before ordering) 220mm MX3 discs can be found <a href=\"https://lunacycle.com/talaria-sting-and-xxx-220mm-rotor/?search_query=rotor\">HERE</a></strong></li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
@@ -34245,7 +33603,6 @@
     "8psK9nuiVPs"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -34295,7 +33652,6 @@
     "4BGMLQ3G0Q0"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -34340,7 +33696,6 @@
    "desc": "<p>Official OEM Replacement Peg Brace for the Talaria STING MX3,MX4 ,MX5 and Komodo .&nbsp;</p>\n<p>Part No.&nbsp;40650-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -34385,7 +33740,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3 4 5&nbsp;</p>\n<p>(Hardware not included)</p>\n<p>Part No.&nbsp;32882-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -34430,7 +33784,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Rear brake mount</p>\n<p>The rear brake mount with rotor guard. The guard is big enough to protect a 220 mm rotor from impacts.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria Sting MX3 and MX4</li>\n<li>✕Talaria MX5</li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•Rear brake mount</li>\n<li>•Rotor guard</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Brake mount and rotor guard</td>\n<td>31140-56A01-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -34475,7 +33828,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;MX5</p>\n<p>Hardware not included&nbsp;</p>\n<p>Part No.&nbsp;43411-56A00-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -34522,7 +33874,6 @@
    "desc": "<ul>\n<li>OEM Seat Rear Fender for 2024 model bikes</li>\n<li>Fits all Sting model Talaria bikes MX3/4/5</li>\n<li>Mounting hardware not included</li>\n<li>For the older style (shorter) model Click (<a href=\"https://lunacycle.com/talaria-sting-rear-stock-fender/\">HERE</a>)</li>\n<li>Part No.&nbsp;32431-56A00-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts"
    ]
   },
@@ -34565,7 +33916,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;and MX5&nbsp;</p>\n<p>Part No.&nbsp;51080-56A00-000</p>\n<p>*CHECK LIGHT CONNECTOR BEFORE ORDERING*</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -34610,7 +33960,6 @@
    "desc": "<p>Official OEM Replacement Part<br>Short version <br>Does not come with Alloy Mount, to purchase ( <a href=\"https://lunacycle.com/talaria-sting-rear-fender-mount/?ctk=f3d306c7-1695-44c2-b115-71606e3ae24c&amp;showHidden=true\">click here</a>&nbsp;)<br>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R<br></a>Part No.&nbsp;32431-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -34656,7 +34005,6 @@
     "GdPpW7RfxlU"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -34704,7 +34052,6 @@
     "MD9vTX-NSwo"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -34749,7 +34096,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;and MX5.</p>\n<p>Part No.&nbsp;40622-56000-000 (kickstand left)</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -34795,7 +34141,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Cutoff sensor magnet is NOT included .&nbsp;</li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;MX4&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a>&nbsp;and MX5</li>\n<li>Part No.&nbsp;40320-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -34840,7 +34185,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>&nbsp;and MX5.</p>\n<p>Part No. 40642-56000-000 (right)</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -34886,7 +34230,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Surrounds the front of the seat and houses the locking mechanism</li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and MX4&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a></li>\n<li>Part No. 32881-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -34932,7 +34275,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -34979,7 +34321,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35026,7 +34367,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35073,7 +34413,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -35119,7 +34458,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Alloy bash guard</li>\n<li>Mounts with m6x10mm and m6x25mm hardware (not included)</li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and MX4&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a>&nbsp;also fits MX5&nbsp;</li>\n<li>Part No.&nbsp;<br>43171-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -35163,7 +34501,6 @@
    "desc": "<p>Original Talaria Replacement Part for the Sting MX3, <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a>, and MX5 PRO</p>\n<p>Mounting hardware not included.</p>\n<p>Part No. 40300-56010-002</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35210,7 +34547,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35256,7 +34592,6 @@
    "desc": "<p>Swingarm Linkage can fail or be bent in the event of a crash. Mounting hardware not included.</p>\n<p>Original Talaria Replacement Part for the Sting MX5 and <a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4</a></p>\n<p>Part No. 42700-56020-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -35300,7 +34635,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a> and MX4&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a>&nbsp;  <strong>DOES NOT FIT MX5</strong></li>\n<li>Note upper chain bumper is not used on replacement swingarm&nbsp;</li>\n<li>Part No.&nbsp;40430-56000-002</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -35346,7 +34680,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35393,7 +34726,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits all Talaria bikes</p>\n<p>The tilt (tip-over) sensor that cuts power if the bike goes down.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓All Talaria XXX models</li>\n<li>✓All Talaria Sting models</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Tilt sensor</td>\n<td>50170-56000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 15, item 19</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -35441,7 +34773,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35488,7 +34819,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35535,7 +34865,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35582,7 +34911,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35627,7 +34955,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Sting</p>\n<p>The stock 44 tooth rear chainring for the Talaria Sting MX3 and MX4.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria Sting MX3 and MX4</li>\n<li>✕Talaria MX5</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Rear sprocket, 44T</td>\n<td>31369-56001-002</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
@@ -35672,7 +34999,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Brake pads</p>\n<p>Stock replacement brake pads for the Talaria XXX and Sting. One set (2 pads).</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria Sting MX3 and MX4 R</li>\n<li>✕Talaria MX5</li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•2 brake pads (one set)</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Pads only. Spring not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Brake pads</td>\n<td>35533-56A00-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 7 (Brakes), item 10</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -35780,7 +35106,6 @@
    "desc": "<p>Official OEM Replacement Part&nbsp;</p>\n<p>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;, MX4 and MX5&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\"><br></a></p>\n<p>Part No.&nbsp;32315-56000-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
    ]
   },
@@ -35839,7 +35164,6 @@
    "desc": "<div>\n<p>OEM Talaria part · 17 inch tubes</p>\n<p>Replacement inner tubes for 17 inch wheels: the Talaria XXX and any 17 inch supermoto or dirt wheel from Talaria or Sur-Ron.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria MX3 and MX4 17 inch supermoto wheel sets</li>\n<li>✓Sur-Ron 17 inch wheels</li>\n<li>✓17 inch dirt wheels, like the XXX Pro rear</li>\n<li>✕Talaria XXX Mini</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Front tube fits 17 x 2.5 to 2.75 inch tires.</li>\n<li>•Rear tube fits 17 x 2.75 to 3 inch tires.</li>\n<li>•Need 19 inch tubes? <a href=\"https://lunacycle.com/talaria-sur-ron-stock-19-wheelset-replacement-tube/\">Get them here</a>. Need 18 or 21 inch? <a href=\"https://lunacycle.com/talaria-21-18-wheelset-replacement-tube/\">Get them here</a>.</li>\n</ul>\n<h3>Talaria part numbers</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Front tube, 17 inch</td>\n<td>31324-56000-000</td>\n</tr>\n<tr>\n<td>Rear tube, 17 inch</td>\n<td>31322-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Front tube: Talaria XXX parts catalog Figure 9, item 4</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
@@ -35887,7 +35211,6 @@
    "desc": "<p>OEM Main oil seals for the <a href=\"https://lunacycle.com/fastace-fork-2-0-for-talaria-surron-with-custom-tuning/\">FastAce Fork</a><br>Dust seals not included</p>\n<p>Part No.&nbsp;40492-56002-000</p>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -35930,7 +35253,6 @@
    "desc": "<ul>\n<li>OEM replacement seals for RST fork&nbsp;</li>\n<li>Includes 2 (enough for 1 fork)&nbsp;</li>\n<li>Part No.&nbsp;40492-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
     "Parts/Sur-Ron Parts"
    ]
@@ -35971,7 +35293,6 @@
    "desc": "<ul>\n<li>These bumpers protect your frame and can wear out over time, purchase these for a refresh</li>\n<li>Fits RST fork only </li>\n<li>Part No.&nbsp;40485-56000-000</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
     "Parts/Sur-Ron Parts"
    ]
@@ -36027,7 +35348,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Sur-Ron Parts",
     "Parts/Sur-Ron Parts/Replacement Parts",
     "Parts/Wheels and Tires"
@@ -36089,7 +35409,6 @@
     "65zTC_rQOvY"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts",
@@ -36138,7 +35457,6 @@
    "desc": "<ul>\n<li>Compatible with <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">MX4&nbsp;R</a></li>\n<li>Includes 2 bearings and 2 bushings</li>\n<li>Mounting hardware not included</li>\n<li>Part No.&nbsp;13212-56000-000 (bearing)</li>\n<li>Part No.&nbsp;13371-56000-000 (bushing)</li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -36184,7 +35502,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -36278,7 +35595,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Throttle</p>\n<p>The stock Talaria throttle, now with a tougher aluminum body.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria MX4 and MX5</li>\n<li>✕Talaria MX3</li>\n<li>✕Talaria Komodo</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Grip not included.</li>\n<li>•See the <a href=\"https://electricbike.com/forum/forum/knowledge-base/parts-aa/165164-talaria-throttle-differences\">throttle comparison in our knowledge base</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Throttle</td>\n<td>50180-5601B-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
@@ -36366,7 +35682,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits every Talaria except Komodo</p>\n<p>The upper headset cap that covers the top headset bearing.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓All Talaria XXX models</li>\n<li>✓Talaria Sting MX3, MX4 and MX5</li>\n<li>✕Talaria Komodo</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•We ship a large or small diameter cap depending on stock. Both work.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Upper headset cap</td>\n<td>13512-56000-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -36413,7 +35728,6 @@
    "desc": "<ul>\n<li>Official OEM Replacement Part</li>\n<li>Fits all Talaria rear wheels&nbsp;</li>\n<li>Includes left and right bushing</li>\n<li>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and&nbsp;<a href=\"https://lunacycle.com/talaria-sting-r-mx4/\">R</a>, and XXX </li>\n<li>Part No.&nbsp;13151-56000-000 and&nbsp;13171-56000-000</li>\n<li><strong>WILL NOT FIT MX5</strong></li>\n</ul>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -36460,7 +35774,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -36509,7 +35822,6 @@
    "desc": "<div>\n<p>OEM Talaria charger</p>\n<p>The stock 12 amp Talaria charger. It plugs into any standard 110 V outlet.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX and XXX PRO</li>\n<li>✓Talaria XXX Mini</li>\n<li>✓Talaria Sting MX3 and MX4</li>\n<li>✕Talaria MX5</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•12 amp output</li>\n<li>•Plugs into a standard 110 V outlet</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Charger, 60V 12A</td>\n<td>50040-56009-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 16, item 7</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
@@ -36556,7 +35868,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The decorative headlight cover (front plate) for the standard Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✕Talaria XXX Pro and XXX Mini</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Hardware not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Headlight cover</td>\n<td>32191-54000-002</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 5 (Headlight), item 1</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -36603,7 +35914,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -36694,7 +36004,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The left side panel (the charger side) for the Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓All Talaria XXX models</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Need the right side? <a href=\"https://lunacycle.com/talaria-xxx-right-battery-panel/\">Get the right side panel here</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Left side panel</td>\n<td>32030-54080-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -36741,7 +36050,6 @@
     "qyUFHGV1VT8"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -36918,7 +36226,6 @@
     "7-c8T9FZpbo"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -36966,7 +36273,6 @@
     "iSHHaDe92l4"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37152,7 +36458,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37199,7 +36504,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37244,7 +36548,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37289,7 +36592,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37335,7 +36637,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The battery lead (discharge cable) for the Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Battery lead</td>\n<td>50020-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 15, item 18</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37380,7 +36681,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37425,7 +36725,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37492,7 +36791,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37554,7 +36852,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37599,7 +36896,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37644,7 +36940,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37689,7 +36984,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37734,7 +37028,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37779,7 +37072,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The charge port for the Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓All Talaria XXX models</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Mounting hardware sold separately. <a href=\"https://lunacycle.com/talaria-xxx-pro-charge-port-hardware/\">Get the charge port hardware here</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Charge port</td>\n<td>50021-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 15, item 6</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37823,7 +37115,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits all XXX models</p>\n<p>The clip nuts found under the Talaria XXX rear light and on the left side panel. Two per order.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•2 clip nuts</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•M5 x 10 bolts not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Clip nut, M5</td>\n<td>10797-56000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 10, item 12</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37868,7 +37159,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The 14 tooth secondary drive sprocket for the Talaria XXX jackshaft.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓All Talaria XXX models</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•M6 x 20 hardware not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Drive sprocket, 14T</td>\n<td>22090-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 3 (Jackshaft), item 8</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37914,7 +37204,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX Pro and XXX Mini</p>\n<p>The factory headlight for the Talaria XXX Pro (headlight only).</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n<li>✕Standard Talaria XXX (it uses the XXX front headlight)</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Mount and M5 x 10 hardware not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Headlight, XXX Pro</td>\n<td>51010-54080-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -37981,7 +37270,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38026,7 +37314,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38071,7 +37358,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38116,7 +37402,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38161,7 +37446,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38209,7 +37493,6 @@
     "iSHHaDe92l4"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38254,7 +37537,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38366,7 +37648,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38455,7 +37736,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38595,7 +37875,6 @@
     "xekcnAGonE4"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38641,7 +37920,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38707,7 +37985,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38752,7 +38029,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38797,7 +38073,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38866,7 +38141,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38911,7 +38185,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -38959,7 +38232,6 @@
     "rb0s6gfokNc"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39004,7 +38276,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39051,7 +38322,6 @@
     "ptgx2mlu-uc"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39100,7 +38370,6 @@
     "MCkwtuwlYkw"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39144,7 +38413,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The NFC sensor (antenna) that reads your key fob on the Talaria XXX. 3M adhesive included.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✕Talaria XXX Mini (it has no NFC)</li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•NFC sensor</li>\n<li>•3M adhesive</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Troubleshooting your key fob? <a href=\"https://lunacycle.com/talaria-xxx-pro-key-fob-kit/\">See the key fob kit</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>NFC sensor</td>\n<td>50413-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 10, item 4 (NFC sensor)</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39190,7 +38458,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39235,7 +38502,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The plastic cover that goes around the power button on the front of the Talaria XXX seat.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Power button cover</td>\n<td>44033-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 10 (Seat), item 3</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39279,7 +38545,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The keyless power button for the Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✕Talaria XXX Mini (it has no power button)</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Power button</td>\n<td>50420-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 10, item 2 (keyless go button)</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39328,7 +38593,6 @@
     "iSHHaDe92l4"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39374,7 +38638,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits all XXX models</p>\n<p>The primary motor pulley (23 tooth) for the Talaria XXX. It drives the primary belt.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•Key and mounting hardware not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Motor pulley, 23T</td>\n<td>22053-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 12 (Transmission), item 6</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39420,7 +38683,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39465,7 +38727,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39510,7 +38771,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39556,7 +38816,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39601,7 +38860,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39646,7 +38904,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39691,7 +38948,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39734,7 +38990,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX chain</p>\n<p>The stock 420 O-ring chain for the Talaria XXX: 102 links to run the stock 48 tooth sprocket. Master link included.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n<li>✕Talaria MX4 and MX5</li>\n<li>✕MX3 and MX4: <a href=\"https://lunacycle.com/talaria-sting-replacement-420-o-ring-chain/\">get the Sting chain</a></li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•420 O-ring, 102 links</li>\n<li>•Master link included</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Chain, 420 x 102</td>\n<td>31351-56000-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39779,7 +39034,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Fits all XXX models</p>\n<p>The factory controller for the Talaria XXX and XXX Pro, Luna tuned.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Controller</td>\n<td>24000-54009-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39823,7 +39077,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The left (kickstand side) footpeg bracket for the Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Left footpeg bracket</td>\n<td>40622-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 4 (Footpegs), item 10</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39866,7 +39119,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX kickstand</p>\n<p>The factory kickstand for the Talaria XXX. It also fits an MX3 or MX4 on smaller 16 or 17 inch supermoto wheels.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria MX3 or MX4 with 16 or 17 inch supermoto wheels</li>\n<li>✕Talaria XXX Mini</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•The cutoff sensor magnet is not included.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Kickstand</td>\n<td>40320-56001-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 4, item 11</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39910,7 +39162,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The right side footpeg bracket for the Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Right footpeg bracket</td>\n<td>40642-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 4 (Footpegs), item 18</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -39959,7 +39210,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts/Seats",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40004,7 +39254,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40049,7 +39298,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40094,7 +39342,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40139,7 +39386,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40233,7 +39479,6 @@
    "desc": "<div>\n<p>OEM Talaria part · Rear sprocket</p>\n<p>The stock 48 tooth rear sprocket for the Talaria XXX and XXX Pro. It also fits the Sting models except the MX5.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria Sting MX3 and MX4</li>\n<li>✕Talaria MX5</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•These were taken off new wheels, so the mounting surface may show minor cosmetic marks.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Rear sprocket, 48T</td>\n<td>31368-56000-000</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40299,7 +39544,6 @@
     "j5R6hMEBbYA"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40344,7 +39588,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40414,7 +39657,6 @@
     "iSHHaDe92l4"
    ],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40459,7 +39701,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40503,7 +39744,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
@@ -40551,7 +39791,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40596,7 +39835,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40641,7 +39879,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The stock rear fender for the standard Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✕XXX Pro and Mini: <a href=\"https://lunacycle.com/talaria-xxx-pro-rear-fender/\">get the XXX Pro rear fender</a></li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Rear fender</td>\n<td>32431-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 10, item 14</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40686,7 +39923,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The stock rear light for the standard Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✕XXX Pro and Mini: <a href=\"https://lunacycle.com/talaria-xxx-pro-rear-light/\">get the XXX Pro rear light</a></li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Rear light</td>\n<td>51080-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 10, item 13</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40731,7 +39967,6 @@
    "cats": [
     "Parts",
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40778,7 +40013,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40868,7 +40102,6 @@
    ],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40913,7 +40146,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts",
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -40957,7 +40189,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The under-seat plate for the standard Talaria XXX, with its rear reflector and reflector nut.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✕XXX Pro: <a href=\"https://lunacycle.com/talaria-xxx-pro-seat-tray/\">get the XXX Pro seat tray</a></li>\n<li>✕Talaria XXX Mini</li>\n</ul>\n<h3>In the box</h3>\n<ul>\n<li>•Seat plate (cover)</li>\n<li>•Rear reflector</li>\n<li>•Reflector nut</li>\n</ul>\n<h3>Talaria part numbers</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Seat plate</td>\n<td>41034-54000-000</td>\n</tr>\n<tr>\n<td>Reflector</td>\n<td>51171-56010-000</td>\n</tr>\n<tr>\n<td>Reflector nut</td>\n<td>10094-56000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 15, items 13 and 16</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
@@ -41001,7 +40232,6 @@
    "desc": "<div>\n<p>OEM Talaria part · XXX</p>\n<p>The seat support bracket for the Talaria XXX.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•May show minor cosmetic paint flaws.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Seat support bracket</td>\n<td>41012-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 10 (Seat), item 5</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
-    "Parts/Talaria Parts/Stock Parts",
     "Parts/Talaria Parts/XXX OEM Parts"
    ]
   },
