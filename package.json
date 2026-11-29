@@ -1,0 +1,19 @@
+{
+  "name": "luna-test",
+  "private": true,
+  "description": "Test copy of lunacycle.com: static pages built from the public store, add to cart goes to lunacycle.com",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "npx --yes http-server dist -p 8080 -c-1",
+    "test": "node test/parse.test.mjs",
+    "mock": "node test/make-mock.mjs && CATALOG=test/mock-catalog.json node scripts/build.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

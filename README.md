@@ -1,0 +1,31 @@
+# Luna Cycle test site
+
+A fast, static copy of [lunacycle.com](https://lunacycle.com) with a new design, made to test
+before anything changes on the real store.
+
+* **Not the real store.** Every page says so, and every page asks search engines not to index it.
+* **Real data.** Every night a GitHub Action reads lunacycle.com's public pages (sitemaps, category
+  pages, product pages) and saves them in `data/catalog.json`. No API key is used. Prices and stock
+  can be up to a day old.
+* **Real cart.** "Add to cart" opens the cart on lunacycle.com (`cart.php?action=add`). Checkout,
+  accounts and orders all stay on lunacycle.com. Nothing here can take a payment.
+* **XXX Pro parts.** `/xxx-pro-parts/` has the 22 Talaria factory drawings and 250 parts from the
+  Part Finder's data (`src/xxx/xxx-pro.json`), linked to the Luna product pages.
+
+## How it runs
+
+`.github/workflows/site.yml`: copy the store (`scripts/fetch.mjs`, which uses `scripts/parse.mjs`),
+save the copy in the repo, build the pages (`scripts/build.mjs` → `dist/`), publish on GitHub Pages.
+Nightly at about 2:17 am Pacific, on every push to `main` (with the saved copy), and by hand from
+the Actions tab ("Run workflow"; tick "samples" to also save a few raw store pages).
+
+If a copy fails or reads too few products, the last good copy is kept and the site is built from it.
+
+## On your own computer
+
+```
+npm ci
+node scripts/fetch.mjs          # LIMIT=30 to try a few products
+node scripts/build.mjs
+npx http-server dist -p 8080    # then open http://localhost:8080/
+```

@@ -1,0 +1,89 @@
+# Copies lunacycle.com every night, builds the test site and publishes it on GitHub Pages.
+name: Copy the store and publish
+
+on:
+  schedule:
+    - cron: '17 10 * * *'   # every day, about 2:17 am Pacific
+  workflow_dispatch:
+    inputs:
+      copy:
+        description: 'Copy lunacycle.com again first'
+        type: boolean
+        default: true
+      samples:
+        description: 'Also save a few raw store pages in data/samples (for checking the reader)'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths-ignore: ['data/**', 'README.md']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+      - name: Copy lunacycle.com
+        id: copy
+        continue-on-error: true
+        env:
+          SAMPLES: ${{ inputs.samples && '1' || '' }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -f data/catalog.json ]; then
+            echo "Code change only: building with the copy already saved."
+            exit 0
+          fi
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] && [ "${{ inputs.copy }}" = "false" ] && [ -f data/catalog.json ]; then
+            echo "Copy skipped."
+            exit 0
+          fi
+          node scripts/fetch.mjs
+
+      - name: Say so if the copy failed
+        if: steps.copy.outcome == 'failure'
+        run: echo "::warning::Copying lunacycle.com failed. The site was built from the last good copy (if there is one)."
+
+      - name: Save the copy in the repo
+        run: |
+          git config user.name "luna-test bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Store copy $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash origin main || true
+          git push origin HEAD:main
+
+      - name: Build the site
+        run: BASE_PATH="/${{ github.event.repository.name }}/" node scripts/build.mjs
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
