@@ -9,7 +9,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 
 const ORIGIN = 'https://lunacycle.com';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
-const PAGES = ['/xxx-oem-parts/', '/bbshd-parts/', '/bbs02-parts/', '/bafang-parts/'];
+const PAGES = ['/xxx-oem-parts/', '/bbshd-parts/', '/bbs02-parts/', '/bafang-parts/', '/ultra-parts/'];
 const CHUNKS = ['talaria-xxx', 'bafang-parts', 'bafang-product', 'bbshd-finder', 'parts-nav'];
 
 async function get(url, binary = false) {
@@ -37,11 +37,14 @@ function strip(html) {
 async function main() {
   await mkdir('data/parts/raw', { recursive: true });
   let base = '';
+  let css = '';
   for (const p of PAGES) {
     const html = await get(ORIGIN + p);
     if (!html) { console.log('no page ' + p); continue; }
     const m = html.match(/https:\/\/cdn11\.bigcommerce\.com\/s-[a-z0-9]+\/stencil\/[^/"']+\/e\/[^/"']+\//);
     if (m && !base) base = m[0];
+    const c = html.match(/<link[^>]*data-stencil-stylesheet[^>]*href="([^"]+)"/) || html.match(/href="([^"]+\/css\/theme-[^"]+\.css)"/);
+    if (c && !css) css = c[1];
     await writeFile(`data/parts/raw/page${p.replace(/\//g, '_').replace(/_$/, '')}.html`, strip(html));
     console.log('page ' + p + ' ' + html.length);
   }
@@ -57,6 +60,12 @@ async function main() {
     if (!js) { console.log('no chunk ' + c); continue; }
     await writeFile(`data/parts/raw/chunk.${c}.js`, js.replace(/eyJ[\w-]{10,}\.[\w-]{10,}\.[\w-]{10,}/g, '[token removed]'));
     console.log('chunk ' + c + ' ' + js.length);
+  }
+  // The theme's stylesheet: the parts pages' own look (txo-, lp-, bf*- classes)
+  // is part of it. The build keeps only those rules.
+  if (css) {
+    const sheet = await get(css);
+    if (sheet) { await writeFile('data/parts/raw/theme.css', sheet); console.log('css ' + sheet.length); }
   }
   await writeFile('data/parts/raw/theme.txt', base + '\n');
 }
