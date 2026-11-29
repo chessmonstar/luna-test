@@ -137,7 +137,7 @@ select{height:46px;border:1px solid var(--field);border-radius:10px;padding:0 12
 
 /* product */
 .product{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:44px;padding-top:18px;padding-bottom:28px;align-items:start}
-@media (max-width:900px){.product{grid-template-columns:1fr;gap:24px}}
+@media (max-width:900px){.product{grid-template-columns:minmax(0,1fr);gap:24px}}
 .gallery{display:flex;flex-direction:column;gap:12px;position:sticky;top:96px}
 @media (max-width:900px){.gallery{position:static}}
 .gmain{aspect-ratio:1;background:var(--panel);border-radius:20px;display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -202,3 +202,30 @@ footer.site{background:var(--ink);color:#C6CCD4;margin-top:40px}
 
 /* Parts pages: the live parts apps sit inside the theme's page width on lunacycle.com */
 .partswrap>.lpx{max-width:var(--wrap);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+/* Luna Chat test (team only; html.chat-test / .chat-on are set by lunachat.js) */
+html:not(.chat-on) .chat-only{display:none!important}
+.chatnote{font-weight:600}.chatnote a{color:inherit;text-decoration:underline}
+.pinfo .ask{align-self:flex-start}
+.btn svg{flex:none}
+.sask{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:6px 0 22px}
+.support{padding-bottom:40px}
+.sgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:900px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+#lc-dock{display:none}
+html.chat-test #lc-dock{display:block;height:640px;border-radius:14px}
+html.chat-test .nochat{display:none}
+.nochat{background:var(--panel);border-radius:var(--r2);padding:28px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.nochat h2{margin:6px 0 0;font-weight:800;font-size:24px}
+.nochat p{margin:0 0 12px;color:var(--ink2)}
+.scards{display:flex;flex-direction:column;gap:14px}
+.stopics{border:1px solid var(--line);border-radius:var(--r2);padding:18px}
+.stopics h2{font-size:16px;margin:0 0 12px;font-family:var(--body);font-weight:600;letter-spacing:0}
+.stopics .chips{margin:0}
+.stopics .chip{cursor:pointer;font:inherit;font-weight:500;color:var(--ink)}
+.scard{display:flex;gap:14px;border:1px solid var(--line);border-radius:var(--r2);padding:18px}
+.scard h2{font-size:17px;margin:0 0 4px}
+.scard p{margin:0 0 6px;color:var(--ink2);font-size:15px}
+.scard a{color:var(--accent);font-weight:600}
+.sic{flex:none;width:44px;height:44px;border-radius:12px;background:#EEF3FF;color:var(--accent);display:inline-flex;align-items:center;justify-content:center}
+[hidden]{display:none!important}

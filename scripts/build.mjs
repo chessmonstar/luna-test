@@ -37,6 +37,11 @@ const icon = {
   user: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
   cart: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h2l2.4 11h11L21 8H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg>',
   menu: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+  chat: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+  phone: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>',
+  mail: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+  pin: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>',
+  wrench: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>',
   play: '<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="rgba(14,17,22,.78)"/><path d="M26 20l18 12-18 12z" fill="#fff"/></svg>',
 };
 
@@ -148,10 +153,11 @@ ${body}
 <div class="wrap foot">
 <div><div class="logo">LUNA CYCLE</div><p>1475 E El Segundo Blvd, El Segundo, CA<br>Phone 866-655-LUNA (866-655-5862)</p></div>
 <div><h2>Shop</h2>${navItems.slice(0, 6).map((n) => `<a href="${esc(n.href)}">${esc(n.name)}</a>`).join('')}</div>
-<div><h2>Help</h2><a href="${ORIGIN}/support/">Support</a><a href="${PARTS_URL}">Part Finder</a><a href="${ORIGIN}/financing">Financing</a><a href="${ORIGIN}/cart.php">Cart</a></div>
+<div><h2>Help</h2><a href="${ORIGIN}/support/" data-chat-href="${u('/support/')}">Support</a><a href="${PARTS_URL}">Part Finder</a><a href="${ORIGIN}/financing">Financing</a><a href="${ORIGIN}/cart.php">Cart</a></div>
 <div><h2>About this test site</h2><p>A faster copy of lunacycle.com, made to try a new design. It is not indexed by search engines. Prices, photos and stock are copied from lunacycle.com once a day, so they can be up to a day old. Orders are placed on lunacycle.com.</p></div>
 </div>
 </footer>
+<script src="${u('/lunachat.js')}?v=${VERSION}" defer></script>
 <script src="${u('/site.js')}?v=${VERSION}" defer></script>${tail}
 </body>
 </html>`;
@@ -201,6 +207,8 @@ async function write(path, html) {
   await writeFile(file, html);
 }
 
+const askText = (p) => `I have a question about the ${p.name}: `;
+
 function productPage(p) {
   const pc = productCats.get(p.path) || [];
   const deepest = pc.slice().sort((a, b) => depth(b) - depth(a))[0];
@@ -240,7 +248,8 @@ ${p.brand ? `<span class="brand">${esc(p.brand)}</span>` : ''}
 <div class="stock ${esc(p.avail || '')}">${availText ? `<span class="dot" aria-hidden="true"></span>${availText}${p.stock && p.avail === 'in' && p.stock < 6 ? `, only ${p.stock} left` : ''}` : 'Check stock on lunacycle.com'}</div>
 ${p.sku ? `<div class="sku">SKU ${esc(p.sku)}</div>` : ''}
 ${buy}
-<ul class="perks"><li>Shipped from El Segundo, California</li><li>Questions? Call 866-655-LUNA or <a href="${ORIGIN}/support/">chat with Luna Support</a></li>${/talaria/i.test(p.name) ? `<li>Can't name a part? <a href="${PARTS_URL}">Try the Part Finder</a></li>` : ''}</ul>
+<button type="button" class="btn ghost ask chat-only" data-chat-ask="${esc(askText(p))}">${icon.chat}${isBike(p) ? 'Ask about this bike' : 'Ask about this product'}</button>
+<ul class="perks"><li>Shipped from El Segundo, California</li><li>Questions? Call 866-655-LUNA or <a href="${ORIGIN}/support/" data-chat-ask="${esc(askText(p))}">chat with Luna Support</a></li>${/talaria/i.test(p.name) ? `<li>Can't name a part? <a href="${PARTS_URL}">Try the Part Finder</a></li>` : ''}</ul>
 </div>
 </div>
 ${p.desc || videos ? `<section class="wrap pdesc"><h2>Details</h2>${videos ? `<div class="videos">${videos}</div>` : ''}<div class="rich">${rewriteLinks(p.desc)}</div>${p.partial ? `<p><a href="${ORIGIN}${p.path}">See the full details on lunacycle.com</a></p>` : ''}</section>` : p.partial ? `<section class="wrap pdesc"><p><a href="${ORIGIN}${p.path}">See the full details on lunacycle.com</a></p></section>` : ''}
@@ -321,9 +330,38 @@ ${parts ? `<div class="chips" aria-label="Sections"><a class="chip" href="${u(pa
 function searchPage() {
   const body = `<div class="wrap cat"><div class="cathead"><h1>Search</h1></div>
 <form class="bigsearch" role="search" action="${u('/search/')}" method="get"><label>${icon.search}<input id="q" type="search" name="q" aria-label="Search" placeholder="Search bikes, parts or a part number" autofocus></label></form>
-<p id="scount" class="muted" aria-live="polite"></p><div id="results" class="grid"></div>
+<p id="scount" class="muted" aria-live="polite"></p><p id="sask" class="sask chat-only" hidden><button type="button" class="btn primary" data-chat-ask="">${icon.chat}Ask Luna Support</button><span class="muted">Tell us what you're looking for. We'll find it, or tell you where to get it.</span></p><div id="results" class="grid"></div>
 <noscript><p>Search needs JavaScript. You can also <a href="${ORIGIN}/search.php">search on lunacycle.com</a>.</p></noscript></div>`;
   return shell({ title: 'Search', canonical: '/search.php', page: 'search', body });
+}
+
+function supportPage() {
+  // The team's Luna Chat test docks into #lc-dock (only in a browser that opened the test link).
+  // Everyone else sees the store's own ways to reach Luna, and the chat on lunacycle.com.
+  const topics = [
+    ['Where is my order?', 'Where is my order?'],
+    ['My bike has a problem', 'My bike has a problem and I need help fixing it.'],
+    ['I need a part', 'I need a part for my bike.'],
+    ['Help me pick a bike', 'Can you help me pick a bike?'],
+  ];
+  const card = (ic, h, body, link, label) => `<div class="scard"><span class="sic">${ic}</span><div><h2>${h}</h2><p>${body}</p>${link ? `<a href="${esc(link)}">${label}</a>` : ''}</div></div>`;
+  const body = `<div class="wrap support">
+<div class="cathead"><h1>Support</h1><p class="muted">Questions about a bike, an order or a part? Here is how to reach us.</p></div>
+<div class="sgrid">
+<section class="schat" aria-label="Chat with Luna Support">
+<div id="lc-dock"></div>
+<div class="nochat"><span class="sic">${icon.chat}</span><h2>Chat with Luna Support</h2><p>Our chat answers any time, day or night: order status, troubleshooting, parts and picking a bike. A person joins Monday to Friday, 10am to 6pm Pacific.</p><a class="btn primary" href="${ORIGIN}/support/">Open the chat on lunacycle.com</a></div>
+</section>
+<aside class="scards">
+<div class="stopics chat-only"><h2>Start with a topic</h2><div class="chips">${topics.map(([t, m]) => `<button type="button" class="chip" data-chat-send="${esc(m)}">${esc(t)}</button>`).join('')}</div></div>
+${card(icon.phone, 'Call 866-655-LUNA', '(866-655-5862). Our phone assistant answers any time. A person picks up Monday to Friday, 10am to 6pm Pacific.', 'tel:+18666555862', 'Call now')}
+${card(icon.mail, 'Email us', 'support@lunacycle.com. We reply during opening hours.', 'mailto:support@lunacycle.com', 'support@lunacycle.com')}
+${card(icon.pin, 'Visit the shop', '1475 E El Segundo Blvd, El Segundo, CA. Drop-off and pickup Tuesday to Saturday, 11am to 5pm.', 'https://maps.google.com/?q=1475+E+El+Segundo+Blvd,+El+Segundo,+CA', 'Get directions')}
+${card(icon.wrench, 'Find a part', 'Pick the part off the factory drawing for the Talaria XXX family, the Sting and Bafang BBSHD and BBS02 motors.', PARTS_URL, 'Open the Part Finder')}
+</aside>
+</div>
+</div>`;
+  return shell({ title: 'Support', desc: 'Chat, call, email or visit Luna Cycle Support.', canonical: '/support/', page: 'support', body, crumbs: [['Support', '']] });
 }
 
 // ---------- parts pages (the store's own apps) ----------
@@ -371,6 +409,7 @@ await mkdir(OUT, { recursive: true });
 await cp('src/fonts', `${OUT}/fonts`, { recursive: true });
 await cp('src/site.css', `${OUT}/site.css`);
 await cp('src/site.js', `${OUT}/site.js`);
+await cp('src/lunachat.js', `${OUT}/lunachat.js`);
 
 await write('/', homePage());
 let nCat = 0, nProd = 0;
@@ -378,6 +417,7 @@ const special = new Set(['/', '/search/', '/xxx-pro-parts/', ...partsPaths]);
 for (const c of cats) { if (special.has(c.path)) continue; await write(c.path, categoryPage(c)); nCat++; }
 for (const p of products) { if (!p.path || catByPath.has(p.path) || special.has(p.path)) continue; await write(p.path, productPage(p)); nProd++; }
 await write('/search/', searchPage());
+if (!catByPath.has('/support/')) await write('/support/', supportPage());
 await write('/brands/', brandsPage());
 for (const b of brandList) if (!byPath.has(b.path) && !catByPath.has(b.path)) await write(b.path, brandPage(b));
 // the parts pages: the store's own apps, with a store file to answer them

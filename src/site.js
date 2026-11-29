@@ -102,6 +102,8 @@
       const q = norm(input.value).trim();
       const p = new URLSearchParams(location.search); q ? p.set('q', input.value.trim()) : p.delete('q');
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+      const ask = $('#sask');
+      if (ask) ask.hidden = true;
       if (!q) { out.innerHTML = ''; count.textContent = `Type to search ${data.length} products.`; return; }
       const words = q.split(/\s+/).filter(Boolean);
       const hits = [];
@@ -117,6 +119,7 @@
         hits.push([score, r]);
       }
       hits.sort((a, b) => b[0] - a[0]);
+      if (ask && !hits.length) { ask.querySelector('[data-chat-ask]').dataset.chatAsk = `I'm looking for: ${input.value.trim().slice(0, 120)}. `; ask.hidden = false; }
       count.textContent = hits.length ? `${hits.length} ${hits.length === 1 ? 'result' : 'results'}${hits.length > 60 ? ', showing 60' : ''}` : 'No matches. Try fewer words, or a part number.';
       out.innerHTML = hits.slice(0, 60).map(([, [path, name, brand, price, key, avail, , was]]) => `<a class="card" href="${BASE}${path.replace(/^\//, '')}"><div class="cimg">${key ? `<img src="${esc(img(key, 500))}" alt="${esc(name)}" loading="lazy" width="500" height="500">` : '<div class="noimg">No photo</div>'}${was && was > price ? '<span class="tag sale">Sale</span>' : ''}${avail === 'out' ? '<span class="tag out">Out of stock</span>' : ''}</div><div class="cbody">${brand ? `<span class="brand">${esc(brand)}</span>` : ''}<span class="cname">${esc(name)}</span><span class="cprice"><span class="price">${money(price)}</span>${was && was > price ? ` <s class="was">${money(was)}</s>` : ''}</span></div></a>`).join('');
     };
