@@ -21,11 +21,23 @@ the Actions tab ("Run workflow"; tick "samples" to also save a few raw store pag
 
 If a copy fails or reads too few products, the last good copy is kept and the site is built from it.
 
+Also copied each night: the blog (`scripts/fetch-blog.mjs` → `data/blog.json`), and the store's
+sitemap plus its info pages, shipping, returns, about us, privacy, terms and financing
+(`scripts/fetch-pages.mjs` → `data/sitemap.json`, `data/pages.json`). Brand pages are built at the
+store's own addresses (`/talaria/`, `/brands/Bafang.html`) with the products the store's brand page lists.
+
+After the build, `scripts/check-links.mjs` checks every address in lunacycle.com's sitemap against
+the built site (a page at the same address that names that address as its canonical). The report is
+the page `/link-check/` on the site, `link-check.json`, and the Action run's summary.
+
 ## On your own computer
 
 ```
 npm ci
 node scripts/fetch.mjs          # LIMIT=30 to try a few products
+node scripts/fetch-blog.mjs      # optional
+node scripts/fetch-pages.mjs     # optional
 node scripts/build.mjs
+node scripts/check-links.mjs     # optional, after the build
 npx http-server dist -p 8080    # then open http://localhost:8080/
 ```

@@ -12,6 +12,7 @@ const ORIGIN = 'https://lunacycle.com';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 const WORKERS = 3;
 const MIN_POSTS = Number(process.env.MIN_POSTS || 10);
+// (posts with text; an embed-only post doesn't count toward the minimum)
 const errors = [];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -50,7 +51,9 @@ async function main() {
       if (html) {
         const p = parseBlogPost(cheerio.load(html), ORIGIN, ORIGIN + path);
         if (p.title && p.html) posts.push({ path, ...p });
-        else errors.push(path + ' : no title or text found');
+        // a post that is only an embed (an old poll): kept with no text, so its address still has a page
+        else if (p.title) posts.push({ path, ...p, html: '', embedOnly: true });
+        else errors.push(path + ' : no title found');
       }
       await sleep(150);
     }
@@ -60,7 +63,7 @@ async function main() {
   const out = { fetchedAt: new Date().toISOString(), origin: ORIGIN, count: posts.length, seconds: Math.round((Date.now() - t0) / 1000), posts, errors: errors.slice(0, 30) };
   console.log(JSON.stringify({ posts: out.count, seconds: out.seconds, errors: errors.length }));
   await mkdir('data', { recursive: true });
-  if (posts.length < MIN_POSTS) {
+  if (posts.filter((x) => x.html).length < MIN_POSTS) {
     let old = 0;
     try { old = JSON.parse(await readFile('data/blog.json', 'utf8')).count || 0; } catch {}
     console.error(`Only ${posts.length} blog posts read (need ${MIN_POSTS}). Keeping the old data/blog.json (${old} posts).`);

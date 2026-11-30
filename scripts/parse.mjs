@@ -304,3 +304,68 @@ export function parseBlogPost($, origin, pageUrl) {
   const startsWithImg = first.is('img') || (first.find('img').length > 0 && !clean(first.text()));
   return { title, date: blogDate(dateText), author, thumb, html, excerpt, words, videos, startsWithImg };
 }
+
+// ---------- info pages (shipping, returns, about us, privacy, terms...) ----------
+// lunacycle.com/<page>/ (Cornerstone web page): main.page > h1.page-heading + div.page-content.
+// Some info pages are blog posts at their own address (lunacycle.com/financing): those read
+// like a post. Returns { title, html, desc, words, toc } or a title with no html when nothing was found.
+export function parseInfoPage($, origin, pageUrl) {
+  let title = '', body = null;
+  const main = $('main.page').first();
+  if (main.length && main.find('.page-content').length) {
+    title = clean(main.find('h1.page-heading').first().text());
+    body = main.find('.page-content').first();
+  } else if ($('article.blog').length) {
+    const p = parseBlogPost($, origin, pageUrl);
+    return finishInfo(p.title, p.html);
+  } else {
+    body = $('main').first();
+    if (!body.length) body = $('.body .container').first();
+    title = clean(body.find('h1').first().text());
+  }
+  if (!title) title = clean($('meta[property="og:title"]').attr('content')) || clean($('title').text()).replace(/\s*[-|]\s*Luna Cycle.*$/i, '');
+  if (!body || !body.length) return finishInfo(title, '');
+  body.find('script, style, noscript, form, .socialLinks').remove();
+  body.find('img').each((_, im) => {
+    const s = blogImg($(im).attr('data-src') || $(im).attr('src'), pageUrl);
+    if (s) $(im).attr('src', s); else $(im).remove();
+  });
+  return finishInfo(title, sanitize(body.html() || '', origin), clean($('meta[name="description"]').attr('content')));
+}
+
+function finishInfo(title, html, metaDesc = '') {
+  title = clean(title);
+  if (!html) return { title, html: '', desc: '', words: 0, toc: [] };
+  const $ = cheerio.load(`<div id="i">${html}</div>`, null, false);
+  const root = $('#i');
+  // a first heading that only repeats the page's title goes (the page shows its own h1)
+  const first = root.children().first();
+  if (first.is('h2, h3') && clean(first.text()).toLowerCase() === title.toLowerCase()) first.remove();
+  // text with a space after every block, so "Bikes" and the paragraph under it stay two words
+  const text = clean(cheerio.load(root.html().replace(/<\/(p|li|h[1-6]|td|th|div|tr|blockquote)>|<br\s*\/?>/gi, '$& '), null, false).text());
+  const words = text ? text.split(' ').length : 0;
+  let desc = metaDesc || text.slice(0, 160);
+  if (!metaDesc && text.length > 160) desc = desc.replace(/\s+\S*$/, '') + '…';
+  const { html: out, toc } = headingIds(root.html().trim());
+  return { title, html: out, desc, words, toc };
+}
+
+// Gives every h2 an id (from its words) and returns the list, for an "On this page" box.
+// The builder runs it again after its own link rewrite, which drops attributes it doesn't know.
+export function headingIds(html) {
+  const $ = cheerio.load(`<div id="h">${html || ''}</div>`, null, false);
+  const toc = [];
+  const used = new Set();
+  $('#h h2').each((_, h) => {
+    const text = clean($(h).text());
+    if (!text || text.length > 90) return;
+    let id = text.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48) || 'section';
+    if (/^\d/.test(id)) id = 's-' + id;
+    const base = id;
+    for (let n = 2; used.has(id); n++) id = `${base}-${n}`;
+    used.add(id);
+    $(h).attr('id', id);
+    toc.push({ id, text });
+  });
+  return { html: $('#h').html(), toc };
+}

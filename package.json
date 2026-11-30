@@ -7,8 +7,9 @@
     "fetch": "node scripts/fetch.mjs",
     "build": "node scripts/build.mjs",
     "serve": "npx --yes http-server dist -p 8080 -c-1",
-    "test": "node test/parse.test.mjs",
-    "mock": "node test/make-mock.mjs && CATALOG=test/mock-catalog.json node scripts/build.mjs"
+    "test": "node test/parse.test.mjs && node test/pages.test.mjs",
+    "mock": "node test/make-mock.mjs && CATALOG=test/mock-catalog.json node scripts/build.mjs",
+    "check-links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "cheerio": "1.2.0"

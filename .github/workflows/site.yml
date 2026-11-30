@@ -71,6 +71,16 @@ jobs:
           fi
           node scripts/fetch-blog.mjs
 
+      - name: Copy the info pages and the sitemap
+        id: pages
+        continue-on-error: true
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -f data/pages.json ] && [ -f data/sitemap.json ]; then
+            echo "Code change only: building with the info pages copy already saved."
+            exit 0
+          fi
+          node scripts/fetch-pages.mjs
+
       - name: Say so if the copy failed
         if: steps.copy.outcome == 'failure'
         run: echo "::warning::Copying lunacycle.com failed. The site was built from the last good copy (if there is one)."
@@ -87,6 +97,10 @@ jobs:
 
       - name: Build the site
         run: BASE_PATH="/${{ github.event.repository.name }}/" node scripts/build.mjs
+
+      - name: Check every lunacycle.com address has a page (old-link check)
+        continue-on-error: true
+        run: BASE_PATH="/${{ github.event.repository.name }}/" node scripts/check-links.mjs
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

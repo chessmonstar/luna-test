@@ -4,7 +4,7 @@
 import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import * as cheerio from 'cheerio';
-import { sanitize } from './parse.mjs';
+import { sanitize, headingIds } from './parse.mjs';
 import { partsCss, partsBody, partsStore, entryModule } from './parts.mjs';
 
 const BASE = ('/' + (process.env.BASE_PATH || '/').replace(/^\/+|\/+$/g, '') + '/').replace(/\/+/g, '/');
@@ -55,9 +55,24 @@ const catByPath = new Map(cats.map((c) => [c.path, c]));
 // the blog (data/blog.json, copied by scripts/fetch-blog.mjs); the site builds without it
 const BLOG_FILE = process.env.BLOG || 'data/blog.json';
 const blog = existsSync(BLOG_FILE) ? JSON.parse(await readFile(BLOG_FILE, 'utf8')) : null;
-const posts = (blog?.posts || []).filter((x) => x.path && x.title && x.html && !byPath.has(x.path) && !catByPath.has(x.path));
-const postByPath = new Map(posts.map((x) => [x.path, x]));
-const ourPath = (path) => byPath.has(path) || catByPath.has(path) || path === '/brands/' || postByPath.has(path) || (posts.length > 0 && path === '/blog/');
+const allPosts = (blog?.posts || []).filter((x) => x.path && x.title && (x.html || x.embedOnly) && !byPath.has(x.path) && !catByPath.has(x.path));
+// an embed-only post (an old poll) gets a short page at its address, but no card in the blog
+const posts = allPosts.filter((x) => x.html);
+const postByPath = new Map(allPosts.map((x) => [x.path, x]));
+// the store's info pages and its sitemap (data/pages.json, data/sitemap.json, copied by
+// scripts/fetch-pages.mjs); the site builds without them
+const PAGES_FILE = process.env.PAGES || 'data/pages.json';
+const SITEMAP_FILE = process.env.SITEMAP || 'data/sitemap.json';
+const readJson = async (f) => (existsSync(f) ? JSON.parse(await readFile(f, 'utf8')) : null);
+const infoData = await readJson(PAGES_FILE);
+const sitemapData = await readJson(SITEMAP_FILE);
+const RESERVED = new Set(['/', '/search/', '/support/', '/blog/', '/brands/']);
+const infoPages = (infoData?.pages || []).filter((x) => x.path && x.title && x.html && !RESERVED.has(x.path) && !byPath.has(x.path) && !catByPath.has(x.path) && !postByPath.has(x.path));
+const infoByPath = new Map(infoPages.map((x) => [x.path, x]));
+// brand pages live at the store's own addresses (/talaria/, /brands/Bafang.html), so an old link
+// or a Google result lands on the same page; filled in below once the brands are known
+const brandByPath = new Map();
+const ourPath = (path) => byPath.has(path) || catByPath.has(path) || path === '/brands/' || postByPath.has(path) || (posts.length > 0 && path === '/blog/') || infoByPath.has(path) || brandByPath.has(path);
 
 // ---------- brands ----------
 // brand pages are the test site's own (lunacycle.com/brands/ lists BigCommerce's brand pages)
@@ -72,6 +87,24 @@ const brandList = (() => {
     .filter((b) => brandSlug(b.name))
     .sort((a, b) => rank(a.name) - rank(b.name) || b.items.length - a.items.length || a.name.localeCompare(b.name));
 })();
+// the store's brand pages (from its sitemap, with each page's name): a brand we sell gets its page
+// at that address; a store brand with nothing copied still gets a page there, saying so
+const normBrand = (s) => String(s || '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '');
+const storeBrands = Object.entries(sitemapData?.brandNames || {}).filter(([p, n]) => p && n && !RESERVED.has(p) && !byPath.has(p) && !catByPath.has(p));
+for (const [path, name] of storeBrands) {
+  // the products the store's own brand page lists (most parts carry no brand of their own)
+  const listed = (sitemapData?.brandProducts?.[path] || []).map((p) => byPath.get(p)).filter(Boolean);
+  let b = brandList.find((x) => normBrand(x.name) === normBrand(name) && !x.store);
+  if (!b) { b = { name, items: [] }; if (listed.length) brandList.push(b); }
+  b.store = path; b.path = path;
+  if (listed.length) b.items = [...new Set([...listed, ...b.items])];
+  b.empty = !b.items.length;
+  brandByPath.set(path, b);
+}
+{ // store brands added above go in with the rest: featured first, then by product count
+  const rank = (b) => { const i = FEATURED_BRANDS.findIndex((f) => f.toLowerCase() === b.name.toLowerCase()); return i < 0 ? 99 : i; };
+  brandList.sort((a, b) => rank(a) - rank(b) || b.items.length - a.items.length || a.name.localeCompare(b.name));
+}
 const featuredBrands = brandList.filter((b) => FEATURED_BRANDS.some((f) => f.toLowerCase() === b.name.toLowerCase()));
 const link = (href) => {
   if (!href) return u('/');
@@ -121,6 +154,9 @@ const navItems = (() => {
   return [...cats.filter((c) => !c.parent).slice(0, 7).map((c) => ({ name: c.name, href: u(c.path) })), ...blogLink];
 })();
 
+// footer links to the info pages the test site has (each one is left out when it isn't copied)
+const footInfo = (paths) => paths.filter((p) => infoByPath.has(p)).map((p) => `<a href="${u(p)}">${esc(infoByPath.get(p).title)}</a>`).join('');
+
 function shell({ title, desc = '', canonical = '/', page = 'page', body, crumbs = null, head = '', tail = '' }) {
   const bc = crumbs ? `<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="${u('/')}">Home</a>${crumbs.map(([n, h], i) => `<span aria-hidden="true">/</span>${h && i < crumbs.length - 1 ? `<a href="${esc(h)}">${esc(n)}</a>` : `<span aria-current="page">${esc(n)}</span>`}`).join('')}</nav>` : '';
   return `<!doctype html>
@@ -159,8 +195,10 @@ ${body}
 <div class="wrap foot">
 <div><div class="logo">LUNA CYCLE</div><p>1475 E El Segundo Blvd, El Segundo, CA<br>Phone 866-655-LUNA (866-655-5862)</p></div>
 <div><h2>Shop</h2>${navItems.filter((n) => !n.blog).slice(0, 6).map((n) => `<a href="${esc(n.href)}">${esc(n.name)}</a>`).join('')}</div>
-<div><h2>Help</h2><a href="${ORIGIN}/support/" data-chat-href="${u('/support/')}">Support</a><a href="${PARTS_URL}">Part Finder</a><a href="${ORIGIN}/financing">Financing</a>${posts.length ? `<a href="${u('/blog/')}">Blog</a>` : ''}<a href="${ORIGIN}/cart.php">Cart</a></div>
-<div><h2>About this test site</h2><p>A faster copy of lunacycle.com, made to try a new design. It is not indexed by search engines. Prices, photos and stock are copied from lunacycle.com once a day, so they can be up to a day old. Orders are placed on lunacycle.com.</p></div>
+<div><h2>Help</h2><a href="${ORIGIN}/support/" data-chat-href="${u('/support/')}">Support</a>${footInfo(['/shipping/', '/returns/'])}<a href="${PARTS_URL}">Part Finder</a><a href="${link(ORIGIN + '/financing/')}">Financing</a>${posts.length ? `<a href="${u('/blog/')}">Blog</a>` : ''}${footInfo(['/about-us/'])}<a href="${ORIGIN}/cart.php">Cart</a></div>
+<div><h2>About this test site</h2><p>A faster copy of lunacycle.com, made to try a new design. It is not indexed by search engines. Prices, photos and stock are copied from lunacycle.com once a day, so they can be up to a day old. Orders are placed on lunacycle.com.</p>${sitemapData ? `<p><a href="${u('/link-check/')}">Old-link check</a>: does every lunacycle.com address have a page here?</p>` : ''}</div>
+</div>
+<div class="wrap legal">${footInfo(['/privacy-policy/', '/terms-and-conditions/'])}<span>© Luna Cycle, El Segundo, California</span>
 </div>
 </footer>
 ${page === 'support' ? '' : `<a class="lt-launch" href="${ORIGIN}/support/">${icon.chat}<span>Chat with us</span></a>`}
@@ -209,7 +247,9 @@ function rewriteLinks(html) {
 
 // ---------- pages ----------
 async function write(path, html) {
-  const file = path.endsWith('.html') ? `${OUT}${path}` : `${OUT}${path}index.html`;
+  let p = path;
+  try { p = decodeURIComponent(path); } catch {}
+  const file = p.endsWith('.html') ? `${OUT}${p}` : `${OUT}${p}index.html`;
   await mkdir(file.slice(0, file.lastIndexOf('/')), { recursive: true });
   await writeFile(file, html);
 }
@@ -347,6 +387,11 @@ function brandsPage() {
 }
 
 function brandPage(b) {
+  if (b.empty) {
+    const body = `<div class="wrap cat"><div class="cathead"><h1>${esc(b.name)}</h1></div>
+<p class="empty">The test site has no ${esc(b.name)} products copied right now. <a class="btn primary" href="${ORIGIN}${esc(b.path)}">See ${esc(b.name)} on lunacycle.com</a> <a class="btn ghost" href="${u('/brands/')}">All brands</a></p></div>`;
+    return shell({ title: b.name, desc: `${b.name} at Luna Cycle.`, canonical: b.path, page: 'category', body, crumbs: [['Brands', u('/brands/')], [b.name, '']] });
+  }
   const items = [...b.items].sort((x, y) => (isBike(y) ? 1 : 0) - (isBike(x) ? 1 : 0) || inStockFirst(x, y) || (y.price || 0) - (x.price || 0));
   const parts = cats.find((c) => c.name.toLowerCase() === (b.name + ' parts').toLowerCase() || c.name.toLowerCase().replace(/[^a-z]/g, '') === (b.name + 'parts').toLowerCase().replace(/[^a-z]/g, ''));
   const band = /talaria/i.test(b.name) ? `<a class="finderband" href="${u('/xxx-oem-parts/')}"><strong>Talaria XXX, XXX Pro or Mini?</strong> Find your part on the factory drawings →</a>`
@@ -357,7 +402,7 @@ ${parts ? `<div class="chips" aria-label="Sections"><a class="chip" href="${u(pa
 <div class="tools"><label class="check"><input type="checkbox" id="instock"> In stock only</label><label class="sortby">Sort<select id="sort"><option value="feat">Featured</option><option value="plh">Price, low to high</option><option value="phl">Price, high to low</option><option value="az">Name, A to Z</option></select></label></div>
 <div id="grid">${grid(items)}</div><p id="none" class="empty" hidden>Nothing in stock here right now. Untick "In stock only" to see everything.</p>
 </div>`;
-  return shell({ title: b.name, desc: b.name + ' at Luna Cycle: ' + items.slice(0, 4).map((p) => p.name).join(', ') + '.', canonical: '/brands/', page: 'category', body, crumbs: [['Brands', u('/brands/')], [b.name, '']] });
+  return shell({ title: b.name, desc: b.name + ' at Luna Cycle: ' + items.slice(0, 4).map((p) => p.name).join(', ') + '.', canonical: b.path, page: 'category', body, crumbs: [['Brands', u('/brands/')], [b.name, '']] });
 }
 
 function searchPage() {
@@ -430,6 +475,11 @@ function blogPostPage(x, i) {
   const more = posts.filter((y) => y !== x).slice(0, 3);
   // No hero when the post itself opens with a picture (it is usually the same one, maybe as a banner).
   const lead = x.html.includes('<img') ? x.html.split('<img')[0].replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim() : 'text';
+  if (!x.html) {
+    const body = `<article class="wrap post"><header class="posthead"><a class="eyebrow" href="${u('/blog/')}">Blog</a><h1>${esc(x.title)}</h1></header>
+<p class="empty">This post is an embed from another website (a poll), so it only shows on lunacycle.com. <a class="btn primary" href="${ORIGIN}${esc(x.path)}">Open it on lunacycle.com</a> <a class="btn ghost" href="${u('/blog/')}">All posts</a></p></article>`;
+    return shell({ title: x.title, desc: x.title, canonical: x.path, page: 'post', body, crumbs: [['Blog', u('/blog/')], [x.title, '']] });
+  }
   const hero = x.thumb && !x.startsWithImg && lead ? `<div class="posthero">${img(x.thumb, x.title, { sizes: '(max-width: 820px) 92vw, 760px', w: 1280, eager: true })}</div>` : '';
   const meta = [x.date ? `<time datetime="${esc(x.date)}">${esc(niceDate(x.date))}</time>` : '', x.author ? esc(x.author) : '', x.words ? readTime(x.words) : ''].filter(Boolean).join('<span aria-hidden="true"> · </span>');
   const ask = `Question about the blog post "${x.title}": `;
@@ -445,6 +495,25 @@ ${hero}
 ${more.length ? `<section class="wrap rel"><div class="sechead"><h2>More from the blog</h2><a href="${u('/blog/')}">All posts →</a></div><div class="posts">${more.map((y) => postCard(y)).join('\n')}</div></section>` : ''}
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: x.title, datePublished: x.date || undefined, author: x.author ? { '@type': 'Organization', name: x.author } : undefined, image: x.thumb ? imgSrc(x.thumb, 1280) : undefined, url: ORIGIN + x.path }).replace(/</g, '\\u003c')}</script>`;
   return shell({ title: x.title, desc: x.excerpt, canonical: x.path, page: 'post', body, crumbs: [['Blog', u('/blog/')], [x.title, '']] });
+}
+
+// ---------- info pages (shipping, returns, about us, privacy, terms, financing) ----------
+function infoPage(x) {
+  const { html, toc } = headingIds(postBody(x));
+  const showToc = toc.length >= 4;
+  const ask = `Question about ${x.title.toLowerCase().startsWith('the ') ? '' : 'the '}${x.title} page: `;
+  const others = infoPages.filter((y) => y !== x && !/privacy|terms/i.test(y.path)).slice(0, 4);
+  const body = `<article class="wrap post info">
+<header class="posthead"><span class="eyebrow">Luna Cycle</span><h1>${esc(x.title)}</h1></header>
+${showToc ? `<nav class="ontoc" aria-label="On this page"><h2>On this page</h2><ol>${toc.map((t) => `<li><a href="#${esc(t.id)}">${esc(t.text)}</a></li>`).join('')}</ol></nav>` : ''}
+<div class="rich postbody">${html}</div>
+<aside class="postask" aria-label="Questions">
+<div><span class="askbrand">Luna Support</span><h2>Still have a question?</h2><p>Ask about shipping, returns, an order or a part. The chat answers in seconds, any time.</p></div>
+<div class="btns"><a class="btn primary" href="${ORIGIN}/support/" data-chat-ask="${esc(ask)}">${icon.chat}Ask Luna Support</a><a class="btn ghost" href="${ORIGIN}${esc(x.path)}">Read it on lunacycle.com</a></div>
+</aside>
+${others.length ? `<nav class="infomore" aria-label="More help pages">${others.map((y) => `<a href="${u(y.path)}">${esc(y.title)}${arrow}</a>`).join('')}</nav>` : ''}
+</article>`;
+  return shell({ title: x.title, desc: x.desc, canonical: x.path, page: 'info', body, crumbs: [[x.title, '']] });
 }
 
 // ---------- parts pages (the store's own apps) ----------
@@ -503,8 +572,11 @@ await write('/search/', searchPage());
 if (!catByPath.has('/support/')) await write('/support/', supportPage());
 await write('/brands/', brandsPage());
 let nPosts = 0;
-if (posts.length) { await write('/blog/', blogIndexPage()); for (const x of posts) { await write(x.path, blogPostPage(x)); nPosts++; } }
-for (const b of brandList) if (!byPath.has(b.path) && !catByPath.has(b.path)) await write(b.path, brandPage(b));
+if (posts.length) { await write('/blog/', blogIndexPage()); for (const x of allPosts) { await write(x.path, blogPostPage(x)); nPosts++; } }
+const brandPages = new Set([...brandList, ...brandByPath.values()]);
+for (const b of brandPages) if (!byPath.has(b.path) && !catByPath.has(b.path) && !RESERVED.has(b.path)) await write(b.path, brandPage(b));
+let nInfo = 0;
+for (const x of infoPages) { await write(x.path, infoPage(x)); nInfo++; }
 // the parts pages: the store's own apps, with a store file to answer them
 let nParts = 0;
 if (PARTS.length) {
@@ -529,5 +601,5 @@ await writeFile(`${OUT}/404.html`, notFound());
 await writeFile(`${OUT}/search.json`, JSON.stringify(products.filter((p) => p.path && p.name).map((p) => [p.path, p.name, p.brand || '', p.price ?? null, p.imgs[0] || '', p.avail || '?', p.sku || '', p.was || null])));
 await writeFile(`${OUT}/robots.txt`, 'User-agent: *\nDisallow: /\n');
 await writeFile(`${OUT}/.nojekyll`, '');
-await writeFile(`${OUT}/build.json`, JSON.stringify({ builtAt: new Date().toISOString(), fetchedAt: cat.fetchedAt, base: BASE, categories: nCat, products: nProd, posts: nPosts }, null, 1));
-console.log(`built ${OUT}/: home, ${nCat} categories, ${nProd} products, search, ${nParts} parts pages, ${nPosts} blog posts (base ${BASE})`);
+await writeFile(`${OUT}/build.json`, JSON.stringify({ builtAt: new Date().toISOString(), fetchedAt: cat.fetchedAt, base: BASE, categories: nCat, products: nProd, posts: nPosts, pages: nInfo, brands: brandPages.size }, null, 1));
+console.log(`built ${OUT}/: home, ${nCat} categories, ${nProd} products, search, ${nParts} parts pages, ${nPosts} blog posts, ${nInfo} info pages, ${brandPages.size} brand pages (base ${BASE})`);

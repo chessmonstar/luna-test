@@ -197,6 +197,12 @@ footer.site{background:var(--ink);color:#C6CCD4;margin-top:40px}
 .foot a{color:#C6CCD4;display:block;padding:4px 0}
 .foot a:hover{color:#fff}
 .foot p{margin:0;line-height:1.6}
+.foot p+p{margin-top:12px}
+.foot p a{display:inline;color:#fff;text-decoration:underline}
+.legal{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;padding-bottom:96px;font-size:13px;color:#8C96A3}
+.legal a{color:#C6CCD4}.legal a:hover{color:#fff}
+.legal span{margin-left:auto}
+@media (max-width:640px){.legal span{margin-left:0;flex-basis:100%}}
 .rich ul.plain{list-style:none;padding-left:0}
 .rich ul.plain li{padding-left:0}
 
@@ -310,3 +316,16 @@ html.chat-test .lt-launch{display:none}
 .postask p{margin:0;color:var(--ink2)}
 .postask .askbrand{color:var(--muted)}
 @media (max-width:640px){.postbody{font-size:17px}.postask{padding:18px}.postask .btns{width:100%}.postask .btn{flex:1}}
+
+/* info pages (shipping, returns, about us, privacy, terms) */
+.info .posthead{margin-bottom:18px}
+.ontoc{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);padding:16px 20px;margin:0 0 28px}
+.ontoc h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-family:var(--body)}
+.ontoc ol{margin:0;padding-left:20px;columns:2 260px;column-gap:28px}
+.ontoc li{break-inside:avoid;padding:3px 0;font-size:15px}
+.ontoc a{color:var(--accent)}
+.info .postbody h2{scroll-margin-top:90px}
+.info .postbody{font-size:16.5px}
+.infomore{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+.infomore a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--chip);border-radius:999px;padding:8px 14px;font-size:15px;font-weight:600}
+.infomore a:hover{border-color:var(--accent)}
