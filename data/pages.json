@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-11-30T02:03:38.754Z",
+ "fetchedAt": "2026-11-30T23:26:19.260Z",
  "origin": "https://lunacycle.com",
- "count": 6,
+ "count": 7,
  "seconds": 16,
  "pages": [
   {
@@ -316,6 +316,52 @@
     {
      "id": "s-32-contact-and-final-acknowledgment",
      "text": "32. Contact and Final Acknowledgment"
+    }
+   ]
+  },
+  {
+   "path": "/warranty/",
+   "inSitemap": true,
+   "title": "Parts Warranty",
+   "html": "<p><strong>Every part and accessory you buy from Luna Cycle comes with a one-year limited warranty against defects in materials and workmanship.</strong> If a part fails because of how it was made, we'll repair it or replace it at no charge.</p>\n<p>This page covers parts and accessories. Complete bikes have their own one-year warranty.</p>\n<h2 id=\"how-long-it-lasts\">How long it lasts</h2>\n<p>One year from the day the part was delivered to you, or the day you picked it up at our shop in El Segundo.</p>\n<h2 id=\"who-it-covers\">Who it covers</h2>\n<p>The person who bought the part from Luna Cycle, on lunacycle.com or at our shop. It doesn't transfer to someone who buys the part second-hand, and it doesn't cover parts bought from another seller.</p>\n<h2 id=\"what-it-covers\">What it covers</h2>\n<ul>\n<li>Parts and accessories sold by Luna Cycle, including batteries, chargers, motors, controllers, displays, wiring and brakes</li>\n<li>Failures caused by a defect in materials or workmanship</li>\n</ul>\n<h2 id=\"what-it-doesn-t-cover\">What it doesn't cover</h2>\n<ul>\n<li>Normal wear and tear, such as worn tires, tubes, brake pads, chains and sprockets</li>\n<li>Damage from a crash, a fall, an impact or misuse</li>\n<li>Damage caused by incorrect installation, the wrong part for your bike, a modification, or changed programming or settings</li>\n<li>Shipping costs, except as described below</li>\n</ul>\n<p>Using parts from another brand, or having an independent shop work on your bike, doesn't void the warranty on its own. We only exclude damage that those parts or that work actually caused.</p>\n<h2 id=\"what-we-ll-do\">What we'll do</h2>\n<p>If we confirm a manufacturing defect, we'll repair the part or replace it with the same or an equivalent part. You won't be charged for the part or for the repair work.</p>\n<h2 id=\"how-to-make-a-claim\">How to make a claim</h2>\n<ol>\n<li>Contact Luna Support: use the chat on our website, email <a>support@lunacycle.com</a>, or call 866-655-LUNA (866-655-5862).</li>\n<li>Send us your order number and clear photos or a short video that shows the problem. If the part has a serial number, include a photo of it.</li>\n<li>Our team will review it and tell you whether the part needs to come back to us. Please don't send anything until we ask for it.</li>\n</ol>\n<h2 id=\"sending-a-part-back\">Sending a part back</h2>\n<p>When we ask for the part, mail it to:</p>\n<p>Luna Repair, Attn: Kyle<br>1475 E El Segundo Blvd<br>El Segundo, CA 90245</p>\n<p>Write your order number on the outside of the box. Inside, tag the part with your order number and a short note about the problem.</p>\n<p><strong>Shipping:</strong> in the first month after delivery, we pay shipping both ways. After the first month, you pay shipping to us and back.</p>\n<h2 id=\"unused-parts\">Unused parts</h2>\n<p>Changed your mind about a part you haven't used? That's a return, not a warranty claim. See our <a href=\"https://lunacycle.com/returns/\">Returns</a> page.</p>\n<h2 id=\"your-rights\">Your rights</h2>\n<p>This warranty gives you specific legal rights, and you may also have other rights that vary from state to state. Nothing on this page limits a right the law gives you.</p>",
+   "desc": "Every part and accessory from Luna Cycle has a one-year limited warranty against manufacturing defects. What it covers and how to make a claim.",
+   "words": 469,
+   "toc": [
+    {
+     "id": "how-long-it-lasts",
+     "text": "How long it lasts"
+    },
+    {
+     "id": "who-it-covers",
+     "text": "Who it covers"
+    },
+    {
+     "id": "what-it-covers",
+     "text": "What it covers"
+    },
+    {
+     "id": "what-it-doesn-t-cover",
+     "text": "What it doesn't cover"
+    },
+    {
+     "id": "what-we-ll-do",
+     "text": "What we'll do"
+    },
+    {
+     "id": "how-to-make-a-claim",
+     "text": "How to make a claim"
+    },
+    {
+     "id": "sending-a-part-back",
+     "text": "Sending a part back"
+    },
+    {
+     "id": "unused-parts",
+     "text": "Unused parts"
+    },
+    {
+     "id": "your-rights",
+     "text": "Your rights"
     }
    ]
   }
