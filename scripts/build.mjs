@@ -1,7 +1,7 @@
 // Builds the static test site from data/catalog.json into dist/.
 //   node scripts/build.mjs
 //   BASE_PATH=/luna-test/ node scripts/build.mjs   (GitHub Pages project site)
-import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, cp, rm, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import * as cheerio from 'cheerio';
 import { sanitize, headingIds } from './parse.mjs';
@@ -68,6 +68,16 @@ const infoData = await readJson(PAGES_FILE);
 const sitemapData = await readJson(SITEMAP_FILE);
 const RESERVED = new Set(['/', '/search/', '/support/', '/blog/', '/brands/']);
 const infoPages = (infoData?.pages || []).filter((x) => x.path && x.title && x.html && !RESERVED.has(x.path) && !byPath.has(x.path) && !catByPath.has(x.path) && !postByPath.has(x.path));
+// The test site's own info pages (src/pages/*.html, e.g. the parts warranty): a comment at the top
+// of each file gives its address and title. A page the store itself has at that address wins.
+for (const f of (existsSync('src/pages') ? await readdir('src/pages') : []).filter((n) => n.endsWith('.html')).sort()) {
+  const raw = await readFile(`src/pages/${f}`, 'utf8');
+  const meta = Object.fromEntries([...raw.matchAll(/<!--\s*(\w+):\s*([\s\S]*?)\s*-->/g)].map((m) => [m[1], m[2]]));
+  const html = raw.replace(/<!--[\s\S]*?-->/g, '').trim();
+  const path = meta.path || `/${f.replace(/\.html$/, '')}/`;
+  if (!meta.title || !html || infoPages.some((x) => x.path === path) || RESERVED.has(path) || byPath.has(path) || catByPath.has(path)) continue;
+  infoPages.push({ path, title: meta.title, desc: meta.desc || '', html, ask: meta.ask ? meta.ask + ' ' : '', askLabel: meta.askLabel || '', own: true });
+}
 const infoByPath = new Map(infoPages.map((x) => [x.path, x]));
 // brand pages live at the store's own addresses (/talaria/, /brands/Bafang.html), so an old link
 // or a Google result lands on the same page; filled in below once the brands are known
@@ -195,7 +205,7 @@ ${body}
 <div class="wrap foot">
 <div><div class="logo">LUNA CYCLE</div><p>1475 E El Segundo Blvd, El Segundo, CA<br>Phone 866-655-LUNA (866-655-5862)</p></div>
 <div><h2>Shop</h2>${navItems.filter((n) => !n.blog).slice(0, 6).map((n) => `<a href="${esc(n.href)}">${esc(n.name)}</a>`).join('')}</div>
-<div><h2>Help</h2><a href="${ORIGIN}/support/" data-chat-href="${u('/support/')}">Support</a>${footInfo(['/shipping/', '/returns/'])}<a href="${PARTS_URL}">Part Finder</a><a href="${link(ORIGIN + '/financing/')}">Financing</a>${posts.length ? `<a href="${u('/blog/')}">Blog</a>` : ''}${footInfo(['/about-us/'])}<a href="${ORIGIN}/cart.php">Cart</a></div>
+<div><h2>Help</h2><a href="${ORIGIN}/support/" data-chat-href="${u('/support/')}">Support</a>${footInfo(['/shipping/', '/returns/', '/warranty/'])}<a href="${PARTS_URL}">Part Finder</a><a href="${link(ORIGIN + '/financing/')}">Financing</a>${posts.length ? `<a href="${u('/blog/')}">Blog</a>` : ''}${footInfo(['/about-us/'])}<a href="${ORIGIN}/cart.php">Cart</a></div>
 <div><h2>About this test site</h2><p>A faster copy of lunacycle.com, made to try a new design. It is not indexed by search engines. Prices, photos and stock are copied from lunacycle.com once a day, so they can be up to a day old. Orders are placed on lunacycle.com.</p>${sitemapData ? `<p><a href="${u('/link-check/')}">Old-link check</a>: does every lunacycle.com address have a page here?</p>` : ''}</div>
 </div>
 <div class="wrap legal">${footInfo(['/privacy-policy/', '/terms-and-conditions/'])}<span>© Luna Cycle, El Segundo, California</span>
@@ -501,7 +511,7 @@ ${more.length ? `<section class="wrap rel"><div class="sechead"><h2>More from th
 function infoPage(x) {
   const { html, toc } = headingIds(postBody(x), { promote: true });
   const showToc = toc.length >= 4;
-  const ask = `Question about ${x.title.toLowerCase().startsWith('the ') ? '' : 'the '}${x.title} page: `;
+  const ask = x.ask || `Question about ${x.title.toLowerCase().startsWith('the ') ? '' : 'the '}${x.title} page: `;
   const others = infoPages.filter((y) => y !== x && !/privacy|terms/i.test(y.path)).slice(0, 4);
   const body = `<article class="wrap post info">
 <header class="posthead"><span class="eyebrow">Luna Cycle</span><h1>${esc(x.title)}</h1></header>
@@ -509,7 +519,7 @@ ${showToc ? `<nav class="ontoc" aria-label="On this page"><h2>On this page</h2><
 <div class="rich postbody">${html}</div>
 <aside class="postask" aria-label="Questions">
 <div><span class="askbrand">Luna Support</span><h2>Still have a question?</h2><p>Ask about shipping, returns, an order or a part. The chat answers in seconds, any time.</p></div>
-<div class="btns"><a class="btn primary" href="${ORIGIN}/support/" data-chat-ask="${esc(ask)}">${icon.chat}Ask Luna Support</a><a class="btn ghost" href="${ORIGIN}${esc(x.path)}">Read it on lunacycle.com</a></div>
+<div class="btns"><a class="btn primary" href="${ORIGIN}/support/" data-chat-ask="${esc(ask)}">${icon.chat}${esc(x.askLabel || 'Ask Luna Support')}</a>${x.own ? '' : `<a class="btn ghost" href="${ORIGIN}${esc(x.path)}">Read it on lunacycle.com</a>`}</div>
 </aside>
 ${others.length ? `<nav class="infomore" aria-label="More help pages">${others.map((y) => `<a href="${u(y.path)}">${esc(y.title)}${arrow}</a>`).join('')}</nav>` : ''}
 </article>`;
