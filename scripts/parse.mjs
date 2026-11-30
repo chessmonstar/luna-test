@@ -341,6 +341,9 @@ function finishInfo(title, html, metaDesc = '') {
   // a first heading that only repeats the page's title goes (the page shows its own h1)
   const first = root.children().first();
   if (first.is('h2, h3') && clean(first.text()).toLowerCase() === title.toLowerCase()) first.remove();
+  // The store's shipping and returns pages mark their sections with the smallest heading (h6);
+  // a page with fewer than three h2 sections gets every smaller heading as a section heading.
+  if (root.find('h2').length < 3) root.find('h3, h4, h5').each((_, h) => { h.tagName = 'h2'; });
   // text with a space after every block, so "Bikes" and the paragraph under it stay two words
   const text = clean(cheerio.load(root.html().replace(/<\/(p|li|h[1-6]|td|th|div|tr|blockquote)>|<br\s*\/?>/gi, '$& '), null, false).text());
   const words = text ? text.split(' ').length : 0;
@@ -352,8 +355,9 @@ function finishInfo(title, html, metaDesc = '') {
 
 // Gives every h2 an id (from its words) and returns the list, for an "On this page" box.
 // The builder runs it again after its own link rewrite, which drops attributes it doesn't know.
-export function headingIds(html) {
+export function headingIds(html, { promote = false } = {}) {
   const $ = cheerio.load(`<div id="h">${html || ''}</div>`, null, false);
+  if (promote && $('#h h2').length < 3) $('#h h3, #h h4, #h h5').each((_, h) => { h.tagName = 'h2'; });
   const toc = [];
   const used = new Set();
   $('#h h2').each((_, h) => {

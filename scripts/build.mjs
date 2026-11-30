@@ -96,7 +96,7 @@ for (const [path, name] of storeBrands) {
   const listed = (sitemapData?.brandProducts?.[path] || []).map((p) => byPath.get(p)).filter(Boolean);
   let b = brandList.find((x) => normBrand(x.name) === normBrand(name) && !x.store);
   if (!b) { b = { name, items: [] }; if (listed.length) brandList.push(b); }
-  b.store = path; b.path = path;
+  b.store = path; b.path = path; b.storeListed = sitemapData?.brandProducts?.[path]?.length;
   if (listed.length) b.items = [...new Set([...listed, ...b.items])];
   b.empty = !b.items.length;
   brandByPath.set(path, b);
@@ -389,7 +389,7 @@ function brandsPage() {
 function brandPage(b) {
   if (b.empty) {
     const body = `<div class="wrap cat"><div class="cathead"><h1>${esc(b.name)}</h1></div>
-<p class="empty">The test site has no ${esc(b.name)} products copied right now. <a class="btn primary" href="${ORIGIN}${esc(b.path)}">See ${esc(b.name)} on lunacycle.com</a> <a class="btn ghost" href="${u('/brands/')}">All brands</a></p></div>`;
+<p class="empty">${b.storeListed === 0 ? `lunacycle.com lists no ${esc(b.name)} products right now.` : `The test site has no ${esc(b.name)} products copied right now.`} <a class="btn primary" href="${ORIGIN}${esc(b.path)}">See ${esc(b.name)} on lunacycle.com</a> <a class="btn ghost" href="${u('/brands/')}">All brands</a></p></div>`;
     return shell({ title: b.name, desc: `${b.name} at Luna Cycle.`, canonical: b.path, page: 'category', body, crumbs: [['Brands', u('/brands/')], [b.name, '']] });
   }
   const items = [...b.items].sort((x, y) => (isBike(y) ? 1 : 0) - (isBike(x) ? 1 : 0) || inStockFirst(x, y) || (y.price || 0) - (x.price || 0));
@@ -499,7 +499,7 @@ ${more.length ? `<section class="wrap rel"><div class="sechead"><h2>More from th
 
 // ---------- info pages (shipping, returns, about us, privacy, terms, financing) ----------
 function infoPage(x) {
-  const { html, toc } = headingIds(postBody(x));
+  const { html, toc } = headingIds(postBody(x), { promote: true });
   const showToc = toc.length >= 4;
   const ask = `Question about ${x.title.toLowerCase().startsWith('the ') ? '' : 'the '}${x.title} page: `;
   const others = infoPages.filter((y) => y !== x && !/privacy|terms/i.test(y.path)).slice(0, 4);

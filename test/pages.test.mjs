@@ -16,7 +16,7 @@ ok(!/<h2[^>]*>Shipping<\/h2>/.test(ship.html), 'heading that repeats the title i
 ok(!/script|alert|<form|<input|iframe|evil/.test(ship.html), 'info page sanitized: ' + ship.html);
 ok(ship.html.includes('href="https://lunacycle.com/returns/"'), 'links made absolute');
 ok(ship.html.includes('stencil/1280w/uploaded_images/box.jpg'), 'store image points at the CDN');
-ok(ship.html.includes('<h5>Small print</h5>'), 'h6 becomes h5');
+ok(ship.html.includes('<h2 id="small-print">Small print</h2>') === false && ship.html.includes('<h5>Small print</h5>'), 'with three or more h2 sections the small headings stay small');
 ok(ship.toc.map((t) => t.id).join() === 'bikes,parts,alaska-and-hawaii,parts-2', 'heading ids: ' + ship.toc.map((t) => t.id).join());
 ok(ship.html.includes('<h2 id="alaska-and-hawaii">'), 'ids on the headings');
 ok(/^We ship from El Segundo, California\. Bikes Bikes ship/.test(ship.desc), 'summary keeps words apart: ' + ship.desc);
@@ -26,6 +26,10 @@ ok(ship.words > 20, 'word count');
 const fin = parseInfoPage(cheerio.load(readFileSync('test/fixtures/info-financing.html', 'utf8')), O, O + '/financing/');
 ok(fin.title === 'How to set up a payment plan for your Luna bike', 'post-style title: ' + fin.title);
 ok(fin.html.includes('Affirm') && fin.html.includes('[[yt:abcdefghijk]]'), 'post-style body + video marker: ' + fin.html);
+
+// sections marked with h6 (the store's returns page) become h2 sections
+const ret = parseInfoPage(cheerio.load('<main class="page"><h1 class="page-heading">Returns</h1><div class="page-content"><h6>Where and How:</h6><p>a</p><h6>For our Complete Bikes</h6><p>b</p><h6>Regarding Refunds</h6><p>c</p></div></main>'), O, O + '/returns/');
+ok(ret.toc.length === 3 && ret.toc[1].id === 'for-our-complete-bikes', 'small section headings become h2: ' + JSON.stringify(ret.toc));
 
 // nothing to read
 const none = parseInfoPage(cheerio.load('<html><body><p>hi</p></body></html>'), O, O + '/x/');

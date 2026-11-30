@@ -86,14 +86,26 @@ jobs:
         run: echo "::warning::Copying lunacycle.com failed. The site was built from the last good copy (if there is one)."
 
       - name: Save the copy in the repo
+        # Only the files this run copied go in, on top of the newest main, so two runs that copy
+        # at the same time never leave conflict markers (the newer copy wins).
         run: |
           git config user.name "luna-test bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data
-          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
-          git commit -m "Store copy $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase --autostash origin main || true
-          git push origin HEAD:main
+          changed=$(git status --porcelain --untracked-files=all -- data | cut -c4-)
+          if [ -z "$changed" ]; then echo "Nothing new."; exit 0; fi
+          keep=$(mktemp -d)
+          echo "$changed" | while IFS= read -r f; do [ -e "$f" ] && mkdir -p "$keep/$(dirname "$f")" && cp "$f" "$keep/$f"; done
+          for try in 1 2 3; do
+            git fetch -q origin main
+            git checkout -q -f -B save origin/main
+            cp -r "$keep"/. .
+            git add data
+            if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+            git commit -q -m "Store copy $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          echo "::warning::Could not save the copy in the repo. The site is still built from it."
 
       - name: Build the site
         run: BASE_PATH="/${{ github.event.repository.name }}/" node scripts/build.mjs
