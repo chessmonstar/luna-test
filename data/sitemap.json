@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T01:56:14.209Z",
+ "fetchedAt": "2026-11-30T02:03:37.471Z",
  "origin": "https://lunacycle.com",
  "total": 884,
  "types": {
@@ -900,27 +900,27 @@
  },
  "brandNames": {
   "/brands/Cyclone.html": "Cyclone",
-  "/brands/Golden-Motor.html": "Golden Motor",
   "/eride/": "ERide",
-  "/brands/CHAOYANG.html": "CHAOYANG",
-  "/kinekt/": "KINEKT",
+  "/brands/Golden-Motor.html": "Golden Motor",
   "/brands/BROOKS.html": "BROOKS",
+  "/kinekt/": "KINEKT",
+  "/brands/CHAOYANG.html": "CHAOYANG",
   "/brands/KMC.html": "KMC",
   "/brands/Bafang.html": "Bafang",
   "/brands/SU%252dRON.html": "SUR-RON",
   "/magura/": "Magura",
   "/brands/Rohloff.html": "Rohloff",
-  "/brands/SURLY.html": "SURLY",
   "/vortex/": "VORTEX",
+  "/brands/SURLY.html": "SURLY",
   "/brands/KHS.html": "KHS",
-  "/brands/SRAM.html": "SRAM",
   "/electro-co/": "Electro & Co",
+  "/brands/SRAM.html": "SRAM",
   "/brands/Wren.html": "Wren",
+  "/ottolock/": "OTTOLock",
   "/rosenberger/": "Rosenberger",
   "/brands/GIANT.html": "GIANT",
-  "/talaria/": "Talaria",
   "/luna-cycle-1/": "Luna Cycle",
-  "/ottolock/": "OTTOLock",
+  "/talaria/": "Talaria",
   "/brands/Cane-Creek.html": "Cane Creek",
   "/brands/ASI.html": "ASI",
   "/dvo/": "DVO",
@@ -936,25 +936,24 @@
    "/cyclone-bearing-and-bottom-bracket-spacer/",
    "/right-half-twist-throttle-for-cyclone-drive-with-led-voltage-display/"
   ],
-  "/brands/Golden-Motor.html": [
-   "/bafang-throttle-3-pin-female-bare-connector/",
-   "/generic-ebike-wiring-harness-with-julet-connectors/"
-  ],
   "/eride/": [
    "/eride-pro-4-0/",
    "/eride-pro-ss-3-0/",
    "/eride-mini-r/"
   ],
-  "/brands/CHAOYANG.html": [],
-  "/kinekt/": [
-   "/cirrus-bodyfloat-3-1-carbon-suspension-seat-post/"
+  "/brands/Golden-Motor.html": [
+   "/bafang-throttle-3-pin-female-bare-connector/",
+   "/generic-ebike-wiring-harness-with-julet-connectors/"
   ],
   "/brands/BROOKS.html": [
    "/brooks-cambium-c13-saddle-black/"
   ],
+  "/kinekt/": [
+   "/cirrus-bodyfloat-3-1-carbon-suspension-seat-post/"
+  ],
+  "/brands/CHAOYANG.html": [],
   "/brands/KMC.html": [],
   "/magura/": [],
-  "/brands/Rohloff.html": [],
   "/brands/SU%252dRON.html": [
    "/kool-stop-disc-brake-pad-for-surron/",
    "/replacement-dnm-kke-axle-and-bolts/",
@@ -992,6 +991,7 @@
    "/titanium-upgraded-rst-fork-front-axle/",
    "/surron-x-bike-black-edition/"
   ],
+  "/brands/Rohloff.html": [],
   "/brands/Bafang.html": [
    "/bafang-bbs01-nylon-gear/",
    "/bafang-bbs02-750w-48v-upgraded-controller-3077/",
@@ -1036,10 +1036,9 @@
    "/z1-apollo-apex-ultra-motor-flat-key-gear/",
    "/z1-apollo-apex-ultra-motor-mid-steel-gear/"
   ],
-  "/brands/SURLY.html": [],
   "/vortex/": [],
+  "/brands/SURLY.html": [],
   "/brands/KHS.html": [],
-  "/brands/SRAM.html": [],
   "/electro-co/": [
    "/electro-co-the-rizzler-sport-electric-mini-bike/",
    "/electro-co-the-rizzler-electric-mini-bike/",
@@ -1048,12 +1047,13 @@
    "/electro-co-etm-rtr-lite-electric-pit-bike/",
    "/electro-co-etm-rtr-scout-electric-pit-bike/"
   ],
+  "/brands/SRAM.html": [],
   "/brands/Wren.html": [],
+  "/ottolock/": [],
   "/rosenberger/": [
    "/rosenberger-magnetic-cap/"
   ],
   "/brands/GIANT.html": [],
-  "/ottolock/": [],
   "/brands/Cane-Creek.html": [
    "/cane-creek-forty-surron-headset/",
    "/thudbuster-sondors-ebike-shim/",

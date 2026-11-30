@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-29T18:44:13.225Z",
+ "fetchedAt": "2026-11-30T02:03:07.586Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [
@@ -119,7 +119,7 @@
   "categories": 50,
   "requests": 907,
   "errors": 0,
-  "seconds": 118
+  "seconds": 127
  },
  "categories": [
   {
@@ -1657,20 +1657,21 @@
     "/talaria-xxx-pro-main-harness/",
     "/luna-narrow-wide-104-bcd-42t-chainring/",
     "/talaria-chain-tensioner-bolt/",
+    "/talaria-xxx-pro-main-linkage-bolt/",
     "/talaria-xxx-pro-key-fob-bypass-kit/",
     "/talaria-xxx-pro-swing-arm-bushing/",
-    "/talaria-xxx-pro-main-linkage-bolt/",
-    "/talaria-xxx-pro-rear-fender-mount/",
     "/talaria-chain-tensioner-block/",
+    "/talaria-xxx-pro-rear-fender-mount/",
     "/talaria-xxx-pro-horn-cover/",
     "/talaria-front-fender-mounting-hardware/",
+    "/talaria-rear-axle-motor-pulley-nut-m12x1-25/",
     "/talaria-xxx-pro-jackshaft-spacers/",
     "/talaria-kickstand-spring/",
     "/talaria-peg-spring/",
     "/talaria-mx5-replacement-seat/",
     "/talaria-m6x20-button-head-bolt/",
     "/talaria-6mm-clip-nut/",
-    "/talaria-rear-axle-motor-pulley-nut-m12x1-25/",
+    "/talaria-nylon-linkage-bushing/",
     "/talaria-xxx-pro-rear-wheel-fender/",
     "/talaria-xxx-pro-bash-guard-brackets/",
     "/talaria-xxx-pro-battery-lid-bolt/",
@@ -1678,15 +1679,16 @@
     "/talaria-xxx-pro-battery-lid-quick-release/",
     "/talaria-button-head-screw-m5x10/",
     "/talaria-xxx-pro-triangle-linkage-bushing/",
+    "/talaria-sting-battery-lid-label/",
     "/talaria-socket-jackshaft-nut/",
-    "/talaria-nylon-linkage-bushing/",
     "/talaria-kickstand-mounting-bolt/",
     "/talaria-xxx-pro-rear-light/",
-    "/talaria-sting-battery-lid-label/",
     "/talaria-headset-split-ring/",
     "/talaria-19-bare-front-wheel/",
     "/talaria-xxx-pro-motor-cover-bracket/",
     "/talaria-cable-management-straps/",
+    "/talaria-sting-upper-nylon-bushing/",
+    "/talaria-rear-sprocket-bolt-m8x18/",
     "/talaria-dnm-fork-upper-crown/",
     "/talaria-mx5-rear-wheel-bushings/",
     "/talaria-xxx-pro-bashguard/",
@@ -1694,6 +1696,7 @@
     "/talaria-headlight-mx4-5/",
     "/talaria-xxx-pro-red-protective-cap/",
     "/talaria-xxx-pro-seat-tray/",
+    "/talaria-button-head-screw-m6x12/",
     "/talaria-peg-pin-kit/",
     "/talaria-sting-battery-lid-latch/",
     "/talaria-lower-headset-crown-race/",
@@ -1719,6 +1722,7 @@
     "/talaria-mx5-rear-brake-mount/",
     "/talaria-sting-motor-mounting-bolt-80mm/",
     "/talaria-sting-fuse/",
+    "/talaria-sting-upper-battery-cover/",
     "/talaria-mx4-battery-latch-spacer/",
     "/talaria-xxx-pro-battery-lid/",
     "/talaria-xxx-pro-jackshaft-cover/",
@@ -1738,7 +1742,6 @@
     "/talaria-rear-hub-assembly/",
     "/talaria-mx5-horn-cover/",
     "/talaria-xxx-pro-upper-motor-bushing/",
-    "/talaria-sting-upper-battery-cover/",
     "/talaria-sting-swing-arm-bumper-bushing/",
     "/talaria-xxx-pro-tilt-sensor-mount/",
     "/talaria-xxx-pro-harness-guide-clip-mgcl/",
@@ -1757,15 +1760,12 @@
     "/talaria-xxx-pro-screw-st4-2x19/",
     "/talaria-sting-harness-mounting-plate/",
     "/talaria-button-head-screw-m6x14/",
-    "/talaria-button-head-screw-m6x12/",
     "/talaria-button-head-screw-m6x10/",
     "/talaria-sting-button-head-screw-m5x14/",
-    "/talaria-sting-upper-nylon-bushing/",
     "/talaria-sting-gearbox-screw-m6x25/",
     "/talaria-sting-stem-faceplate-bolt-with-washer-m6x20/",
     "/talaria-sting-upper-linkage-spacer-m14-m10-29/",
     "/talaria-sting-lower-linkage-spacer-m12-m8-29/",
-    "/talaria-rear-sprocket-bolt-m8x18/",
     "/talaria-rear-rotor-bolt-m6x12/",
     "/talaria-front-rotor-bolt-m5x10/",
     "/talaria-flat-washer-m6x12/",
@@ -24605,7 +24605,7 @@
    "avail": "in",
    "stock": null,
    "imgs": [
-    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/354b6d80-cdfe-013f-29e5-4a0edb588e5f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
+    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/e1c5cc70-ce76-013f-b25e-02220cf724a6/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
    ],
    "crumbs": [
     [
@@ -25823,7 +25823,7 @@
    "avail": "in",
    "stock": null,
    "imgs": [
-    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/354b6d80-cdfe-013f-29e5-4a0edb588e5f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
+    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/e1c5cc70-ce76-013f-b25e-02220cf724a6/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
    ],
    "crumbs": [
     [
