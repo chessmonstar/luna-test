@@ -1,4 +1,4 @@
-// Copies lunacycle.com's parts pages (the Talaria XXX OEM drawings and the Bafang
+// Copies lunacycle.com's parts pages (the Talaria XXX and Sting OEM drawings and the Bafang
 // BBSHD / BBS02 parts explorer) into data/parts/. Those pages are built into the
 // store's theme: their data lives in theme script files, their drawings in the
 // theme's img/ folder. Public files only, no key. Run by the nightly GitHub Action.
@@ -9,8 +9,39 @@ import { mkdir, writeFile } from 'node:fs/promises';
 
 const ORIGIN = 'https://lunacycle.com';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
-const PAGES = ['/xxx-oem-parts/', '/bbshd-parts/', '/bbs02-parts/', '/bafang-parts/', '/ultra-parts/'];
-const CHUNKS = ['talaria-xxx', 'bafang-parts', 'bafang-product', 'bbshd-finder', 'parts-nav'];
+const PAGES = ['/xxx-oem-parts/', '/mx3-oem-parts/', '/mx4-oem-parts/', '/mx5-oem-parts/', '/bbshd-parts/', '/bbs02-parts/', '/bafang-parts/', '/ultra-parts/'];
+const CHUNKS = ['talaria-xxx', 'talaria-sting', 'bafang-parts', 'bafang-product', 'bbshd-finder', 'parts-nav'];
+// Drawing apps whose pictures are copied too: chunk -> folder under the theme's img/.
+const DRAWINGS = { 'talaria-sting': 'talaria/sting/' };
+
+// The data inside a theme chunk: its first JSON.parse('...') literal.
+function chunkData(src) {
+  const i = src.indexOf("JSON.parse('");
+  if (i < 0) return null;
+  let s = '';
+  for (let j = i + 12; j < src.length; j++) {
+    const c = src[j];
+    if (c === '\\') {
+      const n = src[j + 1];
+      if (n === 'u') { s += String.fromCharCode(parseInt(src.slice(j + 2, j + 6), 16)); j += 5; }
+      else if (n === 'x') { s += String.fromCharCode(parseInt(src.slice(j + 2, j + 4), 16)); j += 3; }
+      else { s += ({ n: '\n', t: '\t', r: '\r', b: '\b', f: '\f', v: '\v', 0: '\0' })[n] ?? n; j += 1; }
+    } else if (c === "'") break;
+    else s += c;
+  }
+  try { return JSON.parse(s); } catch { return null; }
+}
+
+// Every picture file named in a drawings app's data (bike, tile, show, detail, thumb).
+function pictures(d) {
+  const out = new Set();
+  const walk = (o) => {
+    if (typeof o === 'string') { if (/^[\w./-]+\.(webp|png|jpe?g|svg)$/i.test(o) && !o.includes('..')) out.add(o); }
+    else if (o && typeof o === 'object') Object.values(o).forEach(walk);
+  };
+  walk({ m: d.models, g: d.groups, s: d.showcase, f: d.figs });
+  return [...out];
+}
 
 async function get(url, binary = false) {
   for (let i = 1; i <= 3; i++) {
@@ -60,6 +91,20 @@ async function main() {
     if (!js) { console.log('no chunk ' + c); continue; }
     await writeFile(`data/parts/raw/chunk.${c}.js`, js.replace(/eyJ[\w-]{10,}\.[\w-]{10,}\.[\w-]{10,}/g, '[token removed]'));
     console.log('chunk ' + c + ' ' + js.length);
+    const dir = DRAWINGS[c];
+    const data = dir ? chunkData(js) : null;
+    if (dir && data) {
+      let n = 0;
+      for (const pic of pictures(data)) {
+        const out = `data/parts/img/${dir}${pic}`;
+        const buf = await get(base + 'img/' + dir + pic, true);
+        if (!buf) continue;
+        await mkdir(out.replace(/\/[^/]+$/, ''), { recursive: true });
+        await writeFile(out, buf);
+        n++;
+      }
+      console.log('pictures ' + dir + ' ' + n);
+    }
   }
   // The theme's stylesheet: the parts pages' own look (txo-, lp-, bf*- classes)
   // is part of it. The build keeps only those rules.
