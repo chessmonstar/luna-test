@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T23:25:49.713Z",
+ "fetchedAt": "2026-12-02T08:01:05.426Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [
@@ -124,7 +124,7 @@
   "categories": 50,
   "requests": 907,
   "errors": 0,
-  "seconds": 130
+  "seconds": 104
  },
  "categories": [
   {
@@ -1062,6 +1062,7 @@
    ],
    "desc": "",
    "products": [
+    "/talaria-headset-bearing-32906/",
     "/talaria-button-head-screw-m6x16/",
     "/talaria-pan-head-screw-st4-8x13/",
     "/talaria-sting-harness-mounting-plate/",
@@ -1250,6 +1251,7 @@
    ],
    "desc": "",
    "products": [
+    "/talaria-headset-bearing-32906/",
     "/talaria-button-head-screw-m6x16/",
     "/talaria-pan-head-screw-st4-8x13/",
     "/talaria-sting-harness-mounting-plate/",
@@ -1445,6 +1447,7 @@
    ],
    "desc": "",
    "products": [
+    "/talaria-headset-bearing-32906/",
     "/talaria-button-head-screw-m6x16/",
     "/talaria-pan-head-screw-st4-8x13/",
     "/talaria-button-head-screw-m6x14/",
@@ -1537,7 +1540,6 @@
     "/talaria-mx5-pro-front-wheel-bushings/",
     "/talaria-mx5-o428-chain/",
     "/talaria-sting-tilt-sensor/",
-    "/talaria-fast-ace-fork-axle/",
     "/talaria-horn/",
     "/talaria-mx5-replacement-peg/",
     "/talaria-mx5-xxx-pro-display/",
@@ -1669,15 +1671,15 @@
     "/talaria-xxx-pro-rear-fender-mount/",
     "/talaria-xxx-pro-horn-cover/",
     "/talaria-front-fender-mounting-hardware/",
+    "/talaria-mx5-replacement-seat/",
     "/talaria-rear-axle-motor-pulley-nut-m12x1-25/",
     "/talaria-xxx-pro-jackshaft-spacers/",
     "/talaria-kickstand-spring/",
+    "/talaria-xxx-pro-rear-wheel-fender/",
     "/talaria-peg-spring/",
-    "/talaria-mx5-replacement-seat/",
     "/talaria-m6x20-button-head-bolt/",
     "/talaria-6mm-clip-nut/",
     "/talaria-nylon-linkage-bushing/",
-    "/talaria-xxx-pro-rear-wheel-fender/",
     "/talaria-xxx-pro-bash-guard-brackets/",
     "/talaria-xxx-pro-battery-lid-bolt/",
     "/talaria-headset-spacer/",
@@ -1690,19 +1692,20 @@
     "/talaria-xxx-pro-rear-light/",
     "/talaria-headset-split-ring/",
     "/talaria-19-bare-front-wheel/",
+    "/talaria-dnm-fork-upper-crown/",
     "/talaria-xxx-pro-motor-cover-bracket/",
     "/talaria-cable-management-straps/",
+    "/talaria-xxx-pro-bashguard/",
     "/talaria-sting-upper-nylon-bushing/",
     "/talaria-rear-sprocket-bolt-m8x18/",
-    "/talaria-dnm-fork-upper-crown/",
     "/talaria-mx5-rear-wheel-bushings/",
-    "/talaria-xxx-pro-bashguard/",
     "/talaria-xxx-pro-17-bare-rear-wheel/",
     "/talaria-headlight-mx4-5/",
     "/talaria-xxx-pro-red-protective-cap/",
     "/talaria-xxx-pro-seat-tray/",
     "/talaria-xxx-pro-battery/",
     "/talaria-button-head-screw-m6x12/",
+    "/talaria-komodo-replacement-rotor/",
     "/talaria-peg-pin-kit/",
     "/talaria-sting-battery-lid-latch/",
     "/talaria-lower-headset-crown-race/",
@@ -1714,7 +1717,6 @@
     "/talaria-xxx-pro-small-triangle-rear-linkage/",
     "/talaria-xxx-pro-large-triangle-rear-linkage/",
     "/talaria-xxx-pro-mini-factory-fork/",
-    "/talaria-komodo-replacement-rotor/",
     "/talaria-mx5-complete-e-brake-assembly-with-caliper/",
     "/talaria-swing-arm-bumper-bushing/",
     "/talaria-mx5-battery-lid-pin/",
@@ -1722,6 +1724,7 @@
     "/talaria-mx5-chain-tensioner-block/",
     "/talaria-xxx-rear-shock-quick-release/",
     "/talaria-mx5-battery/",
+    "/talaria-komodo-rotor-bolt-kit/",
     "/talaria-mx5-driving-sprocket/",
     "/talaria-mx5-handlebars/",
     "/talaria-mx5-rear-brake-mount/",
@@ -1738,9 +1741,8 @@
     "/talaria-xxx-pro-number-plate/",
     "/talaria-xxx-pro-rear-shock/",
     "/talaria-mx5-dirt-wheelset/",
-    "/talaria-head-tube-bearing-32906/",
+    "/talaria-headset-bearing-32906/",
     "/talaria-pan-head-screw-st4-8x13/",
-    "/talaria-komodo-rotor-bolt-kit/",
     "/talaria-komodo-maxxis-front-tire/",
     "/talaria-sting-lower-frame-bushing-kit/",
     "/talaria-mx5-battery-lead/",
@@ -2098,7 +2100,7 @@
    "desc": "",
    "products": [
     "/talaria-xxx-replacement-primary-belt/",
-    "/talaria-head-tube-bearing-32906/",
+    "/talaria-headset-bearing-32906/",
     "/talaria-front-caliper-holder/",
     "/talaria-brake-caliper-bolt-m6x30/",
     "/talaria-socket-cap-screw-m6x14/",
@@ -2444,7 +2446,7 @@
    "desc": "",
    "products": [
     "/talaria-xxx-replacement-primary-belt/",
-    "/talaria-head-tube-bearing-32906/",
+    "/talaria-headset-bearing-32906/",
     "/talaria-front-caliper-holder/",
     "/talaria-brake-caliper-bolt-m6x30/",
     "/talaria-socket-cap-screw-m6x14/",
@@ -9252,7 +9254,7 @@
    "was": 2199,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2773/17382/ELCTRO_CO_-_ETM_RTR_03__74889.1783374774.png?c=2",
@@ -11652,13 +11654,13 @@
    "opts": [],
    "otherOpts": false,
    "short": "LUNA CNC Brake Levers for Talaria / Sur-Ron. Upgraded alloy lever blade for the Talaria and Sur-Ron brakes. Shop at Luna Cycle.",
-   "desc": "<p><em>&nbsp;</em>Upgraded alloy lever blade for the Talaria and Sur-Ron brakes&nbsp;</p>\n<ul>\n<li>Folding mechanism on the lever blade will prevent damage when bike is dropped</li>\n<li>Comfortable 2 finger design</li>\n<li>Plug and play install</li>\n<li>Sold in a set of 2&nbsp;</li>\n<li>Includes 2 fresh set screws&nbsp;</li>\n</ul>\n<p>PLEASE NOTE</p>\n<p>THIS FITS ALL SUR-RON OEM BRAKES&nbsp;</p>\n<p><strong>ONLY FITS TALARIA (MX4 MX3 XXX) WITH RED&nbsp;or BLUE CALIPER BRAKES</strong>&nbsp;</p>\n<p><strong>WILL NOT FIT MX5</strong></p>\n<p>SEE VIDEO DETERMINE WHICH BRAKES YOU HAVE&nbsp;</p>",
+   "desc": "<p><em>&nbsp;</em>Upgraded alloy lever blade for the Talaria and Sur-Ron brakes&nbsp;</p>\n<ul>\n<li>Folding mechanism on the lever blade will prevent damage when bike is dropped</li>\n<li>Comfortable 2 finger design</li>\n<li>Plug and play install</li>\n<li>Sold in a set of 2&nbsp;</li>\n<li>Includes 2 fresh set screws&nbsp;</li>\n</ul>\n<p>PLEASE NOTE</p>\n<p>THIS FITS (2018-2025) SUR-RON OEM BRAKES&nbsp;</p>\n<p><strong>ONLY FITS TALARIA (MX4 MX3 XXX) WITH RED&nbsp;or BLUE CALIPER BRAKES</strong>&nbsp;(ver A)</p>\n<p><strong>WILL NOT FIT MX5</strong></p>\n<p>SEE VIDEO DETERMINE WHICH BRAKES YOU HAVE&nbsp;</p>",
    "videos": [
     "AGETrJn-hko"
    ],
    "cats": [
-    "Parts/Sur-Ron Parts/Upgrades",
-    "Parts/Talaria Parts/Upgrade parts"
+    "Parts/Talaria Parts/Upgrade parts",
+    "Parts/Sur-Ron Parts/Upgrades"
    ]
   },
   {
@@ -14924,11 +14926,11 @@
    "name": "Luna Fixed Stealth Ebike",
    "brand": "Luna Cycle",
    "sku": "",
-   "price": 1750,
-   "was": 1899,
+   "price": 1899,
+   "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1837/12302/fixed_03__69358.1589244815.jpg?c=2",
@@ -24610,7 +24612,7 @@
    "avail": "in",
    "stock": null,
    "imgs": [
-    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/e1c5cc70-ce76-013f-b25e-02220cf724a6/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
+    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/e5f57c70-cfe9-013f-f549-66404f342d7f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
    ],
    "crumbs": [
     [
@@ -25283,7 +25285,6 @@
    "videos": [],
    "cats": [
     "Parts/Talaria Parts/XXX OEM Parts",
-    "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts",
     "Parts/Talaria Parts/MX3 OEM Parts"
    ]
@@ -25816,50 +25817,6 @@
    ]
   },
   {
-   "id": 2953,
-   "path": "/talaria-head-tube-bearing-32906/",
-   "name": "Talaria Head Tube Bearing (32906)",
-   "brand": "Talaria",
-   "sku": "",
-   "price": 15,
-   "was": null,
-   "from": false,
-   "high": null,
-   "avail": "in",
-   "stock": null,
-   "imgs": [
-    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/e1c5cc70-ce76-013f-b25e-02220cf724a6/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
-   ],
-   "crumbs": [
-    [
-     "Parts",
-     "/parts/"
-    ],
-    [
-     "Talaria Parts",
-     "/talaria-parts/"
-    ],
-    [
-     "XXX OEM Parts",
-     "/xxx-oem-parts/"
-    ],
-    [
-     "Talaria Head Tube Bearing (32906)",
-     "/talaria-head-tube-bearing-32906/"
-    ]
-   ],
-   "opts": [],
-   "otherOpts": false,
-   "short": "Builders and suppliers of high performance electric dirt bikes, pedal ebikes, and battery kits.",
-   "desc": "<p><strong>Talaria head tube bearing, 32906.</strong> OEM Talaria part, sold each (qty 1).</p><ul><li>Talaria part no. 13213-56000-000</li><li>Bearing 32906 (30 x 47 x 12 mm)</li><li>Bearing only, not the complete headset kit. Waterproof grease already packed in.</li><li>Fits: Talaria XXX</li><li>On the Talaria XXX: Frame #1 (also drawn on the Front Fork drawing, #16). 2 on one bike.</li></ul><p>Use the Parts Finder to see where it goes on the diagram.</p>",
-   "videos": [],
-   "cats": [
-    "Parts",
-    "Parts/Talaria Parts",
-    "Parts/Talaria Parts/XXX OEM Parts"
-   ]
-  },
-  {
    "id": 2820,
    "path": "/talaria-headlight-mx4-5/",
    "name": "Talaria Headlight MX4/5",
@@ -25903,6 +25860,53 @@
     "Parts/Talaria Parts",
     "Parts/Talaria Parts/MX5 OEM Parts",
     "Parts/Talaria Parts/MX4 OEM Parts"
+   ]
+  },
+  {
+   "id": 2953,
+   "path": "/talaria-headset-bearing-32906/",
+   "name": "Talaria Headset Bearing (32906)",
+   "brand": "Talaria",
+   "sku": "",
+   "price": 15,
+   "was": null,
+   "from": false,
+   "high": null,
+   "avail": "in",
+   "stock": null,
+   "imgs": [
+    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/e5f57c70-cfe9-013f-f549-66404f342d7f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
+   ],
+   "crumbs": [
+    [
+     "Parts",
+     "/parts/"
+    ],
+    [
+     "Talaria Parts",
+     "/talaria-parts/"
+    ],
+    [
+     "MX3 OEM Parts",
+     "/mx3-oem-parts/"
+    ],
+    [
+     "Talaria Headset Bearing (32906)",
+     "/talaria-headset-bearing-32906/"
+    ]
+   ],
+   "opts": [],
+   "otherOpts": false,
+   "short": "Builders and suppliers of high performance electric dirt bikes, pedal ebikes, and battery kits.",
+   "desc": "<p><strong>Talaria head tube bearing, 32906.</strong> OEM Talaria part, sold each (qty 1).</p>\n<ul>\n<li>Talaria part no. 13213-56000-000</li>\n<li>Bearing 32906 (30 x 47 x 12 mm)</li>\n<li>Bearing only, not the complete headset kit. Waterproof grease already packed in.</li>\n<li>Fits: Talaria XXX</li>\n<li>On the Talaria XXX: Frame #1 (also drawn on the Front Fork drawing, #16). 2 on one bike.</li>\n</ul>\n<p>Use the Parts Finder to see where it goes on the diagram.</p>",
+   "videos": [],
+   "cats": [
+    "Parts",
+    "Parts/Talaria Parts",
+    "Parts/Talaria Parts/XXX OEM Parts",
+    "Parts/Talaria Parts/MX5 OEM Parts",
+    "Parts/Talaria Parts/MX4 OEM Parts",
+    "Parts/Talaria Parts/MX3 OEM Parts"
    ]
   },
   {
@@ -30672,7 +30676,7 @@
    "opts": [],
    "otherOpts": false,
    "short": "Talaria Replacement Circuit Breaker. Genuine Talaria e-moto parts, shipped from Luna Cycle in California.",
-   "desc": "<p>Original Talaria Replacement part <br><br>Single Phase Circuit Breaker for the MX3 version of the Talaria<br><br>For the MX4 Version (<a href=\"https://lunacycle.com/talaria-sting-mx4-circuit-breaker/\">Click Here</a>)</p>",
+   "desc": "<p>Original Talaria Replacement part <br><br>Single Phase Circuit Breaker for the MX3 version of the Talaria<br><br>For the MX4 Version (<a href=\"https://lunacycle.com/talaria-sting-mx4-circuit-breaker/\">Click Here</a>)</p>\n<p>Part No.&nbsp;50190-56001-000</p>",
    "videos": [
     "8psK9nuiVPs"
    ],
@@ -30831,7 +30835,7 @@
    "opts": [],
    "otherOpts": false,
    "short": "OEM replacement seat for the Talaria Sting MX3 and MX4 with a blacked-out Talaria logo. Genuine Talaria part.",
-   "desc": "<p>Blacked out Talaria logo for subtlety<br>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and MX4&nbsp;<br>Upgraded seat available <a href=\"https://lunacycle.com/copy-of-surron-talaria-float-seat/\">here</a>&nbsp;</p>",
+   "desc": "<p>Blacked out Talaria logo for subtlety<br>Compatible with both the <a href=\"https://lunacycle.com/talaria-sting-mx3/\">MX3</a>&nbsp;and MX4&nbsp;<br>Upgraded seat available <a href=\"https://lunacycle.com/copy-of-surron-talaria-float-seat/\">here</a>&nbsp;</p>\n<p>Part No.&nbsp;41010-56002-000</p>",
    "videos": [
     "ciB83XsgUcQ"
    ],
@@ -32679,7 +32683,7 @@
    "opts": [],
    "otherOpts": false,
    "short": "Talaria STING Gearbox Mount Plate. Official OEM replacement part for the Talaria STING MX4. Replacement Gearbox Mounting plate.",
-   "desc": "<p>Official OEM replacement part for the Talaria STING MX4.&nbsp; <br>Replacement Gearbox Mounting plate.<br><br></p>\n<p>Part No.&nbsp;43846-56000-000</p>",
+   "desc": "<p>Official OEM replacement part for the Talaria STING MX4.&nbsp; <br>Replacement Gearbox Mounting plate.<br><br></p>\n<p>Part No.&nbsp;43846-56A00-000</p>",
    "videos": [],
    "cats": [
     "Parts/Talaria Parts/MX4 OEM Parts"
@@ -36118,15 +36122,15 @@
    ],
    "otherOpts": false,
    "short": "Talaria XXX Mini electric pit bike — a small-wheel e-moto with a 1500Wh pack that accepts full-size XXX wheel upgrades. Off-road use only, from Luna Cycle.",
-   "desc": "<p>Full-size XXX DNA shrunk into a mini package. A smaller, lower Talaria for shorter riders and those new to the platform. Riders 16 and older. Same IPM motor technology and the same Talaria attitude, lowered down and priced to get everyone on a real Talaria.</p>\n<ul>\n<li>In Stock and shipping immediately</li>\n<li>For Riders 16 years of age and older!</li>\n<li>20mph top speed (limited)&nbsp;</li>\n<li>60V 25Ah built-in battery (~1500 watt hours) with 21700 cells</li>\n<li>Air-cooled IPM (Interior Permanent Magnet) motor</li>\n<li>Mid-mounted motor with belt primary / chain final drive</li>\n<li>Hydraulic disc brakes front and rear</li>\n<li>Regenerative braking</li>\n<li>Talaria factory front fork and single rear shock</li>\n<li>14\" front / 12\" rear wheels; 60/100-14 front, 70/100-12 rear</li>\n<li>Low ~29.1\" (725mm) seat height; easy to flat-foot</li>\n<li>~115–125 lb depending on configuration</li>\n<li>Accepts full-size XXX wheel upgrades for riders who want to move to the full-size platform later</li>\n<li><a href=\"https://electricbike.com/forum/knowledge-base/talaria-dirtbike/161444-talaria-manual?p=161458#post161458\">Warranty</a></li>\n<li><a href=\"https://lunacycle.com/shipping/\">Shipping Info and Lead Time</a> (Ships Within USA Only)</li>\n<li><a href=\"https://www.facebook.com/groups/931032804882542\">Check out our Facebook Talaria owners group for upgrade info and shipping updates</a></li>\n</ul>\n<h3>Battery</h3>\n<p>The MINI XXX runs a built-in 60V 25Ah pack; roughly 1500 watt hours built from 21700 cells. It keeps the bike light and lively, charges back up fast, and delivers plenty of range for trails and tracks without the weight of a bigger pack.</p>\n<h3>Efficient IPM Motor</h3>\n<p>The MINI XXX uses the same IPM (Interior Permanent Magnet) motor technology as the full-size XXX in an air-cooled, mid-mounted unit. Better efficiency, better heat dissipation, and better reliability than an old-style hub or brushed setup, with smooth, predictable throttle response that's easy for a newer rider to manage and still fun for an experienced one.</p>\n<h3>MINI XXX Compared to the XXX</h3>\n<p>Same DNA as the full-size <a href=\"https://lunacycle.com/XXX/\">XXX</a> in a smaller, lower, lighter form factor built for shorter riders:</p>\n<p><strong>The Same</strong></p>\n<ul>\n<li>IPM motor technology</li>\n<li>Hydraulic disc brakes front and rear</li>\n<li>Regenerative braking</li>\n<li>Throttle and smooth throttle response</li>\n<li>Belt reduction drive</li>\n</ul>\n<p><strong>Different</strong></p>\n<ul>\n<li>14\" / 12\" mini wheels (XXX runs 17\")</li>\n<li>60V 25Ah built-in battery (XXX runs 40Ah)</li>\n<li>~29.1\" seat height (XXX = 31.5\")</li>\n<li>Lighter and more maneuverable, making it easier to flat-foot and throw around</li>\n</ul>\n<p><strong>Updated display</strong></p>\n<p>See video below for a walkthrough of this new display version!</p>\n\n<h3>Converts to full-size wheels</h3>\n<p>The Mini accepts full-size XXX wheels, so it can be converted to full-size geometry later instead of being replaced.</p>\n<div>\n<p>⚠ Notice</p>\n<p>Off-road use only — factory limited to 20 mph</p>\n\n<table>\n<tbody>\n<tr>\n<td>Intended use</td>\n<td>Sold as off-road recreational equipment. Not designed, certified, or intended for public roads, sidewalks, bike paths, or highways. Supplied without VIN, title, or registration, and factory-limited to approximately 20 mph. Wear a helmet and protective gear, and ride only on private property or designated off-road areas with permission.</td>\n</tr>\n<tr>\n<td>Rider age</td>\n<td>Intended for riders 16 years of age and older.</td>\n</tr>\n<tr>\n<td>Modification</td>\n<td>This vehicle is hardware limited at the factory. Do not remove, bypass, or modify the speed limiter, controller, or power settings, and never fit aftermarket power upgrades such as replacement controllers or motors. Modifying this vehicle transfers all responsibility for its safe and legal use to the owner.</td>\n</tr>\n<tr>\n<td>Local law</td>\n<td>Rules for this class of vehicle vary by state and municipality. The buyer is responsible for complying with the laws where it is ridden.</td>\n</tr>\n</tbody>\n</table>\n\n<p>Full terms apply — see our <a href=\"https://lunacycle.com/terms-and-conditions/\">Terms and Conditions</a>.</p>\n</div>\n<div><img src=\"https://cdn11.bigcommerce.com/s-9vkjq73s/products/2771/images/17588/talaria-xxx-mini-dimensions__00087.1793749810.1280.1280.webp\" alt=\"Talaria XXX Mini size chart and dimensions\" width=\"1200\" height=\"787\"></div>\n<p>SEE VIDEO BELOW FOR ASSEMBLY&nbsp;</p>",
+   "desc": "<p>Full-size XXX DNA shrunk into a mini package. A smaller, lower Talaria for shorter riders and those new to the platform. Riders 16 and older. Same IPM motor technology and the same Talaria attitude, lowered down and priced to get everyone on a real Talaria.</p>\n<ul>\n<li>In Stock and shipping immediately</li>\n<li>For Riders 16 years of age and older!</li>\n<li>20mph top speed (limited)&nbsp;</li>\n<li>60V 25Ah built-in battery (~1500 watt hours) with 21700 cells</li>\n<li>Air-cooled IPM (Interior Permanent Magnet) motor</li>\n<li>Mid-mounted motor with belt primary / chain final drive</li>\n<li>Hydraulic disc brakes front and rear</li>\n<li>Regenerative braking</li>\n<li>Talaria factory front fork and single rear shock</li>\n<li>14\" front / 12\" rear wheels; 60/100-14 front, 70/100-12 rear</li>\n<li>Low ~29.1\" (725mm) seat height; easy to flat-foot</li>\n<li>~115–125 lb depending on configuration</li>\n<li>Accepts full-size XXX wheel upgrades for riders who want to move to the full-size platform later</li>\n<li><a href=\"https://electricbike.com/forum/knowledge-base/talaria-dirtbike/161444-talaria-manual?p=161458#post161458\">Warranty</a></li>\n<li><a href=\"https://lunacycle.com/shipping/\">Shipping Info and Lead Time</a> (Ships Within USA Only)</li>\n<li><a href=\"https://www.facebook.com/groups/931032804882542\">Check out our Facebook Talaria owners group for upgrade info and shipping updates</a></li>\n</ul>\n<h3>Battery</h3>\n<p>The MINI XXX runs a built-in 60V 25Ah pack; roughly 1500 watt hours built from 21700 cells. It keeps the bike light and lively, charges back up fast, and delivers plenty of range for trails and tracks without the weight of a bigger pack.</p>\n<h3>Efficient IPM Motor</h3>\n<p>The MINI XXX uses the same IPM (Interior Permanent Magnet) motor technology as the full-size XXX in an air-cooled, mid-mounted unit. Better efficiency, better heat dissipation, and better reliability than an old-style hub or brushed setup, with smooth, predictable throttle response that's easy for a newer rider to manage and still fun for an experienced one.</p>\n<h3>MINI XXX Compared to the XXX</h3>\n<p>Same DNA as the full-size <a href=\"https://lunacycle.com/XXX/\">XXX</a> in a smaller, lower, lighter form factor built for shorter riders:</p>\n<p><strong>The Same</strong></p>\n<ul>\n<li>IPM motor technology</li>\n<li>Hydraulic disc brakes front and rear</li>\n<li>Regenerative braking</li>\n<li>Throttle and smooth throttle response</li>\n<li>Belt reduction drive</li>\n</ul>\n<p><strong>Different</strong></p>\n<ul>\n<li>14\" / 12\" mini wheels (XXX runs 17\")</li>\n<li>60V 25Ah built-in battery (XXX runs 40Ah)</li>\n<li>~29.1\" seat height (XXX = 31.5\")</li>\n<li>Lighter and more maneuverable, making it easier to flat-foot and throw around</li>\n</ul>\n<p><strong>Updated display</strong></p>\n<p>See video below for a walkthrough of this new display version!</p>\n\n<h3>Converts to full-size wheels and battery&nbsp;</h3>\n<p>The Mini accepts full-size XXX wheels and 40ah battery , so it can be converted to full-size geometry, range and power later instead of being replaced.</p>\n<div>\n<p>⚠ Notice</p>\n<p>Off-road use only — factory limited to 20 mph</p>\n\n<table>\n<tbody>\n<tr>\n<td>Intended use</td>\n<td>Sold as off-road recreational equipment. Not designed, certified, or intended for public roads, sidewalks, bike paths, or highways. Supplied without VIN, title, or registration, and factory-limited to approximately 20 mph. Wear a helmet and protective gear, and ride only on private property or designated off-road areas with permission.</td>\n</tr>\n<tr>\n<td>Rider age</td>\n<td>Intended for riders 16 years of age and older.</td>\n</tr>\n<tr>\n<td>Modification</td>\n<td>This vehicle is hardware limited at the factory. Do not remove, bypass, or modify the speed limiter, controller, or power settings, and never fit aftermarket power upgrades such as replacement controllers or motors. Modifying this vehicle transfers all responsibility for its safe and legal use to the owner.</td>\n</tr>\n<tr>\n<td>Local law</td>\n<td>Rules for this class of vehicle vary by state and municipality. The buyer is responsible for complying with the laws where it is ridden.</td>\n</tr>\n</tbody>\n</table>\n\n<p>Full terms apply — see our <a href=\"https://lunacycle.com/terms-and-conditions/\">Terms and Conditions</a>.</p>\n</div>\n<div><img src=\"https://cdn11.bigcommerce.com/s-9vkjq73s/products/2771/images/17588/talaria-xxx-mini-dimensions__00087.1793749810.1280.1280.webp\" alt=\"Talaria XXX Mini size chart and dimensions\" width=\"1200\" height=\"787\"></div>\n<p>SEE VIDEO BELOW FOR ASSEMBLY&nbsp;</p>",
    "videos": [
     "Pe6KihMChxU",
     "Q7oSVh8aJrk"
    ],
    "cats": [
-    "Black Friday Sale",
     "E-Motos",
-    "Pit Bikes"
+    "Pit Bikes",
+    "Black Friday Sale"
    ]
   },
   {
@@ -36476,7 +36480,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2787/17434/IMG_2937__62322.1787703579.jpg?c=2"
@@ -36852,7 +36856,7 @@
    ],
    "otherOpts": false,
    "short": "Talaria XXX Pro Battery. OEM Talaria XXX battery. Fits XXX , XXX Pro and XXX Mini. Charger not included. Shop at Luna Cycle.",
-   "desc": "<div>\n<p>OEM Talaria part · Fits all XXX models</p>\n<p>The factory 60 V, 38.4 Ah battery pack for the Talaria XXX. A straight swap for your original pack.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•60 V, 38.4 Ah</li>\n<li>•Charger not included.</li>\n<li>•Need a charger? <a href=\"https://lunacycle.com/talaria-xxx-and-sting-charger/\">Get the Talaria charger here</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Battery pack, 60V 38.4Ah</td>\n<td>23000-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 16 (Battery), item 1</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
+   "desc": "<div>\n<p>OEM Talaria part · Fits all XXX models</p>\n<p>The factory 60 V, 38.4 Ah battery pack for the Talaria XXX. A straight swap for your original pack.</p>\n<h3>Fitment</h3>\n<ul>\n<li>✓Talaria XXX</li>\n<li>✓Talaria XXX Pro</li>\n<li>✓Talaria XXX Mini&nbsp;</li>\n</ul>\n<h3>Good to know</h3>\n<ul>\n<li>•60 V, 38.4 Ah</li>\n<li>•Charger not included.</li>\n<li>•Need a charger? <a href=\"https://lunacycle.com/talaria-xxx-and-sting-charger/\">Get the Talaria charger here</a>.</li>\n</ul>\n<h3>Talaria part number</h3>\n<div>\n<table>\n<thead>\n<tr><th>Part</th><th>Talaria part no.</th></tr>\n</thead>\n<tbody>\n<tr>\n<td>Battery pack, 60V 38.4Ah</td>\n<td>23000-54000-000</td>\n</tr>\n</tbody>\n</table>\n<div>Talaria XXX parts catalog: Figure 16 (Battery), item 1</div>\n</div>\n<p>Not sure it fits your bike? <a href=\"https://lunacycle.com/support/\">Ask Luna tech support</a> before you order.</p>\n</div>",
    "videos": [],
    "cats": [
     "Parts",
