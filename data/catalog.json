@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-03T12:39:47.685Z",
+ "fetchedAt": "2026-12-04T19:04:09.017Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [
@@ -124,7 +124,7 @@
   "categories": 50,
   "requests": 907,
   "errors": 0,
-  "seconds": 234
+  "seconds": 119
  },
  "categories": [
   {
@@ -1664,12 +1664,12 @@
     "/talaria-xxx-pro-main-harness/",
     "/luna-narrow-wide-104-bcd-42t-chainring/",
     "/talaria-chain-tensioner-bolt/",
+    "/talaria-chain-tensioner-block/",
     "/talaria-xxx-pro-main-linkage-bolt/",
     "/talaria-xxx-pro-key-fob-bypass-kit/",
-    "/talaria-chain-tensioner-block/",
+    "/talaria-front-fender-mounting-hardware/",
     "/talaria-button-head-screw-m5x10/",
     "/talaria-xxx-pro-swing-arm-bushing/",
-    "/talaria-front-fender-mounting-hardware/",
     "/talaria-xxx-pro-rear-fender-mount/",
     "/talaria-xxx-pro-horn-cover/",
     "/talaria-rear-axle-motor-pulley-nut-m12x1-25/",
@@ -1726,6 +1726,7 @@
     "/talaria-mx5-fork-upper-crown/",
     "/talaria-xxx-rear-shock-quick-release/",
     "/talaria-mx5-battery/",
+    "/talaria-brake-caliper-bolt-m6x30/",
     "/talaria-komodo-rotor-bolt-kit/",
     "/talaria-mx5-battery-lead/",
     "/talaria-mx5-driving-sprocket/",
@@ -1745,6 +1746,7 @@
     "/talaria-mx5-dirt-wheelset/",
     "/talaria-xxx-pro-main-frame/",
     "/talaria-headset-bearing-32906/",
+    "/talaria-button-head-screw-m6x16/",
     "/talaria-komodo-maxxis-front-tire/",
     "/talaria-sting-lower-frame-bushing-kit/",
     "/talaria-rear-hub-assembly/",
@@ -1757,13 +1759,11 @@
     "/talaria-xxx-pro-front-subframe-zy0h/",
     "/talaria-xxx-pro-chain-guard/",
     "/talaria-front-caliper-holder/",
-    "/talaria-brake-caliper-bolt-m6x30/",
     "/talaria-socket-cap-screw-m6x14/",
     "/talaria-disc-spring-25x3/",
     "/talaria-socket-cap-bolt-m8x50/",
     "/talaria-footpeg-connector-alignment-pin-4x10/",
     "/talaria-socket-cap-bolt-m8x55/",
-    "/talaria-button-head-screw-m6x16/",
     "/talaria-xxx-pro-screw-st4-2x19/",
     "/talaria-sting-harness-mounting-plate/",
     "/talaria-button-head-screw-m6x14/",
@@ -25590,7 +25590,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2373/15071/TALARIA_STING_FRONT_FENDER_-_01__75049.1692684496.jpg?c=2",
@@ -33808,7 +33808,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2405/15258/TALARIA_STING_-_REAR_SEAT_MOUNT__54303.1696315872.jpg?c=2"
