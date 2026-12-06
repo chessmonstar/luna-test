@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T18:48:21.843Z",
+ "fetchedAt": "2026-12-06T18:45:19.074Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [
@@ -124,7 +124,7 @@
   "categories": 50,
   "requests": 907,
   "errors": 0,
-  "seconds": 110
+  "seconds": 123
  },
  "categories": [
   {
@@ -1674,9 +1674,9 @@
     "/talaria-xxx-pro-horn-cover/",
     "/talaria-rear-axle-motor-pulley-nut-m12x1-25/",
     "/talaria-mx5-replacement-seat/",
+    "/talaria-xxx-pro-rear-wheel-fender/",
     "/talaria-xxx-pro-jackshaft-spacers/",
     "/talaria-kickstand-spring/",
-    "/talaria-xxx-pro-rear-wheel-fender/",
     "/talaria-peg-spring/",
     "/talaria-m6x20-button-head-bolt/",
     "/talaria-6mm-clip-nut/",
@@ -1687,9 +1687,9 @@
     "/talaria-headset-spacer/",
     "/talaria-xxx-pro-battery-lid-quick-release/",
     "/talaria-xxx-pro-triangle-linkage-bushing/",
+    "/talaria-xxx-pro-rear-light/",
     "/talaria-socket-jackshaft-nut/",
     "/talaria-kickstand-mounting-bolt/",
-    "/talaria-xxx-pro-rear-light/",
     "/talaria-button-head-screw-m6x12/",
     "/talaria-headset-split-ring/",
     "/talaria-19-bare-front-wheel/",
@@ -4212,7 +4212,7 @@
       ],
       [
        "3298",
-       "Luna Full Color Lumenator Display and Headlight $160.00"
+       "Luna Full Color Lumenator Display and Headlight $113.00"
       ]
      ]
     },
@@ -4543,7 +4543,7 @@
       ],
       [
        "2915",
-       "Luna Full Color Lumenator Display and Headlight $160.00"
+       "Luna Full Color Lumenator Display and Headlight $113.00"
       ]
      ]
     },
@@ -15548,7 +15548,7 @@
    "name": "Luna Lumenator",
    "brand": "",
    "sku": "",
-   "price": 190,
+   "price": 143,
    "was": null,
    "from": false,
    "high": null,
@@ -21512,7 +21512,7 @@
    "name": "Sur-Ron Pedal System",
    "brand": "SUR-RON",
    "sku": "",
-   "price": 150,
+   "price": 128,
    "was": null,
    "from": false,
    "high": null,
@@ -23048,7 +23048,7 @@
    "name": "Surron Upgraded RST Front Axle",
    "brand": "SUR-RON",
    "sku": "",
-   "price": 40,
+   "price": 30,
    "was": null,
    "from": false,
    "high": null,
@@ -23659,7 +23659,7 @@
   {
    "id": 2946,
    "path": "/talaria-brake-caliper-bolt-m6x30/",
-   "name": "Talaria Brake Caliper Bolt (M6x30)",
+   "name": "Talaria Brake Caliper Bolt – M6 × 30mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -23685,7 +23685,7 @@
      "/xxx-oem-parts/"
     ],
     [
-     "Talaria Brake Caliper Bolt (M6x30)",
+     "Talaria Brake Caliper Bolt – M6 × 30mm",
      "/talaria-brake-caliper-bolt-m6x30/"
     ]
    ],
@@ -23749,7 +23749,7 @@
   {
    "id": 2906,
    "path": "/talaria-button-head-screw-m5x10/",
-   "name": "Talaria Button Head Screw (M5x10)",
+   "name": "Talaria Button Head Screw – M5 × 10mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -23775,7 +23775,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Button Head Screw (M5x10)",
+     "Talaria Button Head Screw – M5 × 10mm",
      "/talaria-button-head-screw-m5x10/"
     ]
    ],
@@ -23796,7 +23796,7 @@
   {
    "id": 2907,
    "path": "/talaria-button-head-screw-m5x12/",
-   "name": "Talaria Button Head Screw (M5x12)",
+   "name": "Talaria Button Head Screw – M5 × 12mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -23822,7 +23822,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Button Head Screw (M5x12)",
+     "Talaria Button Head Screw – M5 × 12mm",
      "/talaria-button-head-screw-m5x12/"
     ]
    ],
@@ -23843,7 +23843,7 @@
   {
    "id": 2905,
    "path": "/talaria-button-head-screw-m5x8/",
-   "name": "Talaria Button Head Screw (M5x8)",
+   "name": "Talaria Button Head Screw – M5 × 8mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -23869,7 +23869,7 @@
      "/xxx-oem-parts/"
     ],
     [
-     "Talaria Button Head Screw (M5x8)",
+     "Talaria Button Head Screw – M5 × 8mm",
      "/talaria-button-head-screw-m5x8/"
     ]
    ],
@@ -23887,7 +23887,7 @@
   {
    "id": 2926,
    "path": "/talaria-button-head-screw-m6x10/",
-   "name": "Talaria Button Head Screw (M6x10)",
+   "name": "Talaria Button Head Screw – M6 × 10mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -23913,7 +23913,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Button Head Screw (M6x10)",
+     "Talaria Button Head Screw – M6 × 10mm",
      "/talaria-button-head-screw-m6x10/"
     ]
    ],
@@ -23934,7 +23934,7 @@
   {
    "id": 2927,
    "path": "/talaria-button-head-screw-m6x12/",
-   "name": "Talaria Button Head Screw (M6x12)",
+   "name": "Talaria Button Head Screw – M6 × 12mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -23960,7 +23960,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Button Head Screw (M6x12)",
+     "Talaria Button Head Screw – M6 × 12mm",
      "/talaria-button-head-screw-m6x12/"
     ]
    ],
@@ -23981,7 +23981,7 @@
   {
    "id": 2928,
    "path": "/talaria-button-head-screw-m6x14/",
-   "name": "Talaria Button Head Screw (M6x14)",
+   "name": "Talaria Button Head Screw – M6 × 14mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -24007,7 +24007,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Button Head Screw (M6x14)",
+     "Talaria Button Head Screw – M6 × 14mm",
      "/talaria-button-head-screw-m6x14/"
     ]
    ],
@@ -24028,7 +24028,7 @@
   {
    "id": 2933,
    "path": "/talaria-button-head-screw-m6x16/",
-   "name": "Talaria Button Head Screw (M6x16)",
+   "name": "Talaria Button Head Screw – M6 × 16mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -24054,7 +24054,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Button Head Screw (M6x16)",
+     "Talaria Button Head Screw – M6 × 16mm",
      "/talaria-button-head-screw-m6x16/"
     ]
    ],
@@ -24074,7 +24074,7 @@
   {
    "id": 2909,
    "path": "/talaria-button-head-screw-m6x8/",
-   "name": "Talaria Button Head Screw (M6x8)",
+   "name": "Talaria Button Head Screw – M6 × 8mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -24100,7 +24100,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Button Head Screw (M6x8)",
+     "Talaria Button Head Screw – M6 × 8mm",
      "/talaria-button-head-screw-m6x8/"
     ]
    ],
@@ -24429,7 +24429,7 @@
    "name": "Talaria Complete E-Brake Assembly with Caliper",
    "brand": "Talaria",
    "sku": "",
-   "price": 175,
+   "price": 149,
    "was": null,
    "from": false,
    "high": null,
@@ -24612,7 +24612,7 @@
    "avail": "in",
    "stock": null,
    "imgs": [
-    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/e5f57c70-cfe9-013f-f549-66404f342d7f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
+    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/6c2cdc70-d331-013f-fb6e-66404f342d7f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
    ],
    "crumbs": [
     [
@@ -25590,7 +25590,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2373/15071/TALARIA_STING_FRONT_FENDER_-_01__75049.1692684496.jpg?c=2",
@@ -25630,7 +25630,7 @@
   {
    "id": 2917,
    "path": "/talaria-front-rotor-bolt-m5x10/",
-   "name": "Talaria Front Rotor Bolt (M5x10)",
+   "name": "Talaria Front Rotor Bolt – M5 × 10mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -25656,7 +25656,7 @@
      "/fixed-parts/"
     ],
     [
-     "Talaria Front Rotor Bolt (M5x10)",
+     "Talaria Front Rotor Bolt – M5 × 10mm",
      "/talaria-front-rotor-bolt-m5x10/"
     ]
    ],
@@ -25875,7 +25875,7 @@
    "avail": "in",
    "stock": null,
    "imgs": [
-    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/e5f57c70-cfe9-013f-f549-66404f342d7f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
+    "abs:https://cdn11.bigcommerce.com/s-9vkjq73s/stencil/6c2cdc70-d331-013f-fb6e-66404f342d7f/e/d662eff0-bef6-013f-3080-4ecc7ba06aa8/img/ProductDefault.gif"
    ],
    "crumbs": [
     [
@@ -25898,7 +25898,7 @@
    "opts": [],
    "otherOpts": false,
    "short": "Builders and suppliers of high performance electric dirt bikes, pedal ebikes, and battery kits.",
-   "desc": "<p><strong>Talaria head tube bearing, 32906.</strong> OEM Talaria part, sold each (qty 1).</p>\n<ul>\n<li>Talaria part no. 13213-56000-000</li>\n<li>Bearing 32906 (30 x 47 x 12 mm)</li>\n<li>Bearing only, not the complete headset kit. Waterproof grease already packed in.</li>\n<li>Fits: Talaria XXX</li>\n<li>On the Talaria XXX: Frame #1 (also drawn on the Front Fork drawing, #16). 2 on one bike.</li>\n</ul>\n<p>Use the Parts Finder to see where it goes on the diagram.</p>",
+   "desc": "<p><strong>Talaria head tube bearing, 32906.</strong> OEM Talaria part, sold each (qty 1).</p>\n<ul>\n<li>Talaria part no. 13213-56000-000</li>\n<li>Bearing 32906 (30 x 47 x 12 mm)</li>\n<li>Bearing only, not the complete headset kit. Waterproof grease already packed in.</li>\n<li>Fits: Every Talaria Model</li>\n<li>On the Talaria XXX: Frame #1 (also drawn on the Front Fork drawing, #16). 2 on one bike.</li>\n</ul>\n<p>Use the Parts Finder to see where it goes on the diagram.</p>",
    "videos": [],
    "cats": [
     "Parts",
@@ -26835,7 +26835,7 @@
   {
    "id": 2871,
    "path": "/talaria-m6x20-button-head-bolt/",
-   "name": "Talaria M6x20 Button Head Bolt",
+   "name": "Talaria Button Head Bolt – M6 × 20mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -26861,7 +26861,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria M6x20 Button Head Bolt",
+     "Talaria Button Head Bolt – M6 × 20mm",
      "/talaria-m6x20-button-head-bolt/"
     ]
    ],
@@ -27017,7 +27017,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2605/16155/TALARIA_MX3_CONTROLLER_-_01__71527.1706858788.jpg?c=2",
@@ -27352,7 +27352,7 @@
    "name": "Talaria MX4 Controller",
    "brand": "Talaria",
    "sku": "",
-   "price": 495,
+   "price": 421,
    "was": null,
    "from": false,
    "high": null,
@@ -30244,7 +30244,7 @@
   {
    "id": 2930,
    "path": "/talaria-pan-head-screw-st4-8x13/",
-   "name": "Talaria Pan Head Screw (st4.8x13)",
+   "name": "Talaria Pan Head Screw – ST4.8 × 13mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -30270,7 +30270,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Pan Head Screw (st4.8x13)",
+     "Talaria Pan Head Screw – ST4.8 × 13mm",
      "/talaria-pan-head-screw-st4-8x13/"
     ]
    ],
@@ -30549,7 +30549,7 @@
   {
    "id": 2918,
    "path": "/talaria-rear-rotor-bolt-m6x12/",
-   "name": "Talaria Rear Rotor Bolt (m6x12)",
+   "name": "Talaria Rear Rotor Bolt – M6 × 12mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -30575,7 +30575,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Rear Rotor Bolt (m6x12)",
+     "Talaria Rear Rotor Bolt – M6 × 12mm",
      "/talaria-rear-rotor-bolt-m6x12/"
     ]
    ],
@@ -30596,7 +30596,7 @@
   {
    "id": 2919,
    "path": "/talaria-rear-sprocket-bolt-m8x18/",
-   "name": "Talaria Rear Sprocket Bolt (m8x18)",
+   "name": "Talaria Rear Sprocket Bolt – M8 × 18mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1.25,
@@ -30622,7 +30622,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Rear Sprocket Bolt (m8x18)",
+     "Talaria Rear Sprocket Bolt – M8 × 18mm",
      "/talaria-rear-sprocket-bolt-m8x18/"
     ]
    ],
@@ -30987,7 +30987,7 @@
   {
    "id": 2938,
    "path": "/talaria-socket-cap-bolt-m8x50/",
-   "name": "Talaria Socket Cap Bolt (M8x50)",
+   "name": "Talaria Socket Cap Bolt – M8 × 50mm",
    "brand": "Talaria",
    "sku": "",
    "price": 2.5,
@@ -31013,7 +31013,7 @@
      "/xxx-oem-parts/"
     ],
     [
-     "Talaria Socket Cap Bolt (M8x50)",
+     "Talaria Socket Cap Bolt – M8 × 50mm",
      "/talaria-socket-cap-bolt-m8x50/"
     ]
    ],
@@ -31031,7 +31031,7 @@
   {
    "id": 2936,
    "path": "/talaria-socket-cap-bolt-m8x55/",
-   "name": "Talaria Socket Cap Bolt (M8x55)",
+   "name": "Talaria Socket Cap Bolt – M8 × 55mm",
    "brand": "Talaria",
    "sku": "",
    "price": 2.5,
@@ -31057,7 +31057,7 @@
      "/xxx-oem-parts/"
     ],
     [
-     "Talaria Socket Cap Bolt (M8x55)",
+     "Talaria Socket Cap Bolt – M8 × 55mm",
      "/talaria-socket-cap-bolt-m8x55/"
     ]
    ],
@@ -31075,7 +31075,7 @@
   {
    "id": 2944,
    "path": "/talaria-socket-cap-screw-m6x14/",
-   "name": "Talaria Socket Cap Screw (M6x14)",
+   "name": "Talaria Socket Cap Screw – M6 × 14mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -31101,7 +31101,7 @@
      "/xxx-oem-parts/"
     ],
     [
-     "Talaria Socket Cap Screw (M6x14)",
+     "Talaria Socket Cap Screw – M6 × 14mm",
      "/talaria-socket-cap-screw-m6x14/"
     ]
    ],
@@ -31733,7 +31733,7 @@
   {
    "id": 2925,
    "path": "/talaria-sting-button-head-screw-m5x14/",
-   "name": "Talaria Sting Button Head Screw (M5x14)",
+   "name": "Talaria Sting Button Head Screw – M5 × 14mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -31759,7 +31759,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Sting Button Head Screw (M5x14)",
+     "Talaria Sting Button Head Screw – M5 × 14mm",
      "/talaria-sting-button-head-screw-m5x14/"
     ]
    ],
@@ -32475,7 +32475,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2412/15285/TALARIA_-_GEAR_OIL__75884.1696316793.jpg?c=2"
@@ -32738,7 +32738,7 @@
   {
    "id": 2923,
    "path": "/talaria-sting-gearbox-screw-m6x25/",
-   "name": "Talaria Sting Gearbox Screw (m6x25)",
+   "name": "Talaria Sting Gearbox Screw – M6 × 25mm",
    "brand": "Bafang",
    "sku": "",
    "price": 1,
@@ -32764,7 +32764,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Sting Gearbox Screw (m6x25)",
+     "Talaria Sting Gearbox Screw – M6 × 25mm",
      "/talaria-sting-gearbox-screw-m6x25/"
     ]
    ],
@@ -33983,7 +33983,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2440/15408/SUR-RON_SUPER_MOTO_-_05__87221.1697248579.jpg?c=2"
@@ -34292,7 +34292,7 @@
   {
    "id": 2911,
    "path": "/talaria-sting-socket-cap-linkage-screw-m10x65/",
-   "name": "Talaria Sting Socket Cap Linkage Screw (m10x65)",
+   "name": "Talaria Sting Socket Cap Linkage Screw – M10 × 65mm",
    "brand": "Talaria",
    "sku": "",
    "price": 2,
@@ -34318,7 +34318,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Sting Socket Cap Linkage Screw (m10x65)",
+     "Talaria Sting Socket Cap Linkage Screw – M10 × 65mm",
      "/talaria-sting-socket-cap-linkage-screw-m10x65/"
     ]
    ],
@@ -34338,7 +34338,7 @@
   {
    "id": 2913,
    "path": "/talaria-sting-socket-cap-motor-screw-m8x75/",
-   "name": "Talaria Sting Socket Cap Motor Screw (m8x75)",
+   "name": "Talaria Sting Socket Cap Motor Screw – M8 × 75mm",
    "brand": "Talaria",
    "sku": "",
    "price": 2.5,
@@ -34364,7 +34364,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Sting Socket Cap Motor Screw (m8x75)",
+     "Talaria Sting Socket Cap Motor Screw – M8 × 75mm",
      "/talaria-sting-socket-cap-motor-screw-m8x75/"
     ]
    ],
@@ -34384,7 +34384,7 @@
   {
    "id": 2922,
    "path": "/talaria-sting-stem-faceplate-bolt-with-washer-m6x20/",
-   "name": "Talaria Sting Stem Faceplate Bolt with Washer (m6x20)",
+   "name": "Talaria Sting Stem Faceplate Bolt with Washer – M6 × 20mm",
    "brand": "Bafang",
    "sku": "",
    "price": 1.1,
@@ -34410,7 +34410,7 @@
      "/mx3-oem-parts/"
     ],
     [
-     "Talaria Sting Stem Faceplate Bolt with Washer (m6x20)",
+     "Talaria Sting Stem Faceplate Bolt with Washer – M6 × 20mm",
      "/talaria-sting-stem-faceplate-bolt-with-washer-m6x20/"
     ]
    ],
@@ -36026,7 +36026,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2634/16312/TALARIA_XXX_WIRE_HARNESS_-_01__07457.1713573996.jpg?c=2",
@@ -36480,7 +36480,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2787/17434/IMG_2937__62322.1787703579.jpg?c=2"
@@ -37050,7 +37050,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2712/16878/TALARIA_XXX_-_CHARGEPORT_03__43910.1735872808.jpg?c=2",
@@ -38749,7 +38749,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2792/17442/IMG_2958__82529.1787708358.JPG?c=2"
@@ -38966,7 +38966,7 @@
    "name": "Talaria XXX Pro Replacement 420 O-Ring Chain",
    "brand": "Talaria",
    "sku": "",
-   "price": 35,
+   "price": 30,
    "was": null,
    "from": false,
    "high": null,
@@ -39225,7 +39225,7 @@
   {
    "id": 2931,
    "path": "/talaria-xxx-pro-screw-st4-2x19/",
-   "name": "Talaria XXX Pro Screw (st4.2x19)",
+   "name": "Talaria XXX Pro Screw – ST4.2 × 19mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -39251,7 +39251,7 @@
      "/xxx-oem-parts/"
     ],
     [
-     "Talaria XXX Pro Screw (st4.2x19)",
+     "Talaria XXX Pro Screw – ST4.2 × 19mm",
      "/talaria-xxx-pro-screw-st4-2x19/"
     ]
    ],
@@ -39269,7 +39269,7 @@
   {
    "id": 2914,
    "path": "/talaria-xxx-pro-screw-st4-8x12/",
-   "name": "Talaria XXX Pro Screw (st4.8x12)",
+   "name": "Talaria XXX Pro Screw – ST4.8 × 12mm",
    "brand": "Talaria",
    "sku": "",
    "price": 1,
@@ -39295,7 +39295,7 @@
      "/xxx-oem-parts/"
     ],
     [
-     "Talaria XXX Pro Screw (st4.8x12)",
+     "Talaria XXX Pro Screw – ST4.8 × 12mm",
      "/talaria-xxx-pro-screw-st4-8x12/"
     ]
    ],

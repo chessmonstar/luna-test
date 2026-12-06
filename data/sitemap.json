@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T18:48:51.462Z",
+ "fetchedAt": "2026-12-06T18:46:05.820Z",
  "origin": "https://lunacycle.com",
  "total": 886,
  "types": {
@@ -901,19 +901,19 @@
   ]
  },
  "brandNames": {
+  "/eride/": "ERide",
   "/brands/Cyclone.html": "Cyclone",
   "/brands/Golden-Motor.html": "Golden Motor",
-  "/eride/": "ERide",
   "/brands/CHAOYANG.html": "CHAOYANG",
   "/kinekt/": "KINEKT",
   "/brands/BROOKS.html": "BROOKS",
-  "/brands/Bafang.html": "Bafang",
   "/brands/KMC.html": "KMC",
-  "/brands/SU%252dRON.html": "SUR-RON",
+  "/brands/Bafang.html": "Bafang",
+  "/brands/SU%252dRON.html": "/ Sur-Ron Upgrades",
   "/magura/": "Magura",
   "/brands/Rohloff.html": "Rohloff",
-  "/brands/SURLY.html": "SURLY",
   "/vortex/": "VORTEX",
+  "/brands/SURLY.html": "SURLY",
   "/brands/KHS.html": "KHS",
   "/electro-co/": "Electro & Co",
   "/brands/SRAM.html": "SRAM",
@@ -921,11 +921,11 @@
   "/rosenberger/": "Rosenberger",
   "/ottolock/": "OTTOLock",
   "/brands/GIANT.html": "GIANT",
-  "/talaria/": "Talaria",
-  "/brands/Cane-Creek.html": "Cane Creek",
   "/luna-cycle-1/": "Luna Cycle",
+  "/brands/Cane-Creek.html": "Cane Creek",
   "/brands/ASI.html": "ASI",
   "/dvo/": "DVO",
+  "/talaria/": "Talaria",
   "/brands/Shimano.html": "Shimano",
   "/brands/Q%252dTubes.html": "Q-Tubes",
   "/manitou/": "Manitou",
@@ -934,6 +934,11 @@
   "/eggrider/": "EGGRIDER"
  },
  "brandProducts": {
+  "/eride/": [
+   "/eride-pro-4-0/",
+   "/eride-pro-ss-3-0/",
+   "/eride-mini-r/"
+  ],
   "/brands/Cyclone.html": [
    "/cyclone-bearing-and-bottom-bracket-spacer/",
    "/right-half-twist-throttle-for-cyclone-drive-with-led-voltage-display/"
@@ -941,11 +946,6 @@
   "/brands/Golden-Motor.html": [
    "/bafang-throttle-3-pin-female-bare-connector/",
    "/generic-ebike-wiring-harness-with-julet-connectors/"
-  ],
-  "/eride/": [
-   "/eride-pro-4-0/",
-   "/eride-pro-ss-3-0/",
-   "/eride-mini-r/"
   ],
   "/brands/CHAOYANG.html": [],
   "/kinekt/": [
@@ -956,46 +956,7 @@
   ],
   "/brands/KMC.html": [],
   "/magura/": [],
-  "/brands/SU%252dRON.html": [
-   "/kool-stop-disc-brake-pad-for-surron/",
-   "/replacement-dnm-kke-axle-and-bolts/",
-   "/sur-ron-talaria-xxx-replacement-primary-belt/",
-   "/sur-ron-talaria-xxx-jackshaft-seals/",
-   "/sur-ron-pedal-system/",
-   "/sur-ron-reinforced-riser-clamp/",
-   "/sur-ron-rst-front-axle-replacement/",
-   "/sur-ron-s-segway-x160-short-9-5-dnm-burner-rcp-2s-rear-shock/",
-   "/sur-ron-titanium-upgraded-rear-axle/",
-   "/sur-ron-talaria-dnm-volcano-replacement-fork/",
-   "/surron-oem-replacement-rear-hub/",
-   "/surron-talaria-mx-replacement-spokes/",
-   "/surron-mx3-stock-front-headlight-with-dual-leds/",
-   "/surron-chain-guard/",
-   "/surron-complete-ebrake-assembly/",
-   "/surron-footpeg-assembly/",
-   "/surron-oem-replacement-front-hub/",
-   "/surron-replacement-bashguard/",
-   "/surron-replacement-handlebar-stem/",
-   "/surron-replacement-kickstand/",
-   "/surron-replacement-tensioner-block/",
-   "/surron-replacement-tilt-sensor/",
-   "/surron-replacement-usb-output-terminal/",
-   "/surron-stock-replacement-rotor/",
-   "/surron-stock-rim-tape/",
-   "/surron-upgraded-rst-front-axle/",
-   "/talaria-surron-replacement-super-moto-tire-front-17/",
-   "/talaria-surron-replacement-super-moto-tire-rear-17/",
-   "/talaria-mx4-xxx-black-replacement-spokes/",
-   "/talaria-segway-surron-x260-missing-axle-bushing/",
-   "/talaria-sting-mx3-replacement-rotor/",
-   "/talaria-stock-replacement-tire/",
-   "/talaria-titanium-upgraded-rear-axle/",
-   "/titanium-upgraded-rst-fork-front-axle/",
-   "/surron-x-bike-black-edition/"
-  ],
   "/brands/Rohloff.html": [],
-  "/brands/SURLY.html": [],
-  "/vortex/": [],
   "/brands/Bafang.html": [
    "/bafang-bbs01-nylon-gear/",
    "/bafang-bbs02-750w-48v-upgraded-controller-3077/",
@@ -1040,6 +1001,8 @@
    "/z1-apollo-apex-ultra-motor-flat-key-gear/",
    "/z1-apollo-apex-ultra-motor-mid-steel-gear/"
   ],
+  "/vortex/": [],
+  "/brands/SURLY.html": [],
   "/brands/KHS.html": [],
   "/electro-co/": [
    "/electro-co-the-rizzler-sport-electric-mini-bike/",
@@ -1049,6 +1012,7 @@
    "/electro-co-etm-rtr-lite-electric-pit-bike/",
    "/electro-co-etm-rtr-scout-electric-pit-bike/"
   ],
+  "/brands/SU%252dRON.html": [],
   "/brands/SRAM.html": [],
   "/brands/Wren.html": [],
   "/rosenberger/": [
@@ -1266,6 +1230,7 @@
    "/talaria-battery-rear-lower-cover/",
    "/talaria-brake-caliper/",
    "/talaria-brake-caliper-bolt-m6x30/",
+   "/talaria-m6x20-button-head-bolt/",
    "/talaria-button-head-screw-m5x10/",
    "/talaria-button-head-screw-m5x12/",
    "/talaria-button-head-screw-m5x8/",
@@ -1323,7 +1288,6 @@
    "/talaria-komodo-rotor-bolt-kit/",
    "/talaria-large-color-display-for-xxx-and-mx4/",
    "/talaria-lower-headset-crown-race/",
-   "/talaria-m6x20-button-head-bolt/",
    "/talaria-mx-front-hub/",
    "/talaria-mx3-complete-e-brake-assembly-with-caliper/",
    "/talaria-mx3-controller/",
