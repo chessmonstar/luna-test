@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-06T18:45:19.074Z",
+ "fetchedAt": "2026-12-07T23:51:34.369Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [
@@ -124,7 +124,7 @@
   "categories": 50,
   "requests": 907,
   "errors": 0,
-  "seconds": 123
+  "seconds": 118
  },
  "categories": [
   {
@@ -1665,36 +1665,36 @@
     "/luna-narrow-wide-104-bcd-42t-chainring/",
     "/talaria-chain-tensioner-block/",
     "/talaria-chain-tensioner-bolt/",
+    "/talaria-button-head-screw-m5x10/",
     "/talaria-xxx-pro-main-linkage-bolt/",
     "/talaria-xxx-pro-key-fob-bypass-kit/",
     "/talaria-front-fender-mounting-hardware/",
-    "/talaria-button-head-screw-m5x10/",
     "/talaria-xxx-pro-swing-arm-bushing/",
     "/talaria-xxx-pro-rear-fender-mount/",
     "/talaria-xxx-pro-horn-cover/",
     "/talaria-rear-axle-motor-pulley-nut-m12x1-25/",
     "/talaria-mx5-replacement-seat/",
+    "/talaria-peg-spring/",
     "/talaria-xxx-pro-rear-wheel-fender/",
+    "/talaria-nylon-linkage-bushing/",
     "/talaria-xxx-pro-jackshaft-spacers/",
     "/talaria-kickstand-spring/",
-    "/talaria-peg-spring/",
     "/talaria-m6x20-button-head-bolt/",
     "/talaria-6mm-clip-nut/",
-    "/talaria-nylon-linkage-bushing/",
     "/talaria-xxx-pro-bash-guard-brackets/",
     "/talaria-sting-battery-lid-label/",
     "/talaria-xxx-pro-battery-lid-bolt/",
     "/talaria-headset-spacer/",
     "/talaria-xxx-pro-battery-lid-quick-release/",
+    "/talaria-headset-split-ring/",
     "/talaria-xxx-pro-triangle-linkage-bushing/",
     "/talaria-xxx-pro-rear-light/",
+    "/talaria-button-head-screw-m6x12/",
     "/talaria-socket-jackshaft-nut/",
     "/talaria-kickstand-mounting-bolt/",
-    "/talaria-button-head-screw-m6x12/",
-    "/talaria-headset-split-ring/",
+    "/talaria-xxx-pro-motor-cover-bracket/",
     "/talaria-19-bare-front-wheel/",
     "/talaria-dnm-fork-upper-crown/",
-    "/talaria-xxx-pro-motor-cover-bracket/",
     "/talaria-cable-management-straps/",
     "/talaria-xxx-pro-bashguard/",
     "/talaria-sting-upper-nylon-bushing/",
@@ -1749,6 +1749,11 @@
     "/talaria-mx5-dirt-wheelset/",
     "/talaria-xxx-pro-main-frame/",
     "/talaria-button-head-screw-m6x16/",
+    "/talaria-button-head-screw-m6x10/",
+    "/talaria-sting-button-head-screw-m5x14/",
+    "/talaria-button-head-screw-m6x8/",
+    "/talaria-button-head-screw-m5x12/",
+    "/talaria-button-head-screw-m5x8/",
     "/talaria-komodo-maxxis-front-tire/",
     "/talaria-sting-lower-frame-bushing-kit/",
     "/talaria-rear-hub-assembly/",
@@ -1767,8 +1772,6 @@
     "/talaria-xxx-pro-screw-st4-2x19/",
     "/talaria-sting-harness-mounting-plate/",
     "/talaria-button-head-screw-m6x14/",
-    "/talaria-button-head-screw-m6x10/",
-    "/talaria-sting-button-head-screw-m5x14/",
     "/talaria-sting-gearbox-screw-m6x25/",
     "/talaria-sting-stem-faceplate-bolt-with-washer-m6x20/",
     "/talaria-sting-upper-linkage-spacer-m14-m10-29/",
@@ -1780,10 +1783,7 @@
     "/talaria-sting-socket-cap-motor-screw-m8x75/",
     "/talaria-nut-m10/",
     "/talaria-sting-socket-cap-linkage-screw-m10x65/",
-    "/talaria-button-head-screw-m6x8/",
     "/talaria-komodo-axle-bolt/",
-    "/talaria-button-head-screw-m5x12/",
-    "/talaria-button-head-screw-m5x8/",
     "/talaria-komodo-21-bare-front-wheel/",
     "/talaria-komodo-18-bare-rear-wheel/",
     "/talaria-temp-sensor-repair-kit/",
@@ -2644,7 +2644,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1855/11423/arctic_12awg_red__30675.1560316915.jpg?c=2",
@@ -2671,36 +2671,7 @@
      "/12-ga-arctic-ultraflex-premier-single-conductor-wire-per-foot/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4848",
-     "label": "Outer Sheath Color Available",
-     "type": "swatch",
-     "req": true,
-     "values": [
-      [
-       "2570",
-       "Black"
-      ],
-      [
-       "2571",
-       "Red"
-      ],
-      [
-       "2572",
-       "Yellow"
-      ],
-      [
-       "2573",
-       "Blue"
-      ],
-      [
-       "2574",
-       "Green"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "12 GA Arctic ULTRAFLEX Premier Single Conductor Wire PER FOOT. Highly flexible with finely stranded tinned copper.",
    "desc": "<ul>\n<li>Highly flexible with finely stranded tinned copper</li>\n<li>Jacket that resists oil, gasoline, sunlight, saltwater and acids.&nbsp;</li>\n<li>High abrasion resistance for those who like to tuck and fold their wires.&nbsp;</li>\n<li>Class K fine stranded tinned copper</li>\n<li>Sunlight and weather resistant.&nbsp;</li>\n<li>Flame retardant (VW-1)</li>\n<li>Made in USA</li>\n</ul>\n<p>A much coveted alternative to traditional silicone wrapped wire, the new ARCTIC ULTRAFLEX wire has high abrasion resistance and can also be used in most 600v applications.&nbsp; UL Listed (AWM), and approved under NEC article 400, the new ARCTIC ULTRAFLEX is a great wire alternative for those looking for more rigidity and strength from daily use of their ebike machine.&nbsp;</p>\n<p>UL Listed and Flame Retardant, we strongly believe in using ARCTIC ULTRAFLEX wire for lengthening phase wires, battery leads, or even connecting your motor to your battery.&nbsp; Please make sure to use the appropriate GA for your application. </p>",
@@ -2719,7 +2690,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/139/849/wire_12_gauge__21803.1441273080.jpg?c=2"
@@ -2742,28 +2713,7 @@
      "/12-gauge-silicone-insulated-wire-per-meter/"
     ]
    ],
-   "opts": [
-    {
-     "id": "152",
-     "label": "Type",
-     "type": "set-select",
-     "req": true,
-     "values": [
-      [
-       "241",
-       "Red"
-      ],
-      [
-       "242",
-       "Black"
-      ],
-      [
-       "243",
-       "Red and Black"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "12 gauge silicone insulated wire. High strand count military grade wire sold by the meter",
    "desc": "<ul>\n<li>Sold by the meter</li>\n<li>Military grade silicone wire</li>\n<li>High strand count.</li>\n<li>Pure silicone and pure tinned copper</li>\n<li>Super flexible and heat resistant</li>\n<li>Temp rating: 200Deg C</li>\n</ul>\n<p>*****</p>\n<p>Note: Each length of wire is 1 meter long this is not a single roll of wire</p>",
@@ -2782,7 +2732,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/140/846/10_gauge_wire__19149.1441272412.jpg?c=2"
@@ -2805,28 +2755,7 @@
      "/14-gauge-silicone-insulated-wire-per-meter/"
     ]
    ],
-   "opts": [
-    {
-     "id": "153",
-     "label": "Type",
-     "type": "set-select",
-     "req": true,
-     "values": [
-      [
-       "241",
-       "Red"
-      ],
-      [
-       "242",
-       "Black"
-      ],
-      [
-       "243",
-       "Red and Black"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "14 gauge silicone insulated wire. High strand count military grade wire sold by the meter",
    "desc": "<ul>\n<li>Sold by the meter</li>\n<li>Military grade silicone wire</li>\n<li>High strand count</li>\n<li>Pure silicone and pure tinned copper</li>\n<li>Super flexible and heat resistant</li>\n<li>Temp rating: 200Deg C</li>\n</ul>\n\n<p>Note: Each length of wire is 1 meter long this is not a single roll of wire</p>",
@@ -2845,7 +2774,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/141/848/20_gauge_wire__56306.1441272741.jpg?c=2"
@@ -2868,28 +2797,7 @@
      "/20-gauge-silicone-insulated-wire-per-meter/"
     ]
    ],
-   "opts": [
-    {
-     "id": "154",
-     "label": "Type",
-     "type": "set-select",
-     "req": true,
-     "values": [
-      [
-       "241",
-       "Red"
-      ],
-      [
-       "242",
-       "Black"
-      ],
-      [
-       "243",
-       "Red and Black"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "20 gauge silicone insulated wire. High strand count military grade wire sold by the meter",
    "desc": "<ul>\n<li>Sold by the meter</li>\n<li>Military grade silicone wire</li>\n<li>High strand count</li>\n<li>Pure silicone and pure tinned copper</li>\n<li>Super flexible and heat resistant</li>\n<li>Temp rating: 200Deg C</li>\n</ul>\n<p>Note: Each length of wire is 1 meter long this is not a single roll of wire</p>",
@@ -2948,7 +2856,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/143/852/20_gauge_wire__72090.1441273326.jpg?c=2"
@@ -2971,28 +2879,7 @@
      "/22-gauge-silicone-insulated-wire-per-meter/"
     ]
    ],
-   "opts": [
-    {
-     "id": "155",
-     "label": "Type",
-     "type": "set-select",
-     "req": true,
-     "values": [
-      [
-       "241",
-       "Red"
-      ],
-      [
-       "242",
-       "Black"
-      ],
-      [
-       "243",
-       "Red and Black"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "22 gauge silicone insulated wire. High strand count military grade wire sold by the meter",
    "desc": "<ul>\n<li>Sold by the meter</li>\n<li>Military grade silicone wire</li>\n<li>High strand count</li>\n<li>Pure silicone and pure tinned copper</li>\n<li>Super flexible and heat resistant</li>\n<li>Temp rating: 200Deg C</li>\n</ul>\n\n<p>Note: Each length of wire is 1 meter long this is not a single roll of wire</p>",
@@ -3170,7 +3057,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1857/11433/arctic_black_4awg__58809.1560319848.jpg?c=2",
@@ -3194,24 +3081,7 @@
      "/4-ga-arctic-ultraflex-premier-single-conductor-wire-per-foot/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4851",
-     "label": "Outer Sheath Color Available",
-     "type": "swatch",
-     "req": false,
-     "values": [
-      [
-       "2575",
-       "Black"
-      ],
-      [
-       "2576",
-       "Red"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "4 GA Arctic ULTRAFLEX Premier Single Conductor Wire PER FOOT. Highly flexible with finely stranded tinned copper.",
    "desc": "<ul>\n<li>Highly flexible with finely stranded tinned copper</li>\n<li>Jacket that resists oil, gasoline, sunlight, saltwater and acids.&nbsp;</li>\n<li>High abrasion resistance for those who like to tuck and fold their wires.&nbsp;</li>\n<li>Class K fine stranded tinned copper</li>\n<li>Sunlight and weather resistant.&nbsp;</li>\n<li>Flame retardant (VW-1)</li>\n<li>Made in USA</li>\n</ul>\n<p>A much coveted alternative to traditional silicone wrapped wire, the new ARCTIC ULTRAFLEX wire has high abrasion resistance and can also be used in most 600v applications.&nbsp; UL Listed (AWM), and approved under NEC article 400, the new ARCTIC ULTRAFLEX is a great wire alternative for those looking for more rigidity and strength from daily use of their ebike machine.&nbsp;</p>\n<p>UL Listed and Flame Retardant, we strongly believe in using ARCTIC ULTRAFLEX wire for lengthening phase wires, battery leads, or even connecting your motor to your battery.&nbsp; Please make sure to use the appropriate GA for your application. </p>",
@@ -3483,24 +3353,7 @@
      "/6-ga-arctic-ultraflex-premier-single-conductor-wire-per-foot/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4850",
-     "label": "Outer Sheath Color Available",
-     "type": "swatch",
-     "req": false,
-     "values": [
-      [
-       "2575",
-       "Black"
-      ],
-      [
-       "2576",
-       "Red"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "6 GA Arctic ULTRAFLEX Premier Single Conductor Wire PER FOOT. Highly flexible with finely stranded tinned copper.",
    "desc": "<ul>\n<li>Highly flexible with finely stranded tinned copper</li>\n<li>Jacket that resists oil, gasoline, sunlight, saltwater and acids.&nbsp;</li>\n<li>High abrasion resistance for those who like to tuck and fold their wires.&nbsp;</li>\n<li>Class K fine stranded tinned copper</li>\n<li>Sunlight and weather resistant.&nbsp;</li>\n<li>Flame retardant (VW-1)</li>\n<li>Made in USA</li>\n</ul>\n<p>A much coveted alternative to traditional silicone wrapped wire, the new ARCTIC ULTRAFLEX wire has high abrasion resistance and can also be used in most 600v applications.&nbsp; UL Listed (AWM), and approved under NEC article 400, the new ARCTIC ULTRAFLEX is a great wire alternative for those looking for more rigidity and strength from daily use of their ebike machine.&nbsp;</p>\n<p>UL Listed and Flame Retardant, we strongly believe in using ARCTIC ULTRAFLEX wire for lengthening phase wires, battery leads, or even connecting your motor to your battery.&nbsp; Please make sure to use the appropriate GA for your application. </p>",
@@ -3620,7 +3473,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1783/10884/apocalypse_v1_controller_1_of_2__90689.1549511427.jpg?c=2",
@@ -3633,24 +3486,7 @@
      "/apocalypse-v1-replacement-controller/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4700",
-     "label": "Version",
-     "type": "set-radio",
-     "req": true,
-     "values": [
-      [
-       "2465",
-       "Front"
-      ],
-      [
-       "2466",
-       "Rear"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Apocalypse V1 Replacement Controller. Replacement Controllers for the Apocalypse V1 Only. Does not include replacement hardware.",
    "desc": "<ul>\n<li>Replacement Controllers for the Apocalypse V1 Only</li>\n<li>Does not include replacement hardware</li>\n<li>Requires advanced installation</li>\n<li>Please contact support to confirm the version (front or rear) if you are in doubt.</li>\n</ul>",
@@ -5880,7 +5716,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/328/1974/main_shink_tubes__15162.1454044384.jpg?c=2"
@@ -5903,52 +5739,7 @@
      "/batteries/connectors/heat-shrink-tube-by-the-meter/"
     ]
    ],
-   "opts": [
-    {
-     "id": "500",
-     "label": "Type",
-     "type": "set-select",
-     "req": true,
-     "values": [
-      [
-       "506",
-       "Red"
-      ],
-      [
-       "507",
-       "Black"
-      ]
-     ]
-    },
-    {
-     "id": "501",
-     "label": "Size",
-     "type": "set-select",
-     "req": true,
-     "values": [
-      [
-       "509",
-       "6"
-      ],
-      [
-       "510",
-       "8"
-      ],
-      [
-       "511",
-       "10"
-      ],
-      [
-       "512",
-       "12"
-      ],
-      [
-       "513",
-       "15"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Heat shrink tube for easy wire clean up for your ebike wiring",
    "desc": "<ul>\n<li>Heat shrink tube in 5 different sizes</li>\n<li>6, 8, 10, 12 and 15 mm&nbsp;</li>\n<li>Choose Black or Red Color</li>\n<li>Use this around your connections instead of ugly electric tape</li>\n<li>Shrink Ratio 2:1</li>\n</ul>\n<p>*****</p>\n<p>Use this to help tidy up your wiring. Fight the ebike wire rat nest (<a href=\"https://www.electricbike.com/ebike-wire-ratnest/\">read our story</a>)&nbsp;</p>\n<p>Use this to cover your solder joints. Use a heat gun or a lighter to shrink the tubing.&nbsp;</p>\n\n<p>*****</p>\n\n<p><strong>Q's</strong>&nbsp;</p>\n<p>1. Is the size measured flat or by diameter?<br>2. Is the size before shrinking or the final diameter?<br>3. How much does this shrink down?<br>4. Do I need a special heat gun to use this?<br>5. Are other colors available?</p>\n\n<p><strong>A's</strong>&nbsp;</p>\n<p>1. The size is the initial diameter of the tubing.</p>\n\n<p>2. The size is the measured before shrinking.</p>\n\n<p>3. This tubing has a 2:1 shrink ratio. (i.e. the 10mm tubing will have a final size of 5mm)</p>\n\n<p>4. No a normal hairdryer will do the job or you can very carefully use an open flame from a lighter or torch. Note that the open flame method may discolor the tubing or leave a black residue.</p>\n\n<p>5. At this time the tubing is only available in red or black.</p>",
@@ -6057,7 +5848,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/136/851/awg_wire__87111.1441273314.jpg?c=2"
@@ -6080,28 +5871,7 @@
      "/batteries/wires/10-gauge-silicone-insulated-wire-per-meter/"
     ]
    ],
-   "opts": [
-    {
-     "id": "149",
-     "label": "Type",
-     "type": "set-select",
-     "req": true,
-     "values": [
-      [
-       "241",
-       "Red"
-      ],
-      [
-       "242",
-       "Black"
-      ],
-      [
-       "243",
-       "Red and Black"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "10 gauge silicon insulated wire. High strand count military-grade wire sold by the meter",
    "desc": "<ul>\n<li>Sold by the meter</li>\n<li>Military grade silicon wire</li>\n<li>High strand count</li>\n<li>Pure silicone and pure tinned copper</li>\n<li>Super flexible and heat resistant</li>\n<li>Temp rating: 200Deg C</li>\n</ul>\n<p>*****</p>\n<p>Note: Each length of wire is 1 meter long this is not a single roll of wire</p>",
@@ -7541,40 +7311,7 @@
      "/cnc-luna-pedals/"
     ]
    ],
-   "opts": [
-    {
-     "id": "2298",
-     "label": "Colors Available",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "2212",
-       "Black/White"
-      ],
-      [
-       "1331",
-       "Blue/White"
-      ],
-      [
-       "1332",
-       "Red/White"
-      ],
-      [
-       "1333",
-       "Green/Black"
-      ],
-      [
-       "2620",
-       "Black/Black"
-      ],
-      [
-       "2800",
-       "Blue/Black"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "CNC LUNA Pedals. Price is per pair. Unique Shock absorbing function. Aluminum alloy construction for an extremely lightweight and durable pedal.",
    "desc": "<ul>\n<li>Price is per pair</li>\n<li>Unique Shock absorbing function</li>\n<li>Aluminum alloy construction for an extremely lightweight and durable pedal.</li>\n<li>Quality sealed bearings</li>\n<li>Removable pins provide sturdy grips for your shoes</li>\n<li>Two pieces anodized in 2 colors</li>\n<li>Made in Taiwan&nbsp;</li>\n<li>CNC cut steel axis</li>\n<li>411 grams per pair</li>\n</ul>\n<p>We needed a quality pedal to put on all our bikes.&nbsp; These pedals are made specifically for us from a reputable bike part maker in Taiwan.&nbsp; We had these made for us in the 1000 piece because we could not find a quality bicycle pedal to use on our bikes that was affordable in the USA. Not even from the many bike part wholesalers inside the country. </p>\n<p>Our pedals actually add a bit of suspension with amazing engineering and the use of rubber dampeners.</p>\n<p>High quality sealed bearings give them a really nice feel.</p>\n<p>And of course the dual color 2 pieces anodized design looks absolutely stunning and will really make your mid drive ebike \"pop\".</p>\n<p><a href=\"https://electricbike.com/forum/forum/knowledge-base/parts-aa/78688-luna-pedal-installation\">How to install</a></p>",
@@ -8446,40 +8183,7 @@
      "/custom-bbshd-cover/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4900",
-     "label": "Choose a Design",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "2632",
-       "Earth"
-      ],
-      [
-       "2633",
-       "Moon"
-      ],
-      [
-       "2634",
-       "Cement"
-      ],
-      [
-       "2635",
-       "Circuit Board"
-      ],
-      [
-       "2636",
-       "Underwater"
-      ],
-      [
-       "2637",
-       "Drogon"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Custom BBSHD Cover. Customized BBSHD controller cover. UV Printed with high quality images. UV Clear Coat. Includes High Grade thermal paste.",
    "desc": "<ul>\n<li>Customized BBSHD controller cover</li>\n<li>UV Printed with high quality images</li>\n<li>UV Clear Coat</li>\n<li>Includes High Grade thermal paste</li>\n<li>Unpotted</li>\n</ul>\n<p>We have here our customized bbshd controller covers that we use for some versions of our ludicrous controller or to spice up your current controller.&nbsp;</p>\n<p>All the potting compound has been removed.</p>\n<p>We use a high grade thermal paste (included with this case) which gives much better heat dissipating qualities than the cheap stuff bafang uses.&nbsp;</p>\n<p>This controller was custom printed at our headquarters in Luna Cycles in California.</p>",
@@ -8553,7 +8257,7 @@
     ]
    ],
    "opts": [],
-   "otherOpts": true,
+   "otherOpts": false,
    "short": "Custom made to length XT90 backpack leash and battery cable extender that uses anti-spark connectors, with clean finish",
    "desc": "<ul>\n<li>Custom made to length XT90 backpack leash / battery cable extender.&nbsp;</li>\n<li>Uses anti-spark connectors and finished with shrink tubing for a clean and polished look.</li>\n<li>Perfect for those who like to use backpack batteries.&nbsp;</li>\n<li>One end is male the other is female.</li>\n<li>Pick length in feet you most prefer (maximum length of 5 feet per order)</li>\n</ul>",
    "videos": [],
@@ -8741,28 +8445,7 @@
      "/easy-wrap-led-light-for-front-and-rear/"
     ]
    ],
-   "opts": [
-    {
-     "id": "2892",
-     "label": "Colors Available",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "1615",
-       "Black (White LED)"
-      ],
-      [
-       "1616",
-       "Blue (Blue LED)"
-      ],
-      [
-       "1617",
-       "Red (Red LED)"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Easy Wrap LED Light for Front and Rear. Tiny but powerful easy install LED light that can be used on the front or on the rear of your bike.",
    "desc": "<ul>\n<li>Tiny but powerful easy install LED light that can be used on the front or on the rear of your bike.</li>\n<li>Incredibly simple silicone stretch mount to make it easy to take on and off - literally install in minutes.</li>\n<li>Bright spread LED for front vision, and great for rear vision.</li>\n<li>3 Modes: Solid, Strobe, and Blinking.</li>\n<li>Replaceable CR-22 Battery</li>\n<li>lasts many 20 hours on one charge</li>\n<li><strong>Please Note:&nbsp;</strong>The LED color changes depending on the color you select.&nbsp;</li>\n</ul>",
@@ -11222,32 +10905,7 @@
      "/luna-chainring-adapter-for-bafang-bbs02/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4458",
-     "label": "Add a Luna Narrow Wide at a Discounted Rate",
-     "type": "product-list",
-     "req": false,
-     "values": [
-      [
-       "2360",
-       "42T - Anodized Black $25.00"
-      ],
-      [
-       "2361",
-       "42T - Anodized Gold $25.00"
-      ],
-      [
-       "2362",
-       "42T - Anodized Green $25.00"
-      ],
-      [
-       "2363",
-       "42T - Anodized Red $25.00"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Luna Chainring Adapter for Bafang BBS02. Chainring Adaptor for BBS02 kit. Allows use of any 104 bcd chainring.",
    "desc": "<ul>\n<li>Chainring Adaptor for BBS02 kit</li>\n<li>Allows use of any 104 bcd chainring</li>\n<li>Compatible with all 350w, 500w and 750w BBS01\\BBS02 drive systems including the E-Rad system</li>\n<li>Alllows you to use smaller chainrings for ultimate off road torque and performance</li>\n<li>We recommend the Race Face narrow\\wide for a chainring</li>\n<li>Made by Luna from durable Stainless Steel</li>\n<li>If you purchase the Luna Narrow Wide with this Adapter we include the proper chainring bolts.</li>\n<li>The chain ring adapter and Luna Narrowwide chainring look way better than the stock chainring.</li>\n</ul>\n\n<p>The Bafang BBS02 mid drive is geared too high for hard core off road use. This chain ring adaptor fixes the problem by allowing you to change to any industry standard 104BCD chainring allowing you to go down as small as 34T giving you insane hill climbing torque.&nbsp;</p>\n<p>We recommend that you use narrow wide chain rings such as the Luna Narrow Wide because it makes a better grip with your chain which eliminates the problem with your chain falling off the ring which is sometimes the case with the stock Bafang chainrings.</p>",
@@ -12622,24 +12280,7 @@
      "/luna-cycle-watt-meter/"
     ]
    ],
-   "opts": [
-    {
-     "id": "797",
-     "label": "Choose your voltage",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "732",
-       "Up to 48v"
-      ],
-      [
-       "733",
-       "Up to 60v $5.00"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Luna Cycle watt meter our watt meter that we get to you at an inexpensive price with accurate readings on how much is left in your battery",
    "desc": "<p><strong>NOTE:</strong>&nbsp;Please choose the&nbsp;appropriate&nbsp;voltage for your use as you can blow out if using the wrong version with your battery.</p>\n<ul>\n<li>4.0 - 60v&nbsp;</li>\n<li>Watt Meter designed by Luna for an accurate and inexpensive battery&nbsp;meter</li>\n<li>Accurate amp hour reading tells you how much is left in your battery</li>\n<li>0-200 amps tells you how much juice your engine is sucking</li>\n<li>Backlit LCD display</li>\n<li><strong>Load</strong> side is female the <strong>Source</strong> side is male</li>\n<li>Comes with XT90 connectors attached</li>\n<li>Beefy 8 gauge&nbsp;soft silicone wire</li>\n</ul>\n\n<p>Luna Cycle is proud to offer our very own watt meter.</p>\n<p>We have upped the game by making our meter handle up to 200 amps with beefier connections and genuine xt90 connectors. &nbsp;This also means the unit is more robust for years of trouble free service.&nbsp;</p>\n<p>Finally an affordable way to keep track of amp hours, the most accurate way to know how much juice is left in your ebike battery and the true capacity of your battery.</p>\n<p>It has an xt90 female connector on load side and a male connector on the source side. &nbsp;Basically you can connect it anywhere in between your battery and controller by coming in between the positive and negative lead wires. &nbsp;It also can be used with a charger with the right adapters to conveniently be able to tell how many amp hours are going into your battery when charging and how many amps is the charger putting out.&nbsp;</p>\n<p>Best is to plug the watt meter to the battery first then connect the load to it.</p>\n<p>This volt meter will only work on 52v batteries as they get up to 59v right off the pack. This meter will NOT work with our 60v batteries as they will be almost 70v when fresh off the charger and you will blow out the meter.</p>",
@@ -15210,7 +14851,7 @@
     ]
    ],
    "opts": [],
-   "otherOpts": true,
+   "otherOpts": false,
    "short": "Luna Front Racing Plate for Surron MX. Replacement front racing plate for the Surron MX. Random two digit racing number.",
    "desc": "<ul>\n<li>Replacement front racing plate for the Surron MX</li>\n<li>Random two digit racing number</li>\n<li>Cover the rat's nest of wires in the front with a stylish race plate</li>\n<li>Does not include zip ties but is made to work with the ones that came with your Surron</li>\n</ul>",
    "videos": [],
@@ -15510,28 +15151,7 @@
      "/luna-leather-hand-stitched-ebike-grips/"
     ]
    ],
-   "opts": [
-    {
-     "id": "1058",
-     "label": "Colors Available",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "822",
-       "Black"
-      ],
-      [
-       "823",
-       "Brown"
-      ],
-      [
-       "824",
-       "Orange"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Luna Suede Leather Grips. Genuine leather grips with aluminum quick release mechanism for easy installs and removal.",
    "desc": "<ul>\n<li>Genuine leather grips with aluminum quick release mechanism for easy installs and removal.</li>\n<li>Extra padding on the palm area for a great anti-slip feature (much needed for ebikes).</li>\n<li>Cross hand stitched details for a beautiful detailed finish.&nbsp;</li>\n<li>Available in three different colors to match most bike finishes and styles.&nbsp;</li>\n<li>Fits most standard bicycle handlebars and scooter bars.</li>\n</ul>\n\n<p>For those who have a hard time keeping a grip on their ebikes fear no longer, these stylish and functional Luna Leather Grips make a great finishing touch your recently constructed ebike. &nbsp;With quick release aluminum mechanisms for easy installs and removal, there is little to no reason to not have a set of these bad boys on your handlebars. &nbsp;Fits most standard handlebars, as well as standard scooter handlebars in case you have a electric powered one that could use a little bit more grip. &nbsp;Even includes plastic end caps to seal the eyesores of the gaping holes at the end of your handlebars.&nbsp;</p>\n\n<p><img src=\"https://cdn11.bigcommerce.com/s-9vkjq73s/images/stencil/640w/image-manager/luna-grips-2.jpg\" alt=\"luna-grips-2.jpg\" width=\"621\" height=\"220\"></p>",
@@ -16175,32 +15795,7 @@
      "/luna-narrow-wide-104-bcd-42t-chainring/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4484",
-     "label": "Finishes Available",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "2356",
-       "Anodized Black"
-      ],
-      [
-       "2357",
-       "Anodized Gold"
-      ],
-      [
-       "2358",
-       "Anodized Green"
-      ],
-      [
-       "2359",
-       "Anodized Red"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Luna Narrow Wide 104 BCD 42T Chainring. Buy our 4 Bolt Adapter and Get the Narrow Wide at a Lower Price. Shop at Luna Cycle.",
    "desc": "<ul>\n<li><a href=\"https://lunacycle.com/luna-chainring-adapter-for-bafang-bbs02/\">Buy our 4 Bolt Adapter and Get the Narrow Wide at a Lower Price</a></li>\n<li>Constructed of quality&nbsp;T6-7075 AL alloy, the narrow wide chainring is perfect for almost any application of riding</li>\n<li>Strong enough to endure downhill and off-trail riding, yet lightweight enough for cross and single speed riding as well</li>\n<li>Narrow wide teeth profile ensures ultimate chain tension</li>\n<li>42T is a perfect medium teeth count chainring for all around riding</li>\n</ul>",
@@ -16745,32 +16340,7 @@
      "/luna-suede-half-hand-grips/"
     ]
    ],
-   "opts": [
-    {
-     "id": "2450",
-     "label": "Colors Available",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "1387",
-       "Black Leather"
-      ],
-      [
-       "1388",
-       "Forest Green Leather"
-      ],
-      [
-       "1389",
-       "Suede Sand"
-      ],
-      [
-       "1390",
-       "Suede Red"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Luna Suede Half Hand Grips. Set of embossed suede or leather grips for half-twist throttles. Two separate finishes: Suede or Leather.",
    "desc": "<ul>\n<li>Set of embossed suede or leather grips for half-twist throttles.</li>\n<li>Two separate finishes: Suede or Leather</li>\n<li>Available in four different colors to compliment your bike's color scheme.</li>\n<li>Ideal for pairing with bikes with Half Twist Throttles.</li>\n<li>Also works on bikes with twist shifters</li>\n</ul>",
@@ -16840,7 +16410,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2096/13214/luna_chain_guard_10__18615.1611284857.jpg?c=2",
@@ -16871,24 +16441,7 @@
      "/luna-surron-chain-guard/"
     ]
    ],
-   "opts": [
-    {
-     "id": "5209",
-     "label": "Finishes Available",
-     "type": "swatch",
-     "req": true,
-     "values": [
-      [
-       "2811",
-       "White"
-      ],
-      [
-       "2812",
-       "Black $7.00"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Luna Surron Chain Guard. Made with love in El Segundo. Choose from white or painted black color ($7 black option). Thicker and stronger than stock.",
    "desc": "<p>Made with love in El Segundo&nbsp;</p>\n<p>Choose from white or painted black color ($7 black option)</p>\n<p>Thicker and stronger than stock</p>\n\n<p>We printed these on the Luna resin 3d printer..... the material is flexible and strong.</p>\n<p>You can buy them in the base white color but we recommend painting with some finish. White fades to yellow if left unpainted</p>\n<p>Also we offer a painted black option for $7</p>\n<p><em>Note</em>: If using with larger aftermarket chainrings, it will clear 60T but could fit 64T with some DIY</p>",
@@ -17254,36 +16807,7 @@
      "/luna-thin-bicycle-bell/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4712",
-     "label": "Finishes Available",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "2472",
-       "Anodized Black"
-      ],
-      [
-       "2473",
-       "Anodized Red"
-      ],
-      [
-       "2474",
-       "Anodized Blue"
-      ],
-      [
-       "2475",
-       "Polished Silver"
-      ],
-      [
-       "2476",
-       "Rose Gold"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Luna Thin Bicycle Bell. The bell that doesn't look like a bell. Super thin and stylistic design. Available in 6 colors.",
    "desc": "<ul>\n<li>The bell that doesn't look like a bell</li>\n<li>Super thin and stylistic design</li>\n<li>Available in 6 colors</li>\n<li>Does not take precious handlebar space</li>\n<li>Perfect for the handlebar-space conscious ebiker</li>\n</ul>\n\n<p>We love this bell because it does an effective job without taking critical handlebar real estate which is valuable space for any ebiker.</p>\n<p>A bell is the safe and polite way to tell someone to \"move\" who you are trying to pass.&nbsp;</p>\n<p>This is our favorite bell and we saw it we had to have it.</p>\n<p>We think a bell should be standard equipment on every ebike, a necessary safety item (same as horn on a car). &nbsp;</p>\n<p>This bell is so small and unobtrusive looking that we have decided to make it a standard option on all our complete ebikes.</p>",
@@ -18537,28 +18061,7 @@
      "/nickel-plate-strips-for-battery-welding-by-the-foot/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4821",
-     "label": "Widths Available",
-     "type": "set-radio",
-     "req": true,
-     "values": [
-      [
-       "2559",
-       "Single - (6 mm)"
-      ],
-      [
-       "2560",
-       "Single - (8 mm) +$0.06"
-      ],
-      [
-       "2561",
-       "Double - (27 mm) +$0.32"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Nickel Plate Strips for Battery Welding (By the Foot). 0.1mm Thick. 99.7% Pure Nickel. Bulk Pricing by the Foot.",
    "desc": "<ul>\n<li>0.1mm Thick</li>\n<li>99.7% Pure Nickel</li>\n<li>Bulk Pricing by the Foot</li>\n<li>Perfect for Battery Cell Spot Welding</li>\n</ul>\n<p>Pick up your nickel-plate strips for battery cell spot welding directly from Luna Cycles. With pricing by the foot, you can order the exact amount you need to do your battery build without excess leftovers.<br><br>These strips are made of high-quality 97.7% pure nickel for quality connectivity.&nbsp;<br><br>Check out our other nickel plate strips in the Battery Parts section of our website.</p>",
@@ -20608,24 +20111,7 @@
      "/shimano-rt76-deore-xt-rotor-with-6-bolt-pattern/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4991",
-     "label": "Size Options",
-     "type": "product-list",
-     "req": true,
-     "values": [
-      [
-       "2671",
-       "180mm"
-      ],
-      [
-       "2672",
-       "203mm $25.00"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "SHIMANO RT76 Deore XT Rotor with 6 Bolt Pattern. Standard 6 bolt pattern for easy mounting. Price is for 1 rotor only, please order 2 for a set.",
    "desc": "<p>Standard 6 bolt pattern for easy mounting.&nbsp;<br>Price is for&nbsp;<strong>1 rotor only</strong>, please order 2 for a set.&nbsp;</p>\n<p><img src=\"https://cdn11.bigcommerce.com/s-9vkjq73s/images/stencil/640w/image-manager/shimano-ice-tech-rotor-made-in-japan.jpg\" alt=\"shimano-ice-tech-rotor-made-in-japan.jpg\" width=\"500\" height=\"244\"></p>",
@@ -20748,28 +20234,7 @@
      "/shrink-wrap-tube-glossy-black-ebike-battery-pack-per-foot/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4820",
-     "label": "Sizes Available",
-     "type": "set-radio",
-     "req": true,
-     "values": [
-      [
-       "2556",
-       "Small (5\")"
-      ],
-      [
-       "2557",
-       "Medium (8\") +$2.50"
-      ],
-      [
-       "2558",
-       "Large (12\") +$5.00"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Heavy duty shrink wrap tube for cleaning up your ebike battery connections",
    "desc": "<ul>\n<li>Price is per foot</li>\n<li>2 to 1 shrink ratio</li>\n<li>To find the size you need, measure the widest cross-section circumference of your pack and then divide it by 2, which is the width of the tube you need.&nbsp;</li>\n<li>Use hair dryer &nbsp;or heat gun to evenly heat up the tube to shrink until it is tightly wrapped around the battery pack.</li>\n<li>Width: 7.9 inch (200mm) before shrinking</li>\n<li><strong>Sizes Available:</strong></li>\n<ul>\n<li>Small - 5\"&nbsp;</li>\n<li>Medium - 8\"&nbsp;</li>\n<li>Large - 12\"</li>\n</ul>\n</ul>\n\n<p>This is the best shrink tube we have found for protecting 18650 battery packs. Comes in 3 different widths and is very easy to work with.</p>\n<p>Very durable and adds an extra level of impact resistant.</p>\n<p>Use a heat gun or blow dryer to apply.&nbsp;</p>\n<p>For rectangles, take the two smallest dimensions, add them up and that is the size shrink you need. So for a 11x3x4\" battery, it would be 3+4=7\" needed (size small). Then get whatever length of that shrink you need, plus add a couple extra inches on either side. Probably best to double the length in case you mess up you have enough for a second try.</p>\n\n\n<p><strong>Q's</strong>&nbsp;</p>\n<p>1. Is the size measured flat or by diameter?<br>2. Is the size before shrinking or the final diameter?<br>3. How much does this shrink down?<br>4. Do I need a special heat gun to use this?<br>5. Are other colors available?</p>\n\n<p><strong>A's</strong>&nbsp;</p>\n<p>1. This large tubing is measured flat.</p>\n<p>2. The size is the measured before shrinking.&nbsp;</p>\n<p>3. This tubing has a 2:1 shrink ratio.</p>\n<p>4. No a normal hairdryer will do the job. We do not recommend using an open flame from a lighter or torch to avoid introducing excessive heat to the battery pack.&nbsp;</p>\n<p>5. At this time the tubing is only available in black.</p>",
@@ -20814,28 +20279,7 @@
      "/shrink-wrap-tube-matte-black-rubber-like-ebike-battery-pack-per-foot/"
     ]
    ],
-   "opts": [
-    {
-     "id": "4612",
-     "label": "Sizes Available",
-     "type": "set-radio",
-     "req": true,
-     "values": [
-      [
-       "2416",
-       "Small (7.5\")"
-      ],
-      [
-       "2417",
-       "Medium (9.5\") +$2.50"
-      ],
-      [
-       "2418",
-       "Large (11\") +$5.00"
-      ]
-     ]
-    }
-   ],
+   "opts": [],
    "otherOpts": false,
    "short": "Heavy duty shrink wrap tube for cleaning up your ebike battery connections",
    "desc": "<ul>\n<li>Price is per foot</li>\n<li>2 to 1 shrink ratio</li>\n<li>This is the heaviest duty shrink wrap we have found</li>\n<li>The soft rubber adds another level of protection than regular shrink wrap</li>\n<li>To find the size you need, measure the widest cross-section circumference of your pack and then divide it by 2, which is the width of the tube you need.&nbsp;</li>\n<li>Use hair dryer &nbsp;or heat gun to evenly heat up the tube to shrink until it is tightly wrapped around the battery pack.</li>\n<li>Width: 7.9 inch (200mm) before shrinking</li>\n<li><strong>Sizes Available:</strong></li>\n<ul>\n<li>Small - 7.5\"&nbsp;</li>\n<li>Medium - 9.5\"&nbsp;</li>\n<li>Large - 11\"</li>\n</ul>\n</ul>\n\n<p>This is the best shrink tube we have found for protecting 18650 battery packs. Comes in 3 different widths and is very easy to work with.</p>\n<p>Very durable and adds an extra level of impact resistant.</p>\n<p>Use a heat gun or blow dryer to apply.&nbsp;</p>\n<p>For rectangles, take the two smallest dimensions, add them up and that is the size shrink you need. So for a 11x3x4\" battery, it would be 3+4=7\" needed (size small). Then get whatever length of that shrink you need, plus add a couple extra inches on either side. Probably best to double the length in case you mess up you have enough for a second try.</p>\n\n\n<p><strong>Q's</strong>&nbsp;</p>\n<p>1. Is the size measured flat or by diameter?<br>2. Is the size before shrinking or the final diameter?<br>3. How much does this shrink down?<br>4. Do I need a special heat gun to use this?<br>5. Are other colors available?</p>\n\n<p><strong>A's</strong>&nbsp;</p>\n<p>1. This large tubing is measured flat.</p>\n<p>2. The size is the measured before shrinking.&nbsp;</p>\n<p>3. This tubing has a 2:1 shrink ratio.</p>\n<p>4. No a normal hairdryer will do the job. We do not recommend &nbsp;using an open flame from a lighter or torch to avoid introducing excessive heat to the battery pack.&nbsp;</p>\n<p>5. At this time the tubing is only available in black.</p>",
@@ -26682,7 +26126,7 @@
    "name": "Talaria Komodo",
    "brand": "Talaria",
    "sku": "",
-   "price": 5500,
+   "price": 5000,
    "was": 5990,
    "from": false,
    "high": null,
