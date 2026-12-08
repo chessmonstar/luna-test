@@ -85,10 +85,12 @@ async function main() {
   // across named and numbered chunks.
   const main = await get(base + 'dist/theme-bundle.main.js');
   const ids = new Set(CHUNKS);
+  const got = new Set();
   if (main) for (const m of main.matchAll(/\.e\((\d+)\)/g)) ids.add(m[1]);
   for (const c of ids) {
     const js = await get(base + 'dist/theme-bundle.chunk.' + c + '.js');
     if (!js) { console.log('no chunk ' + c); continue; }
+    got.add(c);
     await writeFile(`data/parts/raw/chunk.${c}.js`, js.replace(/eyJ[\w-]{10,}\.[\w-]{10,}\.[\w-]{10,}/g, '[token removed]'));
     console.log('chunk ' + c + ' ' + js.length);
     const dir = DRAWINGS[c];
@@ -113,6 +115,8 @@ async function main() {
     if (sheet) { await writeFile('data/parts/raw/theme.css', sheet); console.log('css ' + sheet.length); }
   }
   await writeFile('data/parts/raw/theme.txt', base + '\n');
+  // the chunks the live theme has now: older chunk files stay in the folder, and the build ignores them
+  await writeFile('data/parts/raw/chunks.json', JSON.stringify({ theme: base, chunks: [...got].sort() }) + '\n');
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

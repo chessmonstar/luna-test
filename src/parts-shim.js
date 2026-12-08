@@ -7,7 +7,7 @@
       copy of lunacycle.com), never from the real store,
    3. points their links at the test site's own pages, or at lunacycle.com for anything else,
    4. opens lunacycle.com's support page where the store would open the chat window.
-   Config: window.LUNA_PARTS = { base, origin, cdn, store, run: [module ids] } */
+   Config: window.LUNA_PARTS = { base, origin, cdn, store, run: [module ids: every module of the page's chunk] } */
 (function () {
   'use strict';
   var C = window.LUNA_PARTS || {};
@@ -22,7 +22,10 @@
   function req(id) {
     if (cache[id]) return cache[id].exports;
     var f = defs[id];
-    if (!f) throw new Error('parts shim: no module ' + id);
+    // A module the copied chunks do not hold is the main bundle's PageManager, the only thing the parts apps take
+    // from it. Its number changes with theme builds (1238 when this was written, 8571 in theme 1.12.5), so any missing number
+    // gets the stand-in.
+    if (!f) f = defs[id] = defs[1238];
     var m = cache[id] = { id: id, exports: {} };
     f.call(m.exports, m, m.exports, req);
     return m.exports;
@@ -194,7 +197,8 @@
         try {
           var mod = req(id);
           var Page = mod && (mod['default'] || mod.A);
-          if (typeof Page === 'function') new Page({}).onReady();
+          // only a page class (the chunk's other modules are helpers, e.g. the shared product-card loader)
+          if (typeof Page === 'function' && Page.prototype && typeof Page.prototype.onReady === 'function') new Page({}).onReady();
         } catch (e) { console.error('parts shim: module ' + id + ' failed', e); }
       });
     });

@@ -170,6 +170,40 @@ function jsonLiterals(src) {
   }
   return out;
 }
+// The first JSON.parse('...') literal in a chunk: where its text starts and ends, and the data in it.
+function firstLiteral(src) {
+  const i = src.indexOf("JSON.parse('");
+  if (i < 0) return null;
+  let j = i + 12, s = '';
+  for (; j < src.length; j++) {
+    const c = src[j];
+    if (c === '\\') {
+      const n = src[j + 1];
+      if (n === 'u') { s += String.fromCharCode(parseInt(src.slice(j + 2, j + 6), 16)); j += 5; }
+      else if (n === 'x') { s += String.fromCharCode(parseInt(src.slice(j + 2, j + 4), 16)); j += 3; }
+      else { s += ({ n: '\n', t: '\t', r: '\r', b: '\b', f: '\f', v: '\v', 0: '\0' })[n] ?? n; j += 1; }
+    } else if (c === "'") break;
+    else s += c;
+  }
+  try { return { start: i + 12, end: j, data: JSON.parse(s) }; } catch { return null; }
+}
+// "theme-1.12.6" > "theme-1.12.0"; a missing version is the oldest
+export function newerVersion(a, b) {
+  const n = (v) => (String(v || '').match(/\d+/g) || []).map(Number);
+  const x = n(a), y = n(b);
+  for (let k = 0; k < Math.max(x.length, y.length); k++) if ((x[k] || 0) !== (y[k] || 0)) return (x[k] || 0) > (y[k] || 0);
+  return false;
+}
+// A chunk with its data replaced by newer data (written the way webpack writes a JSON module), or the chunk as it
+// is when its own data is as new or newer.
+export function withData(src, data, label = '') {
+  const lit = firstLiteral(src);
+  if (!lit || !data || !newerVersion(data.version, lit.data && lit.data.version)) return src;
+  const text = JSON.stringify(data).replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029').replace(/[\\']/g, '\\$&');
+  if (label) console.log(`parts data: ${label} uses ${data.version} (the store's theme has ${lit.data.version || 'none'})`);
+  return src.slice(0, lit.start) + text + src.slice(lit.end);
+}
+
 // Product ids (and their store paths) the app knows about, from its built-in data.
 export function appProducts(src) {
   const out = new Map();
@@ -246,8 +280,19 @@ export function partsStore({ products, catByPath, listings, apps = [], pages = [
   return { pages: [...pages].sort(), cats: catOut, alias, ids, prods };
 }
 
-// The first module in a chunk file: the page's own code, which the shim starts.
-export function entryModule(src) {
-  const m = src.match(/\.push\(\[\[[\d,]+\],\{(\d+)\(/);
-  return m ? Number(m[1]) : null;
+// The module numbers a chunk's code asks for: calls of webpack's require, the third parameter of each module.
+export function moduleNeeds(src) {
+  const out = new Set();
+  const names = new Set([...src.matchAll(/[{,]\d+\(\w+,\w+,([A-Za-z_$][\w$]*)\)\{/g)].map((m) => m[1]));
+  for (const r of names) for (const m of src.matchAll(new RegExp(`(?<![\\w$.])${r.replace(/\$/g, '\\$')}\\((\\d+)\\)`, 'g'))) out.add(Number(m[1]));
+  return [...out];
+}
+
+// The modules a chunk file defines, in order. Since theme 1.12.0 the Talaria chunks start with the product-card
+// loader the XXX and Sting pages share, and the page's own code comes after it, so the shim gets every module and
+// starts the ones that are pages (a class with onReady).
+export function entryModules(src) {
+  const head = src.match(/\.push\(\[\[[\d,]+\],\{/);
+  if (!head) return [];
+  return [...src.slice(head.index).matchAll(/[{,](\d+)\((?:\w+(?:,\w+){0,2})?\)\{/g)].map((m) => Number(m[1]));
 }

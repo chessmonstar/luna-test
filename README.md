@@ -9,8 +9,15 @@ before anything changes on the real store.
   can be up to a day old.
 * **Real cart.** "Add to cart" opens the cart on lunacycle.com (`cart.php?action=add`). Checkout,
   accounts and orders all stay on lunacycle.com. Nothing here can take a payment.
-* **XXX Pro parts.** `/xxx-pro-parts/` has the 22 Talaria factory drawings and 250 parts from the
-  Part Finder's data (`src/xxx/xxx-pro.json`), linked to the Luna product pages.
+* **Parts pages.** The store's own drawing apps run here, copied from its theme each night
+  (`scripts/fetch-parts.mjs` → `data/parts/`): Talaria XXX (`/xxx-oem-parts/`), Talaria Sting
+  (`/mx3-oem-parts/`, `/mx4-oem-parts/`, `/mx5-oem-parts/`, one page with MX3 / MX4 / MX5 buttons) and
+  Bafang (`/bafang-parts/`, `/bbshd-parts/`, `/bbs02-parts/`). `src/parts-shim.js` answers their store
+  requests from the copy. `/xxx-pro-parts/` opens the XXX page on the XXX Pro.
+* **Newer parts data.** `src/parts-data/<chunk>.json` holds data for a parts app that is newer than the
+  live theme's (built into a theme that is not applied yet). The build uses it until the store's own
+  copy has the same `version`. Now: `talaria-sting.json`, `theme-1.12.6` (Kyle's Sting parts check,
+  Dec 1 2026). Delete it once lunacycle.com runs theme 1.12.6 or later.
 
 ## How it runs
 

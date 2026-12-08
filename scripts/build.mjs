@@ -5,7 +5,7 @@ import { readFile, writeFile, mkdir, cp, rm, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import * as cheerio from 'cheerio';
 import { sanitize, headingIds } from './parse.mjs';
-import { partsCss, partsBody, partsStore, entryModule } from './parts.mjs';
+import { partsCss, partsBody, partsStore, entryModules, moduleNeeds, withData } from './parts.mjs';
 
 const BASE = ('/' + (process.env.BASE_PATH || '/').replace(/^\/+|\/+$/g, '') + '/').replace(/\/+/g, '/');
 const OUT = process.env.OUT || 'dist';
@@ -381,8 +381,8 @@ function homePage() {
 ${brands.length ? `<section class="wrap brands"><span class="label">Shop by brand</span>${brands.map((b) => `<a class="chip" href="${u(b.path)}">${esc(b.name)}</a>`).join('')}<a class="chip" href="${u('/brands/')}">All brands</a></section>` : ''}
 <section id="bikes" class="wrap sec"><div class="sechead"><h2>Shop bikes</h2></div>${grid(showBikes)}</section>
 <section class="band"><div class="wrap partsband">
-<div><h2>Find parts that fit your bike</h2><p>Talaria XXX, XXX Pro and Mini owners: tap where it broke and pick the part off Talaria's own factory drawing. Bafang BBSHD and BBS02 motors have their own parts drawings.</p></div>
-<div class="btns"><a class="btn primary" href="${u('/xxx-oem-parts/')}">XXX parts on the drawings</a><a class="btn ghost" href="${u('/bafang-parts/')}">BBSHD and BBS02 parts</a><a class="btn ghost" href="${PARTS_URL}">Ask the Part Finder</a></div>
+<div><h2>Find parts that fit your bike</h2><p>Talaria XXX, XXX Pro, Mini and Sting MX3, MX4, MX5 owners: tap where it broke and pick the part off Talaria's own factory drawing. Bafang BBSHD and BBS02 motors have their own parts drawings.</p></div>
+<div class="btns"><a class="btn primary" href="${u('/xxx-oem-parts/')}">XXX parts on the drawings</a>${partsPaths.has('/mx4-oem-parts/') ? `<a class="btn ghost" href="${u('/mx4-oem-parts/')}">Sting MX3, MX4, MX5 parts</a>` : ''}<a class="btn ghost" href="${u('/bafang-parts/')}">BBSHD and BBS02 parts</a><a class="btn ghost" href="${PARTS_URL}">Ask the Part Finder</a></div>
 </div></section>
 ${sale.length ? `<section class="wrap sec"><div class="sechead"><h2>On sale</h2></div>${grid(sale)}</section>` : ''}
 ${posts.length >= 3 ? `<section class="wrap sec"><div class="sechead"><h2>From the blog</h2><a href="${u('/blog/')}">All posts →</a></div><div class="posts">${posts.slice(0, 3).map((x) => postCard(x)).join('\n')}</div></section>` : ''}
@@ -527,29 +527,77 @@ ${others.length ? `<nav class="infomore" aria-label="More help pages">${others.m
 }
 
 // ---------- parts pages (the store's own apps) ----------
+// pics: the drawings app's pictures, copied by fetch-parts.mjs into data/parts/img/<pics>, served from the test
+// site itself (the store's own picture addresses change with every theme upload)
+const STING = { store: 'sting', chunks: ['talaria-sting'], pics: 'talaria/sting/' };
 const PARTS = [
   { path: '/xxx-oem-parts/', store: 'xxx', chunks: ['talaria-xxx'] },
-  { path: '/bafang-parts/', store: 'bafang', chunks: ['75', 'bafang-parts'] },
-  { path: '/bbshd-parts/', store: 'bafang', chunks: ['75', 'bafang-parts'] },
-  { path: '/bbs02-parts/', store: 'bafang', chunks: ['75', 'bafang-parts'] },
+  { path: '/mx3-oem-parts/', ...STING },
+  { path: '/mx4-oem-parts/', ...STING },
+  { path: '/mx5-oem-parts/', ...STING },
+  { path: '/bafang-parts/', store: 'bafang', chunks: ['bafang-parts'] },
+  { path: '/bbshd-parts/', store: 'bafang', chunks: ['bafang-parts'] },
+  { path: '/bbs02-parts/', store: 'bafang', chunks: ['bafang-parts'] },
 ].filter((x) => existsSync(`${RAW}/page${x.path.replace(/\//g, '_').replace(/_$/, '')}.html`) && x.chunks.every((c) => existsSync(`${RAW}/chunk.${c}.js`)));
+// A page's chunk asks for modules that sit in the theme's numbered chunks, whose numbers change with each theme
+// build (the Bafang data moved from chunk 75 to chunk 620). Each page gets the chunks that hold them,
+// first. Only the live theme's chunks count (chunks.json, written by fetch-parts.mjs) when the copy lists them.
+{
+  const listed = existsSync(`${RAW}/chunks.json`) ? JSON.parse(await readFile(`${RAW}/chunks.json`, 'utf8')).chunks : null;
+  const files = existsSync(RAW) ? (await readdir(RAW)).filter((f) => /^chunk\.[\w-]+\.js$/.test(f)).map((f) => f.slice(6, -3)) : [];
+  const live = files.filter((c) => !listed || listed.includes(c));
+  const src = new Map();
+  for (const c of live) src.set(c, await readFile(`${RAW}/chunk.${c}.js`, 'utf8'));
+  const holder = new Map();
+  for (const [c, s] of src) for (const id of entryModules(s)) if (!holder.has(id)) holder.set(id, c);
+  for (const x of PARTS) {
+    const want = [];
+    const add = (c) => {
+      if (want.includes(c) || !src.has(c)) return;
+      const s = src.get(c), own = new Set(entryModules(s));
+      for (const id of moduleNeeds(s)) if (!own.has(id) && holder.has(id)) add(holder.get(id));
+      want.push(c);
+    };
+    x.chunks.forEach(add);
+    x.chunks = want.length ? want : x.chunks;
+  }
+}
 const partsPaths = new Set(PARTS.map((x) => x.path));
 const STORES = {
-  xxx: { listings: ['/xxx-oem-parts/', '/upgrade-parts/'], apps: [{ chunk: 'talaria-xxx' }] },
-  bafang: { listings: ['/bbshd-parts/', '/bbs02-parts/', '/accs/', '/displays/', '/cables/', '/install-tools/', '/bbsxx-parts/', '/ultra-parts/', '/bafangparts/', '/bafang-parts/'], apps: [{ chunk: '75', listing: '/bafang-parts/' }] },
+  xxx: { listings: ['/xxx-oem-parts/', '/upgrade-parts/'] },
+  sting: { listings: ['/mx3-oem-parts/', '/mx4-oem-parts/', '/mx5-oem-parts/'] },
+  // listing: the page whose answer also lists every product the app knows (the app's data is in its pages' chunks)
+  bafang: { listings: ['/bbshd-parts/', '/bbs02-parts/', '/accs/', '/displays/', '/cables/', '/install-tools/', '/bbsxx-parts/', '/ultra-parts/', '/bafangparts/', '/bafang-parts/'], listing: '/bafang-parts/' },
 };
+// A theme chunk as the test site serves it. src/parts-data/<chunk>.json, when there is one, holds newer data for
+// that app than the live theme has yet (e.g. a parts check built into a theme that is not applied yet): it replaces
+// the chunk's data until the store's own copy is as new (its "version", like "theme-1.12.6").
+const chunkCache = new Map();
+async function chunkSource(ch) {
+  if (chunkCache.has(ch)) return chunkCache.get(ch);
+  const src = await readFile(`${RAW}/chunk.${ch}.js`, 'utf8');
+  const file = `src/parts-data/${ch}.json`;
+  let out = src;
+  if (existsSync(file)) out = withData(src, JSON.parse(await readFile(file, 'utf8')), ch);
+  chunkCache.set(ch, out);
+  return out;
+}
 const PARTS_FONTS = 'https://fonts.googleapis.com/css?family=Montserrat:700,500%7CInter:400%7CBarlow+Condensed:700&display=swap';
 
 async function partsPage(x) {
   const raw = await readFile(`${RAW}/page${x.path.replace(/\//g, '_').replace(/_$/, '')}.html`, 'utf8');
   const got = partsBody(raw, link);
   if (!got) return null;
+  // the app finds its pictures beside the one picture address its mount names (data-img-base)
+  if (x.pics && existsSync(`data/parts/img/${x.pics}`)) {
+    got.html = got.html.replace(/(data-img-base=")[^"]*\/img\/([^"]*)"/, (m, a, rest) => (rest.startsWith(x.pics) ? `${a}${u('/lpx/img/' + rest)}"` : m));
+  }
   const c = catByPath.get(x.path);
   const crumbs = c ? chain(c) : [];
   if (crumbs.length) crumbs[crumbs.length - 1] = [crumbs[crumbs.length - 1][0], ''];
   const runs = [];
-  for (const ch of x.chunks) runs.push({ ch, entry: entryModule(await readFile(`${RAW}/chunk.${ch}.js`, 'utf8')) });
-  const cfg = { base: BASE, origin: ORIGIN, cdn: CDN, store: `${u('/lpx/' + x.store + '.json')}?v=${VERSION}`, run: runs.slice(-1).map((r) => r.entry).filter((n) => n !== null) };
+  for (const ch of x.chunks) runs.push({ ch, entries: entryModules(await chunkSource(ch)) });
+  const cfg = { base: BASE, origin: ORIGIN, cdn: CDN, store: `${u('/lpx/' + x.store + '.json')}?v=${VERSION}`, run: runs.slice(-1).flatMap((r) => r.entries) };
   const head = `\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="${PARTS_FONTS}">\n<link rel="stylesheet" href="${u('/lpx/parts.css')}?v=${VERSION}">`;
   const tail = `\n<script>window.LUNA_PARTS=${JSON.stringify(cfg).replace(/</g, '\\u003c')};</script>\n<script src="${u('/lpx/parts-shim.js')}?v=${VERSION}" defer></script>`
     + runs.map((r) => `\n<script src="${u('/lpx/chunk.' + r.ch + '.js')}?v=${VERSION}" defer></script>`).join('');
@@ -592,7 +640,10 @@ let nParts = 0;
 if (PARTS.length) {
   await mkdir(`${OUT}/lpx`, { recursive: true });
   const used = new Set(PARTS.flatMap((x) => x.chunks));
-  for (const ch of used) await cp(`${RAW}/chunk.${ch}.js`, `${OUT}/lpx/chunk.${ch}.js`);
+  for (const ch of used) await writeFile(`${OUT}/lpx/chunk.${ch}.js`, await chunkSource(ch));
+  for (const pics of new Set(PARTS.map((x) => x.pics).filter(Boolean))) {
+    if (existsSync(`data/parts/img/${pics}`)) await cp(`data/parts/img/${pics}`, `${OUT}/lpx/img/${pics}`, { recursive: true });
+  }
   await cp('src/parts-shim.js', `${OUT}/lpx/parts-shim.js`);
   const themeBase = existsSync(`${RAW}/theme.txt`) ? (await readFile(`${RAW}/theme.txt`, 'utf8')).trim().split(/\s+/)[0] + 'css/theme.css' : '';
   if (existsSync(`${RAW}/theme.css`)) await writeFile(`${OUT}/lpx/parts.css`, partsCss(await readFile(`${RAW}/theme.css`, 'utf8'), themeBase));
@@ -600,7 +651,7 @@ if (PARTS.length) {
   for (const name of new Set(PARTS.map((x) => x.store))) {
     const st = STORES[name];
     const apps = [];
-    for (const a of st.apps) apps.push({ src: await readFile(`${RAW}/chunk.${a.chunk}.js`, 'utf8'), listing: a.listing });
+    for (const ch of new Set(PARTS.filter((x) => x.store === name).flatMap((x) => x.chunks))) apps.push({ src: await chunkSource(ch), listing: st.listing });
     await writeFile(`${OUT}/lpx/${name}.json`, JSON.stringify(partsStore({ products, catByPath, listings: st.listings, apps, pages })));
   }
   for (const x of PARTS) { const html = await partsPage(x); if (html) { await write(x.path, html); nParts++; } else if (catByPath.has(x.path)) await write(x.path, categoryPage(catByPath.get(x.path))); }

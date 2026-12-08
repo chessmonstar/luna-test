@@ -71,5 +71,20 @@ ok(html.includes('noindex') && html.includes('Old-link check') && html.includes(
 ok(!/<script/i.test(html), 'report page runs no script');
 rmSync(dir, { recursive: true, force: true });
 
+// ---------- parts apps: newer data than the live theme's, and the chunk's modules ----------
+{
+  const { withData, newerVersion, entryModules, moduleNeeds } = await import('../scripts/parts.mjs');
+  const enc = (d) => JSON.stringify(d).replace(/[\\']/g, '\\$&');
+  const chunk = (d) => `"use strict";(self.w=self.w||[]).push([[885],{6216(a,e,t){t.d(e,{A:()=>o})},6251(a,e,t){var n=t(8571);var s=t(6216);const l=JSON.parse('${enc(d)}')}}]);`;
+  const live = chunk({ version: 'theme-1.12.0', note: "it's live" });
+  ok(newerVersion('theme-1.12.6', 'theme-1.12.0') && !newerVersion('theme-1.12.0', 'theme-1.12.6') && !newerVersion('theme-1.12.6', 'theme-1.12.6') && newerVersion('theme-1.13.0', 'theme-1.12.9'), 'theme versions compare');
+  const swapped = withData(live, { version: 'theme-1.12.6', note: "Kyle's" });
+  ok(swapped.includes("\"version\":\"theme-1.12.6\"") && swapped.includes("Kyle\\'s") && !swapped.includes('1.12.0'), 'newer data goes into the chunk');
+  ok(swapped.startsWith('"use strict";') && swapped.endsWith("')}}]);"), 'the rest of the chunk is kept');
+  ok(withData(chunk({ version: 'theme-1.12.6' }), { version: 'theme-1.12.6', x: 1 }) === chunk({ version: 'theme-1.12.6' }), 'once the store has the same version, its own chunk is used');
+  ok(entryModules(live).join() === '6216,6251', 'every module of a chunk: ' + entryModules(live).join());
+  ok(moduleNeeds(live).sort().join() === '6216,8571', 'modules a chunk asks for: ' + moduleNeeds(live).join());
+}
+
 console.log(fails ? `${fails} FAILED` : 'all page and link-check checks pass');
 if (fails) process.exit(1);
