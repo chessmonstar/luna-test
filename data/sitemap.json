@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-08T21:59:01.348Z",
+ "fetchedAt": "2026-12-10T00:58:22.423Z",
  "origin": "https://lunacycle.com",
  "total": 885,
  "types": {
@@ -901,18 +901,12 @@
  },
  "brandNames": {
   "/brands/Cyclone.html": "Cyclone",
-  "/eride/": "ERide",
   "/brands/Golden-Motor.html": "Golden Motor",
-  "/kinekt/": "KINEKT",
-  "/brands/BROOKS.html": "BROOKS",
-  "/brands/CHAOYANG.html": "CHAOYANG"
+  "/eride/": "ERide"
  },
  "brandProducts": {
   "/brands/Cyclone.html": [],
-  "/eride/": [],
   "/brands/Golden-Motor.html": [],
-  "/kinekt/": [],
-  "/brands/BROOKS.html": [],
-  "/brands/CHAOYANG.html": []
+  "/eride/": []
  }
 }
