@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-10T00:57:14.156Z",
+ "fetchedAt": "2026-12-11T03:27:11.260Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 794,
   "errors": 0,
-  "seconds": 212
+  "seconds": 174
  },
  "categories": [
   {
@@ -3041,7 +3041,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2774/17376/ETM-RTR-Factory_Sport_PSD_1000x__48947.1783374356.webp?compression=lossy"
@@ -8009,7 +8009,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1723/10541/suron_belt_2__95701.1541126435.jpg?compression=lossy"
@@ -15963,7 +15963,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2792/17442/IMG_2958__82529.1787708358.JPG?compression=lossy"
