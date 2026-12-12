@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-11T03:27:11.260Z",
+ "fetchedAt": "2026-12-12T03:22:47.289Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 794,
   "errors": 0,
-  "seconds": 174
+  "seconds": 64
  },
  "categories": [
   {
@@ -7222,12 +7222,12 @@
    "path": "/pf-41-adapter-for-pressfit-bottom-brackets/",
    "name": "PF-41 adapter for Pressfit bottom brackets",
    "brand": "",
-   "sku": "BB-PF41-2PC",
-   "price": 36,
+   "sku": "",
+   "price": null,
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "?",
    "stock": null,
    "imgs": [
     "products/1741/10996/pf41_adapter_3_of_4__85371.1550197257.jpg?compression=lossy"
@@ -14675,7 +14675,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2634/16312/TALARIA_XXX_WIRE_HARNESS_-_01__07457.1713573996.jpg?compression=lossy"
