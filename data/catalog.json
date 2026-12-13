@@ -1,14 +1,14 @@
 {
- "fetchedAt": "2026-12-12T03:22:47.289Z",
+ "fetchedAt": "2026-12-13T02:01:15.346Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
  "counts": {
-  "products": 739,
+  "products": 738,
   "categories": 50,
-  "requests": 794,
+  "requests": 793,
   "errors": 0,
-  "seconds": 64
+  "seconds": 92
  },
  "categories": [
   {
@@ -2006,7 +2006,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/1013/11053/BSB-1__78855.1710192955.png?compression=lossy"
@@ -3172,7 +3172,7 @@
   {
    "id": null,
    "path": "/fastace-fork-2-0-for-talaria-surron-with-custom-tuning/",
-   "name": "Fastace Fork 2.0 for Talaria/Surron with Custom Tuning",
+   "name": "Fastace Fork 2.0 for Talaria/Surron",
    "brand": "",
    "sku": "TL-FSTF-FRKST-STING",
    "price": 599,
@@ -3187,7 +3187,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Fastace Fork 2.0 for Talaria/Surron with Custom Tuning. SFK German Seals fixing the leaking problem Fast Ace forks are prone to.",
+   "short": "Fastace Fork 2.0 for Talaria/Surron, with optional custom tuning by Luna. SKF German seals fixing the leaking problem Fast Ace forks are prone to.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -7222,12 +7222,12 @@
    "path": "/pf-41-adapter-for-pressfit-bottom-brackets/",
    "name": "PF-41 adapter for Pressfit bottom brackets",
    "brand": "",
-   "sku": "",
-   "price": null,
+   "sku": "BB-PF41-2PC",
+   "price": 36,
    "was": null,
    "from": false,
    "high": null,
-   "avail": "?",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/1741/10996/pf41_adapter_3_of_4__85371.1550197257.jpg?compression=lossy"
@@ -9456,7 +9456,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2617/16234/TALARIA_FORK_LOWER_GUARDS_-_01__04456.1709950742.jpg?compression=lossy"
@@ -11731,7 +11731,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2883/17553/IMG_3291__66821.1788482672.JPG?compression=lossy"
@@ -11884,29 +11884,6 @@
   },
   {
    "id": null,
-   "path": "/talaria-peg-pin-kit/",
-   "name": "Talaria Peg Pin Kit",
-   "brand": "Talaria",
-   "sku": "TL-FRME-PGMPN-ALL",
-   "price": 6,
-   "was": null,
-   "from": false,
-   "high": null,
-   "avail": "in",
-   "stock": null,
-   "imgs": [
-    "products/2888/17560/IMG_3281__86190.1788483851.JPG?compression=lossy"
-   ],
-   "crumbs": [],
-   "opts": [],
-   "otherOpts": false,
-   "short": "Talaria Peg Pin Kit. Used on every Talaria except Komodo. Genuine Talaria e-moto parts, shipped from Luna Cycle in California.",
-   "desc": "",
-   "videos": [],
-   "cats": []
-  },
-  {
-   "id": null,
    "path": "/talaria-peg-spring/",
    "name": "Talaria Peg Spring",
    "brand": "Talaria",
@@ -11938,7 +11915,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2867/17534/IMG_3218__73813.1788301846.JPG?compression=lossy"

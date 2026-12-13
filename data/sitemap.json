@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-12T03:23:38.770Z",
+ "fetchedAt": "2026-12-13T02:02:15.154Z",
  "origin": "https://lunacycle.com",
- "total": 885,
+ "total": 884,
  "types": {
   "pages": [
    "/",
@@ -537,7 +537,6 @@
    "/talaria-handlebar-plug/",
    "/talaria-factory-fork-replacement-seals/",
    "/talaria-fast-ace-fork-axle/",
-   "/talaria-peg-pin-kit/",
    "/talaria-sting-swingarm-hardware-kit/",
    "/luna-bbshd-130bcd-spider-chainring-adapter/",
    "/talaria-xxx-pro-triangle-linkage-bushing/",
@@ -900,23 +899,19 @@
   ]
  },
  "brandNames": {
-  "/brands/Golden-Motor.html": "Golden Motor",
   "/brands/Cyclone.html": "Cyclone",
   "/eride/": "ERide",
-  "/brands/CHAOYANG.html": "CHAOYANG",
+  "/brands/Golden-Motor.html": "Golden Motor",
   "/kinekt/": "KINEKT",
   "/brands/BROOKS.html": "BROOKS",
-  "/brands/KMC.html": "KMC",
-  "/brands/Bafang.html": "Bafang"
+  "/brands/CHAOYANG.html": "CHAOYANG"
  },
  "brandProducts": {
-  "/brands/Golden-Motor.html": [],
   "/brands/Cyclone.html": [],
   "/eride/": [],
-  "/brands/CHAOYANG.html": [],
+  "/brands/Golden-Motor.html": [],
   "/kinekt/": [],
   "/brands/BROOKS.html": [],
-  "/brands/KMC.html": [],
-  "/brands/Bafang.html": []
+  "/brands/CHAOYANG.html": []
  }
 }
