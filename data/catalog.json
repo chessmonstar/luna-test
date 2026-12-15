@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-14T01:55:18.913Z",
+ "fetchedAt": "2026-12-15T07:40:00.097Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 793,
   "errors": 0,
-  "seconds": 68
+  "seconds": 64
  },
  "categories": [
   {
@@ -366,7 +366,7 @@
   {
    "id": null,
    "path": "/12-ga-arctic-ultraflex-premier-single-conductor-wire-per-foot/",
-   "name": "12 GA Arctic ULTRAFLEX Premier Single Conductor Wire PER FOOT",
+   "name": "Arctic ULTRAFLEX 12 AWG Tinned Copper E-Bike Wire | Sold by the Foot",
    "brand": "",
    "sku": "",
    "price": 0.5,
@@ -389,7 +389,7 @@
   {
    "id": null,
    "path": "/12-gauge-silicone-insulated-wire-per-meter/",
-   "name": "12 Gauge Silicone Insulated Wire PER METER",
+   "name": "Luna 12 AWG Silicone Insulated Tinned Copper Wire | 1-Meter Length",
    "brand": "",
    "sku": "",
    "price": 1.59,
@@ -412,7 +412,7 @@
   {
    "id": null,
    "path": "/14-gauge-silicone-insulated-wire-per-meter/",
-   "name": "14 Gauge Silicone Insulated Wire PER METER",
+   "name": "Luna 14 AWG Silicone Wire for E-Bike Wiring | 1 Meter",
    "brand": "",
    "sku": "",
    "price": 1.39,
@@ -435,7 +435,7 @@
   {
    "id": null,
    "path": "/20-gauge-silicone-insulated-wire-per-meter/",
-   "name": "20 Gauge Silicone Insulated Wire PER METER",
+   "name": "Luna 20 AWG Silicone Wire for E-Bike Accessories and Controls | 1 Meter",
    "brand": "",
    "sku": "",
    "price": 0.59,
@@ -458,7 +458,7 @@
   {
    "id": null,
    "path": "/21-18-mx-tire-set/",
-   "name": "21/18 MX tire set",
+   "name": "Luna 21/18 MX Knobby Tire Set for Sur-Ron and Talaria Deluxe Wheels | Zero-Mile Takeoffs",
    "brand": "",
    "sku": "LUNAW-TIRES-31821",
    "price": 50,
@@ -481,7 +481,7 @@
   {
    "id": null,
    "path": "/22-gauge-silicone-insulated-wire-per-meter/",
-   "name": "22 Gauge Silicone Insulated Wire PER METER",
+   "name": "Luna 22 AWG Silicone Wire for E-Bike Signals and Sensors | 1 Meter",
    "brand": "",
    "sku": "",
    "price": 0.49,
@@ -504,7 +504,7 @@
   {
    "id": null,
    "path": "/220rotor/",
-   "name": "LUNA 220mm Front Rotor Upgrade Kit for Talaria MX3",
+   "name": "Luna 220 mm Front Rotor Kit for Talaria MX3, MX4 and XXX | Check Rotor Size",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 50,
@@ -527,7 +527,7 @@
   {
    "id": null,
    "path": "/36v-4amp-luna-mini-charger/",
-   "name": "36v 4amp Luna Mini Charger",
+   "name": "Luna Mini 36V 4A Lithium Battery Charger | XT60, Adjustable Charge Limit",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 59.95,
@@ -550,7 +550,7 @@
   {
    "id": null,
    "path": "/4-ga-arctic-ultraflex-premier-single-conductor-wire-per-foot/",
-   "name": "4 GA Arctic ULTRAFLEX Premier Single Conductor Wire PER FOOT",
+   "name": "Polar Wire Arctic Ultraflex Blue 4 AWG Battery Cable | Per Foot",
    "brand": "",
    "sku": "",
    "price": 2.5,
@@ -642,7 +642,7 @@
   {
    "id": null,
    "path": "/6-ga-arctic-ultraflex-premier-single-conductor-wire-per-foot/",
-   "name": "6 GA Arctic ULTRAFLEX Premier Single Conductor Wire PER FOOT",
+   "name": "Polar Wire Arctic Ultraflex Blue 6 AWG Battery Cable | Per Foot",
    "brand": "",
    "sku": "",
    "price": 1.5,
@@ -665,7 +665,7 @@
   {
    "id": null,
    "path": "/72v-450w-ebike-advanced-luna-charger/",
-   "name": "72V 450W Ebike Advanced Luna Charger",
+   "name": "Luna Advanced 72V Lithium Charger | Adjustable 1–5A, 84V Output",
    "brand": "Luna Cycle",
    "sku": "CHRGR-72-LUNA",
    "price": 99.95,
@@ -711,7 +711,7 @@
   {
    "id": null,
    "path": "/apocalypse-v1-replacement-controller/",
-   "name": "Apocalypse V1 Replacement Controller",
+   "name": "Luna Apocalypse V1 Replacement Motor Controller, Front or Rear",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 75,
@@ -734,7 +734,7 @@
   {
    "id": null,
    "path": "/apocalypse-v2-front-fork/",
-   "name": "Apocalypse V2 Front Fork",
+   "name": "Luna Apocalypse V2 Replacement Front Fork Assembly",
    "brand": "Luna Cycle",
    "sku": "APOCV2-FRNTFORK",
    "price": 35,
@@ -757,7 +757,7 @@
   {
    "id": null,
    "path": "/apocalypse-v2-replacement-3-5-inch-tire/",
-   "name": "Apocalypse V2 Replacement 3.5 Inch Tire",
+   "name": "Luna Apocalypse V2 3.5-Inch Replacement Scooter Tire",
    "brand": "Luna Cycle",
    "sku": "APOCV2-TIRE",
    "price": 25,
@@ -826,7 +826,7 @@
   {
    "id": null,
    "path": "/apocalypse-v2-replacement-fender-light/",
-   "name": "Apocalypse V2 Replacement Fender Light",
+   "name": "Luna Apocalypse V2 Replacement Fender Light",
    "brand": "Luna Cycle",
    "sku": "APOCV2-FNDRLIGHT",
    "price": 25,
@@ -849,7 +849,7 @@
   {
    "id": null,
    "path": "/apocalypse-v2-replacement-headlight/",
-   "name": "Apocalypse V2 Replacement Headlight",
+   "name": "Luna Apocalypse V2 Replacement Front Headlight",
    "brand": "Luna Cycle",
    "sku": "APOCV2-FRNTLIGHT",
    "price": 35,
@@ -872,7 +872,7 @@
   {
    "id": null,
    "path": "/apollo-replacement-dropper-seat-post/",
-   "name": "Apollo Replacement Dropper Seat Post",
+   "name": "Luna Apollo Replacement Dropper Seatpost",
    "brand": "Luna Cycle",
    "sku": "LUNA-APOLLO-EVASTPOST",
    "price": 50,
@@ -895,7 +895,7 @@
   {
    "id": null,
    "path": "/apollo-replacement-headset/",
-   "name": "Apollo Replacement Headset",
+   "name": "NECO Replacement Steering Headset for Luna Apollo",
    "brand": "Luna Cycle",
    "sku": "HDSET-APOLLO",
    "price": 30,
@@ -918,7 +918,7 @@
   {
    "id": null,
    "path": "/bafang-bbs01-nylon-gear/",
-   "name": "Bafang BBS01 Nylon Gear",
+   "name": "Bafang BBS01 Nylon Primary Reduction Gear",
    "brand": "Bafang",
    "sku": "BBS01-NYLN-GEAR",
    "price": 19.95,
@@ -941,7 +941,7 @@
   {
    "id": null,
    "path": "/bafang-bbs02-750w-48v-upgraded-controller-3077/",
-   "name": "Bafang BBS02 750W 48v Upgraded Controller 3077",
+   "name": "Bafang BBS02 750W Replacement Controller | 48V 25A UART, Version A or B",
    "brand": "Bafang",
    "sku": "",
    "price": 99.95,
@@ -964,7 +964,7 @@
   {
    "id": null,
    "path": "/bafang-bbs02-750w-bare-bones-kit/",
-   "name": "Bafang BBS02 750w Bare Bones Kit",
+   "name": "Bafang BBS02 750W Replacement Motor and Controller | Bare Bones",
    "brand": "Bafang",
    "sku": "BBS02-MTR-BARE",
    "price": 375,
@@ -987,7 +987,7 @@
   {
    "id": null,
    "path": "/bafang-bbs02-750w-middrive-kit/",
-   "name": "Bafang BBS02 Mid Drive eBike KIT",
+   "name": "Bafang BBS02 750W Mid-Drive Conversion Kit | 68–73 mm",
    "brand": "Bafang",
    "sku": "BBS02-MTR",
    "price": 470,
@@ -1010,7 +1010,7 @@
   {
    "id": null,
    "path": "/bafang-bbs02-chainring-44-46-48-or-52-tooth/",
-   "name": "Bafang BBS02 ChainRing 44, 46, 48 or 52 tooth",
+   "name": "Bafang BBS01 and BBS02 Steel Chainring | 44T, 46T, 48T or 52T",
    "brand": "Bafang",
    "sku": "",
    "price": 14.95,
@@ -1033,7 +1033,7 @@
   {
    "id": null,
    "path": "/bafang-bbshd-1000w-middrive-kit/",
-   "name": "Bafang BBSHD Mid Drive Ebike Kit",
+   "name": "Bafang BBSHD 1000W Mid-Drive Conversion Kit | Standard and Fat Bikes",
    "brand": "Bafang",
    "sku": "BBSHD-KIT",
    "price": 669.95,
@@ -1056,7 +1056,7 @@
   {
    "id": null,
    "path": "/bafang-bbshd-1000w-replacement-controller/",
-   "name": "Bafang BBSHD 1000W Replacement Controller",
+   "name": "Bafang BBSHD 1000W Replacement Controller | 48V and 52V | Version A or B",
    "brand": "Bafang",
    "sku": "",
    "price": 99.95,
@@ -1079,7 +1079,7 @@
   {
    "id": null,
    "path": "/bafang-bbshd-bare-bones-motor-and-controller-only/",
-   "name": "Bafang BBSHD Bare Bones (motor and controller only)",
+   "name": "Bafang BBSHD Replacement Motor, Controller and Chainring | Bare Bones",
    "brand": "Bafang",
    "sku": "BBSHD-MTR-BARE",
    "price": 519.95,
@@ -1102,7 +1102,7 @@
   {
    "id": null,
    "path": "/bafang-bbshd-nylon-reduction-gear/",
-   "name": "Bafang BBSHD Nylon Reduction Gear",
+   "name": "Bafang BBSHD Primary Nylon Reduction Gear | Factory Replacement",
    "brand": "Bafang",
    "sku": "BBSHD-NYLN-GEAR",
    "price": 19.95,
@@ -1148,7 +1148,7 @@
   {
    "id": null,
    "path": "/bafang-bbsxx-titanium-bolt-upgrades/",
-   "name": "Bafang BBSXX Titanium Bolt Upgrades",
+   "name": "Bafang BBS02 and BBSHD Titanium Bolts | Chainring or Crank Arm Set",
    "brand": "Bafang",
    "sku": "",
    "price": 15,
@@ -1171,7 +1171,7 @@
   {
    "id": null,
    "path": "/bafang-display-dpc-07/",
-   "name": "Bafang Display DPC-07",
+   "name": "Bafang DP C07 UART LCD Display for BBS01, BBS02 and BBSHD",
    "brand": "",
    "sku": "BBSXX-DISP-DPC07",
    "price": 64.95,
@@ -1194,7 +1194,7 @@
   {
    "id": null,
    "path": "/bafang-display-extension-cable/",
-   "name": "Bafang Display Extension Cable",
+   "name": "Bafang Display Extension Cable for BBS02 and BBSHD | 8, 11 or 15 Inches",
    "brand": "Bafang",
    "sku": "",
    "price": 10,
@@ -1217,7 +1217,7 @@
   {
    "id": null,
    "path": "/bafang-gear-sensor-extension-cable/",
-   "name": "Bafang Gear Sensor Extension Cable",
+   "name": "Bafang 3-Pin Extension Cable for Gear Sensors, Throttles and E-Brakes",
    "brand": "Bafang",
    "sku": "",
    "price": 10,
@@ -1263,7 +1263,7 @@
   {
    "id": null,
    "path": "/bafang-left-side-thumb-throttle/",
-   "name": "Bafang Left Side Thumb Throttle",
+   "name": "Bafang Left Thumb Throttle for BBS02 and BBSHD",
    "brand": "Bafang",
    "sku": "BBSXX-THMB-L",
    "price": 19.95,
@@ -1309,7 +1309,7 @@
   {
    "id": null,
    "path": "/bafang-throttle-3-pin-female-bare-connector/",
-   "name": "Bafang Throttle 3 Pin Female Bare Connector",
+   "name": "Bafang-Compatible 3-Pin Female Throttle Connector with Bare Leads | 56 Inches",
    "brand": "Golden Motor",
    "sku": "BBSXX-CBL-YLW-BARE",
    "price": 8,
@@ -1332,7 +1332,7 @@
   {
    "id": null,
    "path": "/bafang-throttle-extension-cable/",
-   "name": "Bafang Throttle Extension Cable",
+   "name": "Bafang 3-Pin Extension Cable for Throttle, Brake and Gear Sensors | BBS02 and BBSHD",
    "brand": "Bafang",
    "sku": "",
    "price": 10,
@@ -1355,7 +1355,7 @@
   {
    "id": null,
    "path": "/bafang-ultra-final-gear-mount/",
-   "name": "Bafang Ultra Final Gear Mount",
+   "name": "Bafang Ultra M620 Final Drive Gear Bearing Mount",
    "brand": "",
    "sku": "ULTRA-FNL-GEARMNT",
    "price": 10,
@@ -1378,7 +1378,7 @@
   {
    "id": null,
    "path": "/bafang-universal-thumb-throttle/",
-   "name": "Bafang Universal Thumb Throttle",
+   "name": "Bafang Thumb Throttle for BBS02 and BBSHD",
    "brand": "",
    "sku": "BBSXX-THMB-U",
    "price": 9.95,
@@ -1401,7 +1401,7 @@
   {
    "id": null,
    "path": "/basic-chain-breaker-tool/",
-   "name": "Basic Chain Breaker Tool",
+   "name": "Luna Cycle Bicycle Chain Breaker Tool for E-Bikes and Talaria XXX Pedal Kits",
    "brand": "Luna Cycle",
    "sku": "TOOLS-CHAINBRKR",
    "price": 15,
@@ -1424,7 +1424,7 @@
   {
    "id": null,
    "path": "/basic-fat-saddle/",
-   "name": "Basic Fat Saddle *",
+   "name": "Luna Cycle Padded Comfort Saddle for Fat Bikes and E-Bikes",
    "brand": "",
    "sku": "SDL-FAT-BASIC",
    "price": 20,
@@ -1447,7 +1447,7 @@
   {
    "id": null,
    "path": "/batteries/battery-bags/luna-cycles-triangle-battery-bag-velcro/",
-   "name": "Luna Cycles Triangle Battery Bag Velcro",
+   "name": "Luna Cycle Triangle Battery Bag for E-Bike Conversions | Velcro Strap Mount",
    "brand": "Luna Cycle",
    "sku": "BAG-TRI-VELCRO",
    "price": 34.95,
@@ -1470,7 +1470,7 @@
   {
    "id": null,
    "path": "/batteries/battery-bags/luna-cycles-triangle-battery-bag/",
-   "name": "Luna Cycles Triangle Battery Bag",
+   "name": "Luna Cycle Triangle Battery Bag for E-Bike Conversions | Zip Tie Mount",
    "brand": "Luna Cycle",
    "sku": "BAG-TRI-ZIP",
    "price": 34.95,
@@ -1516,7 +1516,7 @@
   {
    "id": null,
    "path": "/batteries/connectors/xt-90-male-to-anderson-power-pole-connector/",
-   "name": "xt-90 male to Anderson power-pole connector",
+   "name": "Luna XT90 Male to Anderson Powerpole Battery Adapter",
    "brand": "",
    "sku": "XT90-ANDRSN",
    "price": 5,
@@ -1539,7 +1539,7 @@
   {
    "id": null,
    "path": "/batteries/connectors/xt90-s-connector-set-with-pigtails/",
-   "name": "XT90-S Connector set with Pigtails",
+   "name": "XT90-S Anti-Spark Connector Set with Pre-Wired Pigtails (Male + Female)",
    "brand": "",
    "sku": "XT90-SPRKPIGS",
    "price": 5.95,
@@ -1562,7 +1562,7 @@
   {
    "id": null,
    "path": "/batteries/wires/10-gauge-silicone-insulated-wire-per-meter/",
-   "name": "10 Gauge Silicone Insulated Wire PER METER",
+   "name": "Luna 10 AWG Silicone Wire for E-Bike Battery Leads and XT90 Connectors | 1 Meter",
    "brand": "",
    "sku": "",
    "price": 2.95,
@@ -1585,7 +1585,7 @@
   {
    "id": null,
    "path": "/bbs02-chainwheel-plastic-guard/",
-   "name": "BBS02 Chainwheel Plastic Guard",
+   "name": "Bafang BBS01 and BBS02 Plastic Chainring Guard | 44T–52T",
    "brand": "Bafang",
    "sku": "",
    "price": 5.95,
@@ -1608,7 +1608,7 @@
   {
    "id": null,
    "path": "/bbs02-mid-axle-assembly/",
-   "name": "BBS02 Mid Axle Assembly",
+   "name": "Bafang BBS02 Mid-Axle Assembly",
    "brand": "",
    "sku": "BBS02-AXL",
    "price": 99,
@@ -1631,7 +1631,7 @@
   {
    "id": null,
    "path": "/bbs02-motor-core/",
-   "name": "BBS02 Motor Core",
+   "name": "Bafang BBS02B Motor Core — 750W, 48V",
    "brand": "Bafang",
    "sku": "BBS02-CORE",
    "price": 150,
@@ -1654,7 +1654,7 @@
   {
    "id": null,
    "path": "/bbs02-motor-gasket/",
-   "name": "BBS02 Motor Gasket",
+   "name": "Bafang BBS02 Motor Gasket",
    "brand": "",
    "sku": "BBS02- GASKET",
    "price": 4.95,
@@ -1700,7 +1700,7 @@
   {
    "id": null,
    "path": "/bbs02-version-b-controller-rubber-gasket/",
-   "name": "BBS02 version B controller Rubber Gasket",
+   "name": "Bafang BBS02B Controller-to-Motor Rubber Gasket",
    "brand": "",
    "sku": "BBS02-RBR-GASKET",
    "price": 9.95,
@@ -1723,7 +1723,7 @@
   {
    "id": null,
    "path": "/bbshd-100-mm-mid-axle-assembly/",
-   "name": "BBSHD 100 mm Mid Axle Assembly",
+   "name": "Bafang BBSHD Crank Axle Assembly for 73–100 mm Drives",
    "brand": "Bafang",
    "sku": "BBSHD-AXL-100",
    "price": 75,
@@ -1746,7 +1746,7 @@
   {
    "id": null,
    "path": "/bbshd-clutch/",
-   "name": "BBSHD Clutch",
+   "name": "Bafang BBSHD Replacement Clutch",
    "brand": "",
    "sku": "BBSHD-CLUTCH",
    "price": 24.95,
@@ -1769,7 +1769,7 @@
   {
    "id": null,
    "path": "/bbshd-ludicrous-steel-gear-nylon-gear-replacement/",
-   "name": "BBSHD Ludicrous Steel Gear (Nylon Gear Replacement)",
+   "name": "Luna Ludicrous Steel Primary Reduction Gear for Bafang BBSHD",
    "brand": "Luna Cycle",
    "sku": "BBSHD-LUDI-GEAR",
    "price": 42,
@@ -1792,7 +1792,7 @@
   {
    "id": null,
    "path": "/bbshd-motor-core-version-b/",
-   "name": "BBSHD Motor Core Version B",
+   "name": "Bafang BBSHD Version B Motor Core | Flat Spade Connectors",
    "brand": "Bafang",
    "sku": "",
    "price": 200,
@@ -1815,7 +1815,7 @@
   {
    "id": null,
    "path": "/bbshd-pinion-gear/",
-   "name": "BBSHD Pinion Gear",
+   "name": "Bafang BBSHD Steel Pinion Gear | Internal Drive Replacement",
    "brand": "",
    "sku": "BBSHD-PINION-GEAR",
    "price": 19.95,
@@ -1838,7 +1838,7 @@
   {
    "id": null,
    "path": "/bbshd-replacement-pas-disc/",
-   "name": "BBSHD Replacement PAS Disc",
+   "name": "Bafang BBSHD Pedal Assist Magnet Disc | Replacement PAS Ring",
    "brand": "Bafang",
    "sku": "BBSHD-PASDISC",
    "price": 9.95,
@@ -1861,7 +1861,7 @@
   {
    "id": null,
    "path": "/bbshd-silent-peek-gear-nylon-gear-replacement/",
-   "name": "BBSHD Silent Peek Gear (Nylon Gear Replacement)",
+   "name": "Luna Carbon-Reinforced PEEK Primary Reduction Gear for Bafang BBSHD",
    "brand": "Luna Cycle",
    "sku": "BBSHD-PEEK-GEAR",
    "price": 65,
@@ -1884,7 +1884,7 @@
   {
    "id": null,
    "path": "/bbshd-steel-aluminum-chainring-adapter-and-sprocket/",
-   "name": "BBSHD Steel/Aluminum Chainring Adapter and Sprocket",
+   "name": "Luna BBSHD 130 BCD Chainring and Adapter Set | 40T, 42T or 44T",
    "brand": "Bafang",
    "sku": "",
    "price": 49.95,
@@ -1907,7 +1907,7 @@
   {
    "id": null,
    "path": "/bbsxx-three-pin-higo-y-splitter/",
-   "name": "BBSXX Three Pin Higo Y Splitter",
+   "name": "Bafang BBS02 and BBSHD Three-Pin HIGO Y-Splitter for Brake and Gear Sensors",
    "brand": "Bafang",
    "sku": "BBSXX-Y-SPLTTR",
    "price": 10,
@@ -1930,7 +1930,7 @@
   {
    "id": null,
    "path": "/black-xt60-connector-5-sets/",
-   "name": "Black XT60 connector 5 sets",
+   "name": "Luna Cycle Black XT60 Connectors for E-Bike Wiring | 5 Male and Female Pairs",
    "brand": "",
    "sku": "XT60-BLK-5PC",
    "price": 7.5,
@@ -1953,7 +1953,7 @@
   {
    "id": null,
    "path": "/black-xt90-spark-resistant-connector-male-female-set/",
-   "name": "BLACK XT90 Spark Resistant Connector (Male/Female set)",
+   "name": "Luna Black XT90-S Anti-Spark Battery Connector Set | Male and Female",
    "brand": "",
    "sku": "XT90-SPRK-BLK",
    "price": 3.95,
@@ -1976,7 +1976,7 @@
   {
    "id": null,
    "path": "/brooks-cambium-c13-saddle-black/",
-   "name": "Brooks Cambium C13 Saddle Black",
+   "name": "Brooks Cambium C13 Black Saddle | 132mm, 7 × 9mm Carbon Rails",
    "brand": "BROOKS",
    "sku": "SDL-BROOKS-C13-BLK",
    "price": 176.5,
@@ -2022,7 +2022,7 @@
   {
    "id": null,
    "path": "/bsbf-1-stabilizer-bar-for-bbs02-and-bbshd/",
-   "name": "BSBF-1 Stabilizer Bar for BBS02 and BBSHD",
+   "name": "BSBF-1 Full-Suspension Stabilizer Bar for Bafang BBS02 and BBSHD",
    "brand": "",
    "sku": "BSBF-1",
    "price": 15.95,
@@ -2045,7 +2045,7 @@
   {
    "id": null,
    "path": "/cane-creek-forty-surron-headset/",
-   "name": "Cane Creek Forty Surron Headset",
+   "name": "Cane Creek 40 Series Complete Headset for Sur-Ron MX",
    "brand": "Cane Creek",
    "sku": "SURON-CANECRK-HDSET",
    "price": 65,
@@ -2068,7 +2068,7 @@
   {
    "id": null,
    "path": "/cell-phone-mount-for-the-luna-x2/",
-   "name": "Cell Phone Mount for the Luna X2",
+   "name": "Luna X2 Rotating Smartphone Mount for VESC Dashboard Use",
    "brand": "Luna Cycle",
    "sku": "ACCS-LUNA-CELLMOUNT",
    "price": 10,
@@ -2091,7 +2091,7 @@
   {
    "id": null,
    "path": "/chain-extension-kit-for-larger-sprockets/",
-   "name": "Chain Extension Kit for Larger Sprockets",
+   "name": "Luna 420 O-Ring Chain Extension Kit for Sur-Ron X and Talaria",
    "brand": "",
    "sku": "",
    "price": 13,
@@ -2137,7 +2137,7 @@
   {
    "id": null,
    "path": "/cnc-anodized-chain-tensioner-block-for-surron/",
-   "name": "CNC Anodized Chain Tensioner Block for Surron",
+   "name": "Luna CNC Chain Adjuster Blocks for Sur-Ron Light Bee and Segway X160/X260 | Pair",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 24,
@@ -2160,7 +2160,7 @@
   {
    "id": null,
    "path": "/cnc-anodized-chain-tensioner-block-for-talaria/",
-   "name": "CNC Anodized Chain Tensioner Block for Talaria",
+   "name": "Luna CNC Chain Adjuster Blocks for Talaria MX3, MX4 and XXX | Pair",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 24,
@@ -2183,7 +2183,7 @@
   {
    "id": null,
    "path": "/cnc-luna-pedals/",
-   "name": "CNC LUNA Pedals",
+   "name": "Luna CNC Aluminum Flat Pedals with Rubber Dampers and Removable Pins",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 55,
@@ -2206,7 +2206,7 @@
   {
    "id": null,
    "path": "/copy-of-canecreek-thudbuster-shim-27-2-28-6/",
-   "name": "Canecreek Thudbuster Shim 30.9",
+   "name": "Cane Creek Thudbuster Shim — 27.2 to 30.9 mm",
    "brand": "Cane Creek",
    "sku": "THDBSTR-SHIM-30.9",
    "price": 8.95,
@@ -2229,7 +2229,7 @@
   {
    "id": null,
    "path": "/copy-of-luna-220mm-front-rotor-upgrade-kit-for-talaria-mx3/",
-   "name": "LUNA 220mm Rear Rotor Upgrade Kit for Talaria MX3",
+   "name": "Luna 220 mm Rear Brake Rotor Upgrade Kit for Talaria Sting MX3",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 50,
@@ -2252,7 +2252,7 @@
   {
    "id": null,
    "path": "/copy-of-luna-220mm-front-rotor-upgrade-kit-for-talaria/",
-   "name": "LUNA 220mm Front Rotor Upgrade Kit for Surron",
+   "name": "Luna 220mm Front Brake Rotor Upgrade Kit for Sur-Ron Light Bee X",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 50,
@@ -2275,7 +2275,7 @@
   {
    "id": null,
    "path": "/copy-of-luna-220mm-rear-rotor-upgrade-kit-for-talaria-mx3/",
-   "name": "LUNA 220mm Rear Rotor Upgrade Kit for Sur-Ron",
+   "name": "Luna 220 mm Rear Brake Rotor Kit for Sur-Ron Light Bee X",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 50,
@@ -2298,7 +2298,7 @@
   {
    "id": null,
    "path": "/copy-of-luna-gator-seat-for-surron-vinyl/",
-   "name": "Luna Vinyl Seat for Talaria MX",
+   "name": "Luna Non-Slip Vinyl Seat for Talaria Sting MX3, MX4 and MX5",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 51.5,
@@ -2321,7 +2321,7 @@
   {
    "id": null,
    "path": "/copy-of-luna-pro-riser-handlebars-for-sur-ron-1/",
-   "name": "Luna Pro Riser Handlebars for Talaria",
+   "name": "Luna Pro 800 mm Aluminum Riser Handlebar for Talaria Sting and XXX",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 35,
@@ -2344,7 +2344,7 @@
   {
    "id": null,
    "path": "/copy-of-luna-pro-riser-handlebars-for-talaria/",
-   "name": "Luna 3.5 Inch Riser Handlebars",
+   "name": "Luna 3.5-Inch Riser Handlebar for Talaria, Sur-Ron and E Ride Pro",
    "brand": "Luna Cycle",
    "sku": "TALARIA-LUNA-HBAR3",
    "price": 35,
@@ -2390,7 +2390,7 @@
   {
    "id": null,
    "path": "/copy-of-luna-vinyl-seat-for-talaria/",
-   "name": "Talaria STING Gearbox Vent Tube Clip Bracket",
+   "name": "Talaria OEM Gearbox Vent Tube Retaining Bracket for Sting MX3 and MX4",
    "brand": "Luna Cycle",
    "sku": "TL-GRBX-VTBKT-MXS",
    "price": 1,
@@ -2436,7 +2436,7 @@
   {
    "id": null,
    "path": "/copy-of-surron-talaria-float-seat/",
-   "name": "Luna Float Seat for Talaria Sting (Gator Skin)",
+   "name": "Luna Float Seat for Talaria Sting — Gator-Print Vinyl",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 51.5,
@@ -2459,7 +2459,7 @@
   {
    "id": null,
    "path": "/copy-of-talaria-sting-battery-bracket/",
-   "name": "Talaria STING Raceplate",
+   "name": "Talaria Sting Front Number Plate for MX3, MX4 and MX5",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 8,
@@ -2482,7 +2482,7 @@
   {
    "id": null,
    "path": "/copy-of-talaria-sting-gearbox-vent-tube-clip-bracket/",
-   "name": "Talaria STING Battery Brackets",
+   "name": "Talaria OEM Battery Compartment Trim Brackets for Sting MX3 and MX4",
    "brand": "Luna Cycle",
    "sku": "TL-BATT-MBTST-MX",
    "price": 5,
@@ -2551,7 +2551,7 @@
   {
    "id": null,
    "path": "/custom-bbshd-cover/",
-   "name": "Custom BBSHD Cover",
+   "name": "Luna Custom UV-Printed Controller Housing for Bafang BBSHD",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 24.95,
@@ -2597,7 +2597,7 @@
   {
    "id": null,
    "path": "/custom-xt90-backpack-leash-cable-extender/",
-   "name": "Custom XT90 Backpack Leash / Cable Extender",
+   "name": "Luna Custom XT90 Battery Extension Cable for Backpack Batteries | Up to 5 Feet",
    "brand": "",
    "sku": "XT90-LEASH",
    "price": 21.95,
@@ -2666,7 +2666,7 @@
   {
    "id": null,
    "path": "/dnm-csd-seat-post-hidden-wire/",
-   "name": "DNM CSD SEAT POST (hidden wire)",
+   "name": "DNM CSD Internal Cable Dropper Seatpost | 31.6mm, 125mm Travel",
    "brand": "",
    "sku": "STPST-DNM-CSD",
    "price": 190,
@@ -2689,7 +2689,7 @@
   {
    "id": null,
    "path": "/dpc-240-control-pad/",
-   "name": "DPC 240 Control Pad",
+   "name": "DPC 240 Replacement Control Pad for Luna X1 and X2",
    "brand": "",
    "sku": "LUNA-X1-DASHPAD",
    "price": 15,
@@ -2712,7 +2712,7 @@
   {
    "id": null,
    "path": "/easy-wrap-led-light-for-front-and-rear/",
-   "name": "Easy Wrap LED Light for Front and Rear *",
+   "name": "Easy Wrap Silicone LED Bicycle Light",
    "brand": "",
    "sku": "",
    "price": 5,
@@ -2735,7 +2735,7 @@
   {
    "id": null,
    "path": "/ebike-101-soldering-iron/",
-   "name": "Ebike 101 Soldering Iron",
+   "name": "E-Bike 101 Electric Soldering Iron for Light Wiring Repairs",
    "brand": "",
    "sku": "SOLDERINGIRN",
    "price": 9.95,
@@ -2758,7 +2758,7 @@
   {
    "id": null,
    "path": "/eclipse-folder-gates-belt/",
-   "name": "Eclipse Folder Gates Belt",
+   "name": "Gates Carbon Drive CDX 132T Replacement Belt for Luna Eclipse Folder",
    "brand": "Luna Cycle",
    "sku": "LUNA-ECLIPSE-BELT",
    "price": 129.99,
@@ -2781,7 +2781,7 @@
   {
    "id": null,
    "path": "/eclipse-oem-throttle-with-hand-grips/",
-   "name": "Eclipse OEM Throttle with Hand Grips",
+   "name": "Luna Eclipse Folding E-Bike OEM Twist Throttle and Grip Set",
    "brand": "",
    "sku": "LUNA-ECLIPSE-THRTL",
    "price": 29,
@@ -2850,7 +2850,7 @@
   {
    "id": null,
    "path": "/eclipse-replacement-pedal-assist-sensor/",
-   "name": "Eclipse Replacement Pedal Assist Sensor",
+   "name": "Luna Eclipse Pedal Assist Sensor for Bafang Hub Drive",
    "brand": "",
    "sku": "LUNA-ECLIPSE-PASDISC",
    "price": 20,
@@ -2873,7 +2873,7 @@
   {
    "id": null,
    "path": "/eclipse-replacement-saddle/",
-   "name": "Eclipse Replacement Saddle",
+   "name": "Luna Eclipse Original Replacement Saddle",
    "brand": "",
    "sku": "LUNA-ECLIPSE-SDL",
    "price": 20,
@@ -2896,7 +2896,7 @@
   {
    "id": null,
    "path": "/eclipse-replacement-seatpost/",
-   "name": "Eclipse Replacement Seatpost",
+   "name": "Luna Eclipse Folding E-Bike Seatpost | 33.9 × 300 mm",
    "brand": "",
    "sku": "LUNA-ECLIPSE-SEATPOST",
    "price": 20,
@@ -2919,7 +2919,7 @@
   {
    "id": null,
    "path": "/eggrider-v2-bafang-bluetooth-display/",
-   "name": "EggRider V2 Bafang Bluetooth Display",
+   "name": "EggRider V2 Bluetooth OLED Display for Bafang BBS02 and BBSHD UART",
    "brand": "EGGRIDER",
    "sku": "BBSXX-EGGRIDER-DISP",
    "price": 99,
@@ -2942,7 +2942,7 @@
   {
    "id": null,
    "path": "/electricbike-multimeter-perfect-for-ebike/",
-   "name": "Slim Pocket Digital Multimeter UT120c",
+   "name": "UNI-T UT120C Auto-Ranging Pocket Digital Multimeter for E-Bike Diagnostics",
    "brand": "",
    "sku": "MLTIMTR-PCKT",
    "price": 18,
@@ -3041,7 +3041,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2774/17376/ETM-RTR-Factory_Sport_PSD_1000x__48947.1783374356.webp?compression=lossy"
@@ -3172,7 +3172,7 @@
   {
    "id": null,
    "path": "/fastace-fork-2-0-for-talaria-surron-with-custom-tuning/",
-   "name": "Fastace Fork 2.0 for Talaria/Surron",
+   "name": "FastAce ALX13RC 2.0 Fork for Talaria and Sur-Ron | Optional Luna Tuning",
    "brand": "",
    "sku": "TL-FSTF-FRKST-STING",
    "price": 599,
@@ -3218,7 +3218,7 @@
   {
    "id": null,
    "path": "/floating-rotor/",
-   "name": "Luna Floating Rotor For Surron (Per Set) *",
+   "name": "Luna 203mm Floating Brake Rotor Set for Sur-Ron | Front and Rear",
    "brand": "Luna Cycle",
    "sku": "SURON-LUNA-V2RTR-PAIR",
    "price": 69,
@@ -3264,7 +3264,7 @@
   {
    "id": null,
    "path": "/gasket-for-motor-core-for-bbshd/",
-   "name": "Gasket for Motor Core for BBSHD",
+   "name": "Bafang BBSHD Motor Core Gasket",
    "brand": "",
    "sku": "BBSHD-MTRCORE-GASKET",
    "price": 4.95,
@@ -3287,7 +3287,7 @@
   {
    "id": null,
    "path": "/gatorseat/",
-   "name": "Luna Float Seat for Sur-Ron (Gator Skin)",
+   "name": "Luna Float Seat – Gator Skin Vinyl for Sur-Ron Light Bee X and S",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 51.5,
@@ -3333,7 +3333,7 @@
   {
    "id": null,
    "path": "/gearsensor-for-bafang-mid-drives/",
-   "name": "Gearsensor for Bafang Mid Drives",
+   "name": "GearSensor Shift Sensor for Bafang BBS02 and BBSHD Mid-Drives",
    "brand": "",
    "sku": "",
    "price": 49.95,
@@ -3356,7 +3356,7 @@
   {
    "id": null,
    "path": "/generic-ebike-wiring-harness-with-julet-connectors/",
-   "name": "Generic Ebike Wiring Harness with Julet Connectors",
+   "name": "Golden Motor 9-Inch E-Bike Wiring Harness with Julet Connectors",
    "brand": "Golden Motor",
    "sku": "SNDR-HRNSS-04",
    "price": 8,
@@ -3379,7 +3379,7 @@
   {
    "id": null,
    "path": "/isis-bottom-bracket-for-fat-bike/",
-   "name": "ISIS Bottom Bracket for Fat BIke",
+   "name": "100 mm ISIS Bottom Bracket for Fat Bikes",
    "brand": "",
    "sku": "BBISIS-BASIC",
    "price": 44.95,
@@ -3402,7 +3402,7 @@
   {
    "id": null,
    "path": "/julet-waterproof-6-pin-connector/",
-   "name": "JULET Waterproof 6 Pin Connector",
+   "name": "JULET 6-Pin Threaded E-Bike Connector | IP66",
    "brand": "",
    "sku": "JULET",
    "price": 14.95,
@@ -3425,7 +3425,7 @@
   {
    "id": null,
    "path": "/kool-stop-disc-brake-pad-for-surron/",
-   "name": "Kool Stop Disc Brake Pad for Surron",
+   "name": "Kool-Stop E-Bike Brake Pads for Sur-Ron Light Bee | H03C Profile",
    "brand": "SUR-RON",
    "sku": "KS-BRKE-SKPDS-ALL",
    "price": 20,
@@ -3448,7 +3448,7 @@
   {
    "id": null,
    "path": "/kool-stop-disc-brake-pad-for-talaria/",
-   "name": "Kool Stop Disc Brake Pad for Talaria",
+   "name": "Kool-Stop E-Bike Brake Pads for Talaria Sting MX3 with matching stock calipers, MX4 and XXX",
    "brand": "Talaria",
    "sku": "",
    "price": 20,
@@ -3471,7 +3471,7 @@
   {
    "id": null,
    "path": "/kool-stop-for-luna-enduro-sram-guide-brake-pads/",
-   "name": "Kool Stop for Luna Enduro SRAM GUIDE Brake Pads",
+   "name": "Kool Stop E-Bike Brake Pads for SRAM Guide — Luna X1, X2, Z1 & Apollo",
    "brand": "Luna Cycle",
    "sku": "KS-BRKE-SKPDS-END",
    "price": 18,
@@ -3494,7 +3494,7 @@
   {
    "id": null,
    "path": "/latch-guard/",
-   "name": "Latch Guard and Battery Spacer for Seat Extender Kit",
+   "name": "Luna Latch Guard and Battery Spacer for the Sur-Ron Seat Extender Kit",
    "brand": "",
    "sku": "",
    "price": 7.77,
@@ -3517,7 +3517,7 @@
   {
    "id": null,
    "path": "/leather-float/",
-   "name": "Luna Float Seat for Sur-Ron (Deluxe Leather)",
+   "name": "Luna Deluxe Leather Float Seat for Sur-Ron Light Bee X and S",
    "brand": "Luna Cycle",
    "sku": "SURON-SEAT-LEATHER",
    "price": 75,
@@ -3540,7 +3540,7 @@
   {
    "id": null,
    "path": "/led-rechargeable-rear-bike-light/",
-   "name": "LED Rechargeable Rear Bike Light",
+   "name": "Sate-Lite LR-01 USB Rechargeable LED Rear Bicycle Light",
    "brand": "",
    "sku": "LIGHT-SL-RR",
    "price": 9.99,
@@ -3563,7 +3563,7 @@
   {
    "id": null,
    "path": "/lekkie-bling-ring-spacers-bbs02/",
-   "name": "LEKKIE Bling Ring Spacers for the BBSHD",
+   "name": "Lekkie 2 mm Bling Ring Spacer for Bafang BBSHD",
    "brand": "",
    "sku": "BBSHD-CRSPCR-LEK",
    "price": 2.95,
@@ -3586,7 +3586,7 @@
   {
    "id": null,
    "path": "/light-weight-carbon-fiber-seat/",
-   "name": "Light Weight Carbon Fiber Seat",
+   "name": "Luna Cycle Lightweight Carbon Fiber Bicycle Saddle with Center Cutout",
    "brand": "",
    "sku": "",
    "price": 30.99,
@@ -3609,7 +3609,7 @@
   {
    "id": null,
    "path": "/luna-2-piece-vortex-eclipse-for-talaria/",
-   "name": "Luna 2 Piece Vortex Eclipse for Talaria",
+   "name": "Luna Two-Piece Rear Sprocket Kit for Talaria Sting MX3 and MX4",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 95,
@@ -3632,7 +3632,7 @@
   {
    "id": null,
    "path": "/luna-750c-full-color-display-for-bbdhd-and-bbs02/",
-   "name": "Luna 750c Full Color Display for BBSHD and BBS02",
+   "name": "Luna Cycle 750C Horizontal Color Display for Bafang BBSHD and BBS02",
    "brand": "Luna Cycle",
    "sku": "BBSXX-DISP-LUNA750C",
    "price": 89.95,
@@ -3655,7 +3655,7 @@
   {
    "id": null,
    "path": "/luna-advanced-x2-5-60-volt-charger/",
-   "name": "Luna Advanced X2.5 60 Volt Charger",
+   "name": "Luna X2.5 Advanced 60V Battery Charger | Adjustable Charging, 67.2V Output",
    "brand": "Luna Cycle",
    "sku": "CHRGR-60-LUNA-JUL",
    "price": 130,
@@ -3678,7 +3678,7 @@
   {
    "id": null,
    "path": "/luna-babe-replacement-gates-carbon-cdx-belt/",
-   "name": "Luna BABE Replacement Gates Carbon CDX Belt",
+   "name": "Gates Carbon Drive CDX 120T Replacement Belt for Luna BABE",
    "brand": "Luna Cycle",
    "sku": "BABE-GATES-BELT",
    "price": 65,
@@ -3701,7 +3701,7 @@
   {
    "id": null,
    "path": "/luna-bafang-upgrade-thumb-throttle/",
-   "name": "Luna Bafang Upgrade Thumb Throttle",
+   "name": "Luna Compact Thumb Throttle for Bafang BBS02 and BBSHD",
    "brand": "",
    "sku": "BBSXX-THMB-UU",
    "price": 17,
@@ -3724,7 +3724,7 @@
   {
    "id": null,
    "path": "/luna-banana-bike-kickstand/",
-   "name": "Luna Banana Bike Kickstand",
+   "name": "Luna Banana Adjustable E-Bike Kickstand with Rubber Foot",
    "brand": "Luna Cycle",
    "sku": "KCKSTAND-RCKUS",
    "price": 28,
@@ -3770,7 +3770,7 @@
   {
    "id": null,
    "path": "/luna-bbshd-130bcd-spider-chainring-adapter/",
-   "name": "Luna BBSHD 130bcd Spider Chainring Adapter",
+   "name": "Luna 130 mm BCD Chainring Spider Adapter for Bafang BBSHD",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 50,
@@ -3793,7 +3793,7 @@
   {
    "id": null,
    "path": "/luna-belt-drive-for-the-sur-ron-replacement-sprockets/",
-   "name": "Luna Belt Drive for the Sur-Ron Replacement Sprockets",
+   "name": "Luna Sur-Ron Belt Drive Replacement Pulleys | 22T or 63T",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 30,
@@ -3816,7 +3816,7 @@
   {
    "id": null,
    "path": "/luna-carbon-fiber-and-titanium-pedals/",
-   "name": "Luna Carbon Fiber and Titanium Pedals",
+   "name": "Luna Carbon Fiber Flat Pedals with Titanium Spindles | 214g Pair",
    "brand": "Luna Cycle",
    "sku": "LUNA-CFPDL-RED",
    "price": 79,
@@ -3839,7 +3839,7 @@
   {
    "id": null,
    "path": "/luna-chain-wear-tool/",
-   "name": "Luna Chain Wear Tool",
+   "name": "Luna Cycle Bicycle Chain Wear Gauge | Dual-Sided Chain Checker",
    "brand": "Luna Cycle",
    "sku": "CHNWR-LUNA",
    "price": 3.5,
@@ -3862,7 +3862,7 @@
   {
    "id": null,
    "path": "/luna-chainring-adapter-for-bafang-bbs02/",
-   "name": "Luna Chainring Adapter for Bafang BBS02",
+   "name": "Luna Chainring Adapter for Bafang BBS01 & BBS02",
    "brand": "Luna Cycle",
    "sku": "BBS02-CRA-4BOLT2",
    "price": 16,
@@ -3885,7 +3885,7 @@
   {
    "id": null,
    "path": "/luna-charger-36v-advanced-210w-ebike-charger/",
-   "name": "Luna Charger 36v Advanced 210w Ebike Charger",
+   "name": "Luna Advanced 36V 210W Lithium Charger | Adjustable Charge Limit, XT60",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 99.95,
@@ -3931,7 +3931,7 @@
   {
    "id": null,
    "path": "/luna-charger-52v-advanced-300w-ebike-charger/",
-   "name": "Luna Charger 52V Advanced 300W Ebike Charger",
+   "name": "Luna Advanced 300W Smart Charger, 52V (14S), Adjustable Charge Level and Speed",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 99.95,
@@ -3954,7 +3954,7 @@
   {
    "id": null,
    "path": "/luna-charger-60v-450w-5-amp-ebike-charger/",
-   "name": "Luna Charger 60V 450W 5 amp Ebike Charger",
+   "name": "Luna 60V 5A Lithium Battery Charger | 16S, 67.2V Output",
    "brand": "Luna Cycle",
    "sku": "CHRGR-60-LUNA",
    "price": 99.95,
@@ -3977,7 +3977,7 @@
   {
    "id": null,
    "path": "/luna-cnc-brake-adapter-for-220mm-disc-brake/",
-   "name": "LUNA CNC Brake Adapter for 220mm Disc Brake",
+   "name": "Luna CNC 203mm to 220mm Brake Caliper Adapter for Talaria",
    "brand": "Luna Cycle",
    "sku": "LUNA-CNCBRKADPTR-220",
    "price": 15,
@@ -4000,7 +4000,7 @@
   {
    "id": null,
    "path": "/luna-cnc-brake-levers-for-talaria-sur-ron/",
-   "name": "LUNA CNC Brake Levers for Talaria / Sur-Ron",
+   "name": "Luna CNC Folding Brake Lever Set | Sur-Ron & Talaria Version A",
    "brand": "Luna Cycle",
    "sku": "LUNA-BRAKE-LVRONLY",
    "price": 60,
@@ -4023,7 +4023,7 @@
   {
    "id": null,
    "path": "/luna-cnc-chamfered-rear-suspension-linkage-riser-upgrade/",
-   "name": "LUNA CNC Chamfered Rear Suspension Linkage Riser Upgrade",
+   "name": "Luna CNC 1.5-Inch Suspension Riser — Sur-Ron LBX / Segway X160 & X260",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 29,
@@ -4046,7 +4046,7 @@
   {
    "id": null,
    "path": "/luna-cnc-chamfered-talaria-display-holder/",
-   "name": "LUNA CNC Chamfered Talaria Display Holder",
+   "name": "Luna CNC Aluminum Display Holder for Talaria MX4, MX5, XXX and XXX Pro",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 45,
@@ -4069,7 +4069,7 @@
   {
    "id": null,
    "path": "/luna-cnc-dash-relocator-for-surron/",
-   "name": "LUNA CNC Dash Relocator for Surron",
+   "name": "Luna CNC Center Display Mount for Sur-Ron Light Bee X",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 25,
@@ -4092,7 +4092,7 @@
   {
    "id": null,
    "path": "/luna-cnc-extendable-kickstand-for-surron/",
-   "name": "LUNA CNC Extendable Kickstand for Surron",
+   "name": "Luna Adjustable CNC Kickstand for Sur-Ron Light Bee X with Oversized Wheels",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 75,
@@ -4115,7 +4115,7 @@
   {
    "id": null,
    "path": "/luna-cnc-extendable-kickstand-for-talaria/",
-   "name": "LUNA CNC Extendable Kickstand for Talaria",
+   "name": "Luna CNC Adjustable Kickstand for Talaria Sting MX3, MX4 and XXX",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 75,
@@ -4138,7 +4138,7 @@
   {
    "id": null,
    "path": "/luna-cnc-footpeg-brackets-for-surron-x/",
-   "name": "LUNA CNC Footpeg Brackets for Surron X",
+   "name": "Luna Adjustable CNC Footpeg Brackets for Sur-Ron Light Bee X – Pair",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 60,
@@ -4161,7 +4161,7 @@
   {
    "id": null,
    "path": "/luna-cnc-footpegs-for-surron/",
-   "name": "LUNA CNC Footpegs for Surron",
+   "name": "Luna Wide CNC 7075 Aluminum Footpegs for Sur-Ron – Pair",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 55,
@@ -4184,7 +4184,7 @@
   {
    "id": null,
    "path": "/luna-cnc-footpegs-for-talaria/",
-   "name": "LUNA CNC Footpegs for Talaria",
+   "name": "Luna CNC 7075 Aluminum Footpeg Set for Talaria Sting, XXX and Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 55,
@@ -4207,7 +4207,7 @@
   {
    "id": null,
    "path": "/luna-cnc-seat-riser-kit/",
-   "name": "LUNA CNC Seat Riser Kit",
+   "name": "Luna CNC Seat Riser Kit for Sur-Ron Light Bee X and Segway X160/X260",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 75,
@@ -4230,7 +4230,7 @@
   {
    "id": null,
    "path": "/luna-cnc-sur-ron-tracker-holder/",
-   "name": "LUNA CNC Sur-Ron Tracker Holder",
+   "name": "Luna CNC Apple AirTag Holder | Sur-Ron Horn Mount",
    "brand": "Luna Cycle",
    "sku": "LUNA-SURONTRCKR-BLU",
    "price": 27,
@@ -4253,7 +4253,7 @@
   {
    "id": null,
    "path": "/luna-cnc-talaria-seat-riser-kit/",
-   "name": "LUNA CNC TALARIA Seat Riser Kit",
+   "name": "Luna CNC 1.75-Inch Seat Riser Kit for Talaria Sting",
    "brand": "Luna Cycle",
    "sku": "TALARIA-LUNA-CNCSEATXTENDER-BLK",
    "price": 98,
@@ -4276,7 +4276,7 @@
   {
    "id": null,
    "path": "/luna-cycle-cree-front-bike-light-handlebar-mount/",
-   "name": "Luna Cycle CREE Front Bike Light Handlebar Mount",
+   "name": "Luna Cycle CREE USB Rechargeable LED Headlight with Handlebar Mount",
    "brand": "Luna Cycle",
    "sku": "LIGHT-SL-FRNT",
    "price": 27.5,
@@ -4299,7 +4299,7 @@
   {
    "id": null,
    "path": "/luna-cycle-ebike-tool-kit/",
-   "name": "Luna Cycle Ebike Tool Kit",
+   "name": "Luna Cycle 21-Piece Bicycle and E-Bike Repair Tool Kit with Carrying Case",
    "brand": "Luna Cycle",
    "sku": "LUNA-TOOLKIT",
    "price": 48,
@@ -4322,7 +4322,7 @@
   {
    "id": null,
    "path": "/luna-cycle-watt-meter/",
-   "name": "Luna Cycle Watt Meter",
+   "name": "Luna Cycle Inline Watt Meter | 52V E-Bikes with XT90 Connectors",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 29.95,
@@ -4345,7 +4345,7 @@
   {
    "id": null,
    "path": "/luna-deluxe-16-complete-moto-set-upgrade-for-sur-ron/",
-   "name": "LUNA Deluxe 16 Complete Moto Set Upgrade for Sur-Ron",
+   "name": "Luna Deluxe 16-Inch Supermoto Wheel Set with Tires for Sur-Ron Light Bee X",
    "brand": "",
    "sku": "",
    "price": 550,
@@ -4368,7 +4368,7 @@
   {
    "id": null,
    "path": "/luna-deluxe-16-complete-moto-set-upgrade-for-talaria/",
-   "name": "LUNA Deluxe 16 Complete Moto Set Upgrade for Talaria",
+   "name": "Luna Deluxe 16-Inch Supermoto Wheel Set for Talaria Sting MX3, MX4 and XXX",
    "brand": "",
    "sku": "",
    "price": 550,
@@ -4437,7 +4437,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-40-tooth-one-piece-chainring/",
-   "name": "Luna Eclipse 40 Tooth One Piece ChainRing",
+   "name": "Luna Eclipse 40T One-Piece Chainring for BBSHD",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 84.95,
@@ -4460,7 +4460,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-48t-chain-ring-for-the-bbshd/",
-   "name": "Luna Eclipse 48T Chain Ring for the BBSHD",
+   "name": "Luna Eclipse 48T Two-Piece Chainring for Bafang BBSHD",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 89.95,
@@ -4483,7 +4483,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-battery-cradle/",
-   "name": "Luna Eclipse Battery Cradle",
+   "name": "Luna Eclipse Folding E-Bike Battery Cradle with XT60 Connector",
    "brand": "",
    "sku": "LUNA-ECLIPSE-CRDL",
    "price": 25,
@@ -4506,7 +4506,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-chain-ring-for-the-bbshd-face-only/",
-   "name": "Luna Eclipse Chain Ring For the BBSHD (Face Only)",
+   "name": "Luna Eclipse Replacement Chainring Face for Bafang BBSHD",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 59.95,
@@ -4529,7 +4529,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-chainring-for-the-bbshd/",
-   "name": "Luna Eclipse ChainRing for the BBSHD",
+   "name": "Luna Eclipse Two-Piece Chainring for Bafang BBSHD | 42T or 48T",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 89.95,
@@ -4598,7 +4598,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-folder-controller/",
-   "name": "Luna Eclipse Folder Controller",
+   "name": "Luna Eclipse Folding E-Bike Replacement Hub Motor Controller",
    "brand": "Luna Cycle",
    "sku": "LUNA-ECLIPSE-CNTRL",
    "price": 99.95,
@@ -4644,7 +4644,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-replacement-front-gates-carbon-cdx-chainring/",
-   "name": "Luna ECLIPSE Replacement Front Gates Carbon CDX Chainring",
+   "name": "Gates Carbon Drive CDX Front Belt Sprocket for Luna Eclipse Folder",
    "brand": "",
    "sku": "LUNA-ECLIPSE-CR",
    "price": 85,
@@ -4667,7 +4667,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-replacement-gates-rear-sprocket/",
-   "name": "Luna ECLIPSE Replacement Gates Rear Sprocket",
+   "name": "Luna Eclipse Gates 20T Splined Rear Sprocket",
    "brand": "",
    "sku": "LUNA-ECLIPSE-RR-SPRCKT",
    "price": 85,
@@ -4690,7 +4690,7 @@
   {
    "id": null,
    "path": "/luna-enduro-replacement-wheel-assembly/",
-   "name": "LUNA Enduro Replacement Wheel Assembly",
+   "name": "Luna 27.5-Inch Replacement Wheel for X1, X2, Z1 and Apollo Enduro E-Bikes",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 180,
@@ -4713,7 +4713,7 @@
   {
    "id": null,
    "path": "/luna-fixed-motor-removal-tool/",
-   "name": "Luna Fixed Motor Removal Tool",
+   "name": "Luna Fixed Stealth Motor Opening Wrench",
    "brand": "Luna Cycle",
    "sku": "FIXED-WRENCH",
    "price": 65,
@@ -4736,7 +4736,7 @@
   {
    "id": null,
    "path": "/luna-fixed-planetary-gear-assembly/",
-   "name": "Luna FIXED Planetary Gear Assembly",
+   "name": "Luna Fixed Stealth Planetary Motor Gear Assembly",
    "brand": "",
    "sku": "FIXED-GEAR",
    "price": 45,
@@ -4759,7 +4759,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-bare-motor/",
-   "name": "Luna FIXED Replacement Bare Motor",
+   "name": "Luna Fixed Stealth Replacement Torque-Sensing Mid-Drive Motor",
    "brand": "Luna Cycle",
    "sku": "FIXED-MTR",
    "price": 425,
@@ -4782,7 +4782,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-battery/",
-   "name": "Luna FIXED Replacement Battery",
+   "name": "Luna Fixed Stealth 36V 7Ah Internal Replacement Battery",
    "brand": "Luna Cycle",
    "sku": "36-FIXED-7-GA",
    "price": 400,
@@ -4874,7 +4874,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-front-gates-carbon-cdx-chainring/",
-   "name": "Luna FIXED Replacement Front Gates Carbon CDX Chainring",
+   "name": "Gates Carbon Drive CDX 55T Front Belt Sprocket for Luna Fixed",
    "brand": "Luna Cycle",
    "sku": "FIXED-CR-FRNT",
    "price": 75,
@@ -4897,7 +4897,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-front-spoke/",
-   "name": "Luna FIXED Replacement FRONT Spoke",
+   "name": "Luna Fixed Front Spoke — 277 mm, 13G",
    "brand": "",
    "sku": "FIXED-FRNT-SPOKE",
    "price": 3,
@@ -4920,7 +4920,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-gates-carbon-cdx-belt/",
-   "name": "Luna FIXED Replacement Gates Carbon CDX Belt",
+   "name": "Gates Carbon Drive CDX 120T Replacement Belt for Luna Fixed",
    "brand": "Luna Cycle",
    "sku": "FIXED-GATES-BELT",
    "price": 45,
@@ -4966,7 +4966,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-gear-shifter/",
-   "name": "Luna FIXED Replacement Gear Shifter",
+   "name": "Shimano Nexus 3-Speed Twist Shifter for Luna Fixed",
    "brand": "",
    "sku": "FIXED-SHFTR",
    "price": 24,
@@ -4989,7 +4989,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-handlebar/",
-   "name": "Luna FIXED Replacement Handlebar",
+   "name": "Luna Fixed Replacement Handlebar",
    "brand": "",
    "sku": "FIXED-HANDLEBAR",
    "price": 25,
@@ -5012,7 +5012,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-headset/",
-   "name": "Luna FIXED Replacement Headset",
+   "name": "Luna Fixed Stealth Tapered Headset with Sealed Bearings",
    "brand": "",
    "sku": "FIXED-HDST",
    "price": 35,
@@ -5035,7 +5035,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-hydraulic-disc-brake-lever-caliper/",
-   "name": "Luna FIXED Replacement Hydraulic Disc Brake Lever/Caliper",
+   "name": "Luna Fixed Replacement Hydraulic Disc Brake Lever and Caliper | Front or Rear",
    "brand": "",
    "sku": "",
    "price": 75,
@@ -5058,7 +5058,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-pedals/",
-   "name": "Luna FIXED Replacement Pedals",
+   "name": "Luna Fixed Stealth Replacement Flat Platform Pedals",
    "brand": "Luna Cycle",
    "sku": "FIXED-LUNA-PDL",
    "price": 9.5,
@@ -5081,7 +5081,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-rear-spoke/",
-   "name": "Luna FIXED Replacement REAR Spoke",
+   "name": "Luna Fixed Stealth Rear Wheel Spoke | 274mm 13G",
    "brand": "",
    "sku": "FIXED-RR-SPOKE",
    "price": 3,
@@ -5104,7 +5104,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-saddle/",
-   "name": "Luna FIXED Replacement Saddle",
+   "name": "Selle Royal Essenza+ Replacement Saddle for Luna Fixed",
    "brand": "",
    "sku": "FIXED-SDL",
    "price": 35,
@@ -5127,7 +5127,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-seatclamp/",
-   "name": "Luna FIXED Replacement Seatclamp",
+   "name": "Luna Fixed Stealth Bolt-On Seatpost Clamp",
    "brand": "",
    "sku": "FIXED-STCLMP",
    "price": 18,
@@ -5150,7 +5150,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-seatpost/",
-   "name": "Luna FIXED Replacement Seatpost",
+   "name": "Luna Fixed Stealth Rigid Replacement Seatpost | 30.9mm",
    "brand": "",
    "sku": "FIXED-STPST",
    "price": 35,
@@ -5173,7 +5173,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-speedo-and-magnet/",
-   "name": "Luna FIXED Replacement Speedo and Magnet",
+   "name": "Luna Fixed Stealth Speed Sensor & Magnet",
    "brand": "",
    "sku": "FIXED-SPEEDO",
    "price": 25,
@@ -5196,7 +5196,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-stem/",
-   "name": "Luna FIXED Replacement Stem",
+   "name": "Luna FIXED Stealth 60mm Replacement Handlebar Stem",
    "brand": "",
    "sku": "FIXED-STEM",
    "price": 35,
@@ -5219,7 +5219,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-torque-sensor/",
-   "name": "Luna FIXED Replacement Torque Sensor",
+   "name": "Luna FIXED Stealth Replacement Torque Sensor BFL2143",
    "brand": "Luna Cycle",
    "sku": "FIXED-TRQSNSR",
    "price": 75,
@@ -5265,7 +5265,7 @@
   {
    "id": null,
    "path": "/luna-floating-rotor-for-the-sur-ron-per-set/",
-   "name": "Luna Floating Rotor for the Sur-Ron (per set)",
+   "name": "Luna 220 mm Floating Brake Rotor Set | Sur-Ron X Black Edition",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 115,
@@ -5288,7 +5288,7 @@
   {
    "id": null,
    "path": "/luna-floating-rotor-for-the-talaria-per-set/",
-   "name": "Luna Floating Rotor for the Talaria (per set)",
+   "name": "Luna 220mm Floating Brake Rotor Set for Talaria MX3, MX4 and XXX",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 115,
@@ -5311,7 +5311,7 @@
   {
    "id": null,
    "path": "/luna-front-racing-plate-for-surron-mx/",
-   "name": "Luna Front Racing Plate for Surron MX",
+   "name": "Luna Front Number Plate for Sur-Ron MX – Random Two-Digit Number",
    "brand": "Luna Cycle",
    "sku": "SURRON-FRNTPLATE",
    "price": 10,
@@ -5334,7 +5334,7 @@
   {
    "id": null,
    "path": "/luna-full-color-display-860c-with-removable-selector/",
-   "name": "LUNA Full Color Display 860c With Removable Selector",
+   "name": "Luna 860C UART Color Display for Bafang BBS02, BBSHD and M620 Ultra",
    "brand": "Luna Cycle",
    "sku": "BBSXX-DISP-LUNA860C",
    "price": 105,
@@ -5357,7 +5357,7 @@
   {
    "id": null,
    "path": "/luna-full-color-display-dpc-18-for-the-bbs02-and-bbshd/",
-   "name": "Luna Full Color Display DPC-18 For the BBS02 and BBSHD",
+   "name": "Luna Cycle DPC-18 Color Display for Bafang BBS01, BBS02 and BBSHD",
    "brand": "Luna Cycle",
    "sku": "BBSXX-DISP-LUNADPC18",
    "price": 99.95,
@@ -5403,7 +5403,7 @@
   {
    "id": null,
    "path": "/luna-heavy-duty-adjustable-surron-peg-bracer/",
-   "name": "LUNA Heavy Duty Adjustable Surron Peg Bracer",
+   "name": "Luna Heavy-Duty Adjustable Footpeg Brace for Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 21,
@@ -5426,7 +5426,7 @@
   {
    "id": null,
    "path": "/luna-leather-hand-stitched-ebike-grips/",
-   "name": "Luna Suede Leather Grips",
+   "name": "Luna Hand-Stitched Suede Leather Lock-On Grips for Bicycles and E-Bikes",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 15,
@@ -5449,7 +5449,7 @@
   {
    "id": null,
    "path": "/luna-lumenator/",
-   "name": "Luna Lumenator",
+   "name": "Luna Lumenator Integrated Headlight and Color Display for Bafang UART Motors",
    "brand": "",
    "sku": "LIGHT-LUNA-LUMENATOR",
    "price": 143,
@@ -5472,7 +5472,7 @@
   {
    "id": null,
    "path": "/luna-m600-replacement-display-dpc240/",
-   "name": "LUNA M600 Replacement Display DPC240",
+   "name": "Bafang DPC240 Replacement Display for Luna X1 and X2 M600",
    "brand": "",
    "sku": "LUNA-X1-DASH",
    "price": 70,
@@ -5495,7 +5495,7 @@
   {
    "id": null,
    "path": "/luna-m600-replacement-harness/",
-   "name": "Luna M600 Replacement Harness",
+   "name": "Bafang M600 44-Inch Display and Throttle Harness for Luna X1 and Babe",
    "brand": "Bafang",
    "sku": "M600-HRNSS",
    "price": 45,
@@ -5518,7 +5518,7 @@
   {
    "id": null,
    "path": "/luna-m600-replacement-speedometer/",
-   "name": "Luna M600 Replacement Speedometer",
+   "name": "Bafang M600 Replacement Wheel Speed Sensor for Luna X1 and BABE",
    "brand": "Bafang",
    "sku": "M600-SPEEDO",
    "price": 25,
@@ -5541,7 +5541,7 @@
   {
    "id": null,
    "path": "/luna-m600-silent-gear/",
-   "name": "Luna M600 Silent Gear",
+   "name": "Luna Silent PEEK Reduction Gear for Bafang M600",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 100,
@@ -5564,7 +5564,7 @@
   {
    "id": null,
    "path": "/luna-m600-stock-steel-gear/",
-   "name": "Luna M600 Stock Steel Gear",
+   "name": "Steel Reduction Gear for Bafang M600 Motors",
    "brand": "Luna Cycle",
    "sku": "M600-STEEL-GEAR",
    "price": 50,
@@ -5587,7 +5587,7 @@
   {
    "id": null,
    "path": "/luna-mighty-mini-30-tooth-bbshd-chainring/",
-   "name": "Luna Mighty-Mini 30 Tooth BBSHD ChainRing",
+   "name": "Luna Mighty Mini 30T Chainring for Bafang BBSHD",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 55.95,
@@ -5633,7 +5633,7 @@
   {
    "id": null,
    "path": "/luna-mighty-mini-bbs02-30-tooth-chain-ring/",
-   "name": "Luna Mighty Mini BBS02 30 Tooth Chain Ring",
+   "name": "Luna Mighty Mini 30T Chainring for Bafang BBS02",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 55.95,
@@ -5656,7 +5656,7 @@
   {
    "id": null,
    "path": "/luna-mountain-bikes-replacement-pedals/",
-   "name": "LUNA Mountain Bikes Replacement Pedals",
+   "name": "Luna Alloy Platform Pedals for Mountain Bikes | 9/16-Inch",
    "brand": "Luna Cycle",
    "sku": "LUNA-ENDURO-PDLS",
    "price": 25,
@@ -5679,7 +5679,7 @@
   {
    "id": null,
    "path": "/luna-narrow-wide-104-bcd-42t-chainring/",
-   "name": "Luna Narrow Wide 104 BCD 42T Chainring",
+   "name": "Luna 42T Narrow-Wide Chainring | 104 BCD Four-Bolt",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 34.95,
@@ -5702,7 +5702,7 @@
   {
    "id": null,
    "path": "/luna-one-bbshd-36-tooth-chainring/",
-   "name": "Luna One BBSHD 36 Tooth Chainring",
+   "name": "Luna One 36T Chainring for Bafang BBSHD",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 67.95,
@@ -5748,7 +5748,7 @@
   {
    "id": null,
    "path": "/luna-rear-cnc-mud-flap/",
-   "name": "LUNA Rear CNC Mud Flap",
+   "name": "Luna Rear Shock Mud Flap with CNC Aluminum Trim for Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 30,
@@ -5771,7 +5771,7 @@
   {
    "id": null,
    "path": "/luna-rear-suspension-triangle-linkage-upgrade/",
-   "name": "LUNA Rear Suspension Triangle Linkage Upgrade",
+   "name": "Luna CNC Rear Suspension Triangle Linkage for Sur-Ron LBX & Segway X160/X260",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 45,
@@ -5794,7 +5794,7 @@
   {
    "id": null,
    "path": "/luna-rear-suspension-triangle/",
-   "name": "LUNA Rear Suspension Triangle",
+   "name": "Luna Rear Suspension Triangle for Sur-Ron Light Bee X & Segway X160/X260",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 29,
@@ -5817,7 +5817,7 @@
   {
    "id": null,
    "path": "/luna-replacement-m600-mid-drive-bare-motor/",
-   "name": "LUNA Replacement m600 Mid Drive Bare Motor",
+   "name": "Bafang M600 Replacement Mid-Drive Motor for Luna X1 and BABE",
    "brand": "Bafang",
    "sku": "M600-MTR",
    "price": 675,
@@ -5840,7 +5840,7 @@
   {
    "id": null,
    "path": "/luna-solder-sleeve-variety-pack/",
-   "name": "Luna Solder Sleeve Variety Pack",
+   "name": "Luna Heat-Shrink Solder Sleeve Kit for E-Bike Wiring | 50 Pieces",
    "brand": "Luna Cycle",
    "sku": "SLDRSLEEVE",
    "price": 17,
@@ -5863,7 +5863,7 @@
   {
    "id": null,
    "path": "/luna-suede-half-hand-grips/",
-   "name": "Luna Suede Half Hand Grips *",
+   "name": "Luna Suede or Leather Grips for Half-Twist Throttles",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 15,
@@ -5886,7 +5886,7 @@
   {
    "id": null,
    "path": "/luna-surron-belt-drive-upgrade-kit/",
-   "name": "Luna Surron Belt Drive Upgrade Kit",
+   "name": "Luna Gates Carbon Belt Drive Conversion Kit for Sur-Ron Light Bee X",
    "brand": "Luna Cycle",
    "sku": "LUNA-SURRON-BELTKIT",
    "price": 269,
@@ -5909,7 +5909,7 @@
   {
    "id": null,
    "path": "/luna-surron-chain-guard/",
-   "name": "Luna Surron Chain Guard",
+   "name": "Luna Reinforced 3D-Printed Rear Chain Guard for Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 12,
@@ -5932,7 +5932,7 @@
   {
    "id": null,
    "path": "/luna-surron-stainless-steel-bash-guard-v1-with-beauty-plate/",
-   "name": "Luna Surron Stainless Steel Bash Guard v1 with Beauty Plate",
+   "name": "Luna V1 Stainless Steel Bash Guard with Beauty Plate for Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 59,
@@ -5955,7 +5955,7 @@
   {
    "id": null,
    "path": "/luna-surron-stainless-steel-bash-guard/",
-   "name": "Luna Surron Stainless Steel Bash Guard",
+   "name": "Luna V2 Heavy-Duty 3 mm Stainless Steel Bash Guard for Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 59,
@@ -5978,7 +5978,7 @@
   {
    "id": null,
    "path": "/luna-surron-upgraded-front-hub/",
-   "name": "Luna Surron Upgraded Front Hub",
+   "name": "Luna CNC 36-Hole Front Hub for Sur-Ron X and MX, Talaria MX3, MX4 and XXX",
    "brand": "Luna Cycle",
    "sku": "SURON-LUNAHUB-FRNT",
    "price": 59,
@@ -6001,7 +6001,7 @@
   {
    "id": null,
    "path": "/luna-surron-upgraded-rear-hub/",
-   "name": "Luna Surron Upgraded Rear Hub",
+   "name": "Luna CNC 36-Hole Dual-Pattern Rear Hub for Sur-Ron X and MX",
    "brand": "Luna Cycle",
    "sku": "SURON-LUNAHUB-REAR",
    "price": 79,
@@ -6024,7 +6024,7 @@
   {
    "id": null,
    "path": "/luna-surron-upgraded-rear-spring-550-650-pounds/",
-   "name": "LUNA Surron Upgraded Rear Spring (550-650 pounds)",
+   "name": "Luna Upgraded Rear Shock Spring for Sur-Ron Light Bee X – DNM and KKE",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 35,
@@ -6047,7 +6047,7 @@
   {
    "id": null,
    "path": "/luna-thin-bicycle-bell/",
-   "name": "Luna Thin Bicycle Bell",
+   "name": "Luna Slim Handlebar Bell for Bicycles and E-Bikes",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 11.95,
@@ -6070,7 +6070,7 @@
   {
    "id": null,
    "path": "/luna-threaded-bb-adapter-for-niner-eccentric-bottom-brackets/",
-   "name": "Luna Threaded BB Adapter for Niner Eccentric Bottom Brackets",
+   "name": "Luna 55 mm Niner Eccentric Bottom Bracket Adapter for Bafang BBSHD and BBS02",
    "brand": "Luna Cycle",
    "sku": "BB-NINER-THRDED",
    "price": 50,
@@ -6093,7 +6093,7 @@
   {
    "id": null,
    "path": "/luna-x-enduro-replacement-battery-lock-and-keys/",
-   "name": "Luna X Enduro Replacement Battery Lock and Keys",
+   "name": "Luna X1 and X2 Enduro Replacement Battery Lock with Keys",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 15,
@@ -6116,7 +6116,7 @@
   {
    "id": null,
    "path": "/luna-x1-and-x2-enduro-short-crank-arms/",
-   "name": "LUNA X1 and X2 Enduro Short Crank Arms",
+   "name": "Luna 150mm Short Crank Arms for X1 and X2 Enduro M600",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-CRNKARM-SHRT",
    "price": 70,
@@ -6139,7 +6139,7 @@
   {
    "id": null,
    "path": "/luna-x1-and-x2-replacement-skid-plate/",
-   "name": "LUNA X1 and X2 Replacement Skid Plate",
+   "name": "Luna X1 and X2 Enduro Replacement Motor Skid Plate",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-SKIDPLATE",
    "price": 35,
@@ -6162,7 +6162,7 @@
   {
    "id": null,
    "path": "/luna-x1-and-x2-replacement-stem/",
-   "name": "LUNA X1 and X2 Replacement Stem",
+   "name": "Luna Aluminum Handlebar Stem for X1 and X2 Enduro",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-STEM",
    "price": 15,
@@ -6185,7 +6185,7 @@
   {
    "id": null,
    "path": "/luna-x1-battery-cradle/",
-   "name": "LUNA X1 Battery Cradle",
+   "name": "Luna X1 Enduro Battery Cradle | Upper or Lower (XT60 on Lower Only)",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 19,
@@ -6208,7 +6208,7 @@
   {
    "id": null,
    "path": "/luna-x1-lower-shock-assembly/",
-   "name": "Luna X1 Lower Shock Assembly",
+   "name": "Luna X1 Enduro Lower Rear Shock Mounting Hardware Kit",
    "brand": "Luna Cycle",
    "sku": "M600-FRME-LNKGE-X1",
    "price": 38,
@@ -6231,7 +6231,7 @@
   {
    "id": null,
    "path": "/luna-x1-replacement-38t-chainring/",
-   "name": "LUNA X1 Replacement 38T ChainRing",
+   "name": "SRAM Eagle 38T 104 BCD Chainring for Luna X1 Enduro",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-CR-38T",
    "price": 12,
@@ -6254,7 +6254,7 @@
   {
    "id": null,
    "path": "/luna-x1-replacement-battery/",
-   "name": "LUNA X1 Replacement Battery",
+   "name": "Luna X1 Enduro Replacement Battery | 48V 13.5Ah",
    "brand": "Luna Cycle",
    "sku": "48-FSX1-13.5-GA",
    "price": 550,
@@ -6277,7 +6277,7 @@
   {
    "id": null,
    "path": "/luna-x1-titanium-dress-up-kit/",
-   "name": "LUNA X1 Titanium Dress Up Kit",
+   "name": "Luna X1 Enduro Titanium Shock and Suspension Pivot Bolt Kit",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-TIKIT",
    "price": 95,
@@ -6300,7 +6300,7 @@
   {
    "id": null,
    "path": "/luna-x1-x2-replacement-headset/",
-   "name": "LUNA X1-X2 Replacement Headset",
+   "name": "Luna X1 and X2 Replacement Headset | 44/56 mm",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-HDSET",
    "price": 20,
@@ -6323,7 +6323,7 @@
   {
    "id": null,
    "path": "/luna-x2-and-x1-crank-bolt/",
-   "name": "LUNA X2 and X1 Crank Bolt",
+   "name": "Luna M600 Crank Arm Bolt for X1 and X2 | Single",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-CRNKBOLT",
    "price": 4,
@@ -6346,7 +6346,7 @@
   {
    "id": null,
    "path": "/luna-x2-and-x1-pivot-bolt-set/",
-   "name": "LUNA X2 and X1 Pivot Bolt Set",
+   "name": "Luna X1, X2 & Z1 Replacement Pivot Bolt Set",
    "brand": "Luna Cycle",
    "sku": "EN-FRME-PIVST-X2",
    "price": 15,
@@ -6369,7 +6369,7 @@
   {
    "id": null,
    "path": "/luna-x2-and-x1-replacement-handlebars/",
-   "name": "LUNA X2 and X1 Replacement Handlebars",
+   "name": "Luna Replacement Mountain Bike Handlebar for X1 and X2",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-HANDLEBAR",
    "price": 55,
@@ -6392,7 +6392,7 @@
   {
    "id": null,
    "path": "/luna-x2-and-x1-replacement-tube/",
-   "name": "LUNA X2 and X1 Replacement Tube",
+   "name": "Kenda 27.5 × 2.8–3.0 Inner Tube | Schrader Valve | Luna X1 and X2",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-TUBE",
    "price": 7,
@@ -6415,7 +6415,7 @@
   {
    "id": null,
    "path": "/luna-x2-and-x1-replacement-wtb-deva-pro-seat/",
-   "name": "LUNA X2 and X1 Replacement WTB DEVA PRO Seat",
+   "name": "WTB Deva Pro Chromoly Rail Saddle for Luna X1 and X2",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-WTBDEVA",
    "price": 49,
@@ -6438,7 +6438,7 @@
   {
    "id": null,
    "path": "/luna-x2-and-x1-replacement-wtb-grips/",
-   "name": "LUNA X2 and X1 Replacement WTB Grips",
+   "name": "WTB Replacement Grips for Luna X1 and X2 | Angled Bar Ends",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-GRIPS",
    "price": 35,
@@ -6484,7 +6484,7 @@
   {
    "id": null,
    "path": "/luna-x2-dnm-axle/",
-   "name": "LUNA X2 DNM Axle",
+   "name": "Luna X2 Front Axle Bolt — DNM Fork Only",
    "brand": "Luna Cycle",
    "sku": "LUNA-X2-DNMAXL",
    "price": 20,
@@ -6530,7 +6530,7 @@
   {
    "id": null,
    "path": "/luna-x2-replacement-swing-arm/",
-   "name": "Luna X2 Replacement Swing Arm",
+   "name": "Luna X2 OEM Rear Swingarm Assembly | Chainstay and Seatstay | Galaxy",
    "brand": "",
    "sku": "LUNA-X2-SWNGARM",
    "price": 400,
@@ -6553,7 +6553,7 @@
   {
    "id": null,
    "path": "/luna-x2-z1-x1-and-eclipse-charger-48v-3amp/",
-   "name": "Luna X2, Z1, X1 and Eclipse Charger 48v 3amp",
+   "name": "Luna 48V OEM Barrel-Plug Charger for X1, X2 and Z1",
    "brand": "Luna Cycle",
    "sku": "CHRGR-48-LUNAXZ",
    "price": 35,
@@ -6576,7 +6576,7 @@
   {
    "id": null,
    "path": "/m600-luna-full-color-display-860c-with-removable-selector/",
-   "name": "M600 LUNA Full Color Display 860c With Removable Selector",
+   "name": "Luna 860C Color Display for Bafang M600 | Stock and Ludicrous V1",
    "brand": "Luna Cycle",
    "sku": "M600-DISP-LUNA860C",
    "price": 105,
@@ -6599,7 +6599,7 @@
   {
    "id": null,
    "path": "/manitou-dorado-expert-for-talaria/",
-   "name": "Manitou Dorado Expert for Talaria",
+   "name": "Manitou Dorado Expert Air Fork for Talaria Sting and Sur-Ron Light Bee",
    "brand": "Manitou",
    "sku": "TL-MTDF-FRKPC-STING",
    "price": 949,
@@ -6622,7 +6622,7 @@
   {
    "id": null,
    "path": "/mini-xlr-male-to-female-xt60-adapter/",
-   "name": "Mini XLR MALE to FEMALE XT60 Adapter",
+   "name": "Luna Cycle Mini XLR Male to XT60 Female Charge Adapter for Compatible E-Bike Batteries",
    "brand": "",
    "sku": "XT60-MXLR-F",
    "price": 9.95,
@@ -6645,7 +6645,7 @@
   {
    "id": null,
    "path": "/nickel-plate-strips-for-battery-welding-by-the-foot/",
-   "name": "Nickel Plate Strips for Battery Welding (By the Foot)",
+   "name": "Luna 0.1 mm Nickel Strip for Battery Cell Spot Welding | Per Foot",
    "brand": "",
    "sku": "",
    "price": 0.3,
@@ -6691,7 +6691,7 @@
   {
    "id": null,
    "path": "/oem-sting-off-road-wheel-set/",
-   "name": "OEM Sting Off-Road Wheel Set",
+   "name": "Talaria OEM 19-Inch Off-Road Wheels with CST Tires for Sting MX3 and MX4",
    "brand": "",
    "sku": "",
    "price": 390,
@@ -6737,7 +6737,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbs02-parts/bafang-bbs02-circular-plate/",
-   "name": "Bafang BBS02 Circular Plate",
+   "name": "Bafang BBS02 Circular Plate for Nylon Gear and Pinion | Version A or B",
    "brand": "",
    "sku": "",
    "price": 15.95,
@@ -6752,7 +6752,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Replacement Bafang BBS02 Circular Plate Cover piece for the nylon gear Does not include replacement screws for mounting Please select the appropriate ...",
+   "short": "Replace the internal circular plate that covers the nylon reduction gear and supports the pinion shaft. Fitment ✓ BBS02 Version A with matching plate✓...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -6760,7 +6760,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbs02-parts/bafang-bbs02-nylon-reduction-gear/",
-   "name": "Bafang BBS02 Nylon Reduction Gear",
+   "name": "Bafang BBS02 Nylon Primary Reduction Gear | Version A or B",
    "brand": "Bafang",
    "sku": "",
    "price": 19.95,
@@ -6783,7 +6783,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbs02-parts/bafang-replacement-bbs02-secondary-reduction-gear-cover/",
-   "name": "Bafang Replacement BBS02 Secondary Reduction Gear Cover",
+   "name": "Bafang BBS02B Seven-Hole Plastic Secondary Reduction Gear Cover",
    "brand": "Bafang",
    "sku": "BBS02-PLSTIC-GEAR",
    "price": 14.95,
@@ -6806,7 +6806,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbs02-parts/bbs02-pinion-gear/",
-   "name": "BBS02 Pinion Gear",
+   "name": "Bafang BBS02 Steel Pinion Gear | Version A 10 mm or Version B 12 mm",
    "brand": "",
    "sku": "",
    "price": 19.95,
@@ -6829,7 +6829,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbs02-parts/bbs02-reduction-gear/",
-   "name": "BBS02 Reduction Gear",
+   "name": "Bafang BBS02 Secondary Reduction Gear | Main Metal Drive Gear",
    "brand": "",
    "sku": "BBS02-RDCTN-GEAR",
    "price": 28.95,
@@ -6852,7 +6852,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbs02-parts/bbs02-replacement-pinion-bearing/",
-   "name": "BBS02 Replacement Pinion Bearing",
+   "name": "Bafang BBS02 Version A Pinion Bearing | 10 × 26 × 8 mm",
    "brand": "Bafang",
    "sku": "BBS02-PINION-BRNG",
    "price": 9.95,
@@ -6875,7 +6875,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbs02-parts/bbs02-replacement-rotor-bearing/",
-   "name": "BBS02 Replacement Rotor Bearing",
+   "name": "Bafang BBS02 Motor Rotor Bearing | 8 × 24 × 8 mm",
    "brand": "",
    "sku": "BBS02-RTR-BRNG",
    "price": 9.95,
@@ -6898,7 +6898,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bafang-bbs02-and-bbshd-harness-extension-cable/",
-   "name": "Bafang BBS02 and BBSHD Harness Extension Cable",
+   "name": "Bafang 8-Pin Main Harness Extension Cable for BBS01, BBS02 and BBSHD",
    "brand": "",
    "sku": "",
    "price": 19.95,
@@ -6921,7 +6921,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bafang-bbsxx-brake-pair/",
-   "name": "Bafang BBSxx Brake - Pair",
+   "name": "Bafang BBSxx E-Brake Levers with Motor Cutoff (Pair)",
    "brand": "Bafang",
    "sku": "",
    "price": 20,
@@ -6944,7 +6944,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bafang-bbsxx-brake/",
-   "name": "Bafang BBSxx Brake",
+   "name": "Bafang BBS01 / BBS02 / BBSHD E-Brake Lever — Single",
    "brand": "Bafang",
    "sku": "",
    "price": 13,
@@ -6967,7 +6967,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bafang-replacement-speedo-magnet/",
-   "name": "Bafang Replacement Speedo & Magnet",
+   "name": "Bafang BBS02 and BBSHD Replacement Speed Sensor & Magnet",
    "brand": "Bafang",
    "sku": "BBSXX-SPEEDO",
    "price": 9.95,
@@ -7005,7 +7005,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "This is not sold as a kit. You can select from any ONE of the following options 5 chainring mounting bolts (Bottom Left) 5 Plastic Chainring cover scr...",
+   "short": "Choose one replacement part below. Each selection is sold separately. Triangle mounting plateCrank arm bolts — set of twoInner lockringOuter lockring ...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -7036,7 +7036,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bbshd-3-piece-thrust-bearing/",
-   "name": "BBSHD 3 piece Thrust Bearing",
+   "name": "Bafang BBSHD 3-Piece Thrust Bearing",
    "brand": "",
    "sku": "BBSHD-3PC-BRNG",
    "price": 5.95,
@@ -7059,7 +7059,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bbshd-bearing/",
-   "name": "BBSHD Bearing",
+   "name": "Bafang BBSHD 42 mm Replacement Bearing",
    "brand": "",
    "sku": "BBSHD-BRNG",
    "price": 9.95,
@@ -7082,7 +7082,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bbshd-steel-gear/",
-   "name": "BBSHD Steel Gear",
+   "name": "Bafang BBSHD Steel Secondary Reduction Gear",
    "brand": "",
    "sku": "BBSHD-STL-GEAR",
    "price": 38.95,
@@ -7105,7 +7105,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bbsxx-replacement-crank-arm/",
-   "name": "BBSxx Replacement Crank Arm",
+   "name": "Bafang Straight Replacement Crank Arm for BBS01, BBS02 and BBSHD",
    "brand": "Bafang",
    "sku": "",
    "price": 15.95,
@@ -7128,7 +7128,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/gasket-for-main-steel-gear-bbshd/",
-   "name": "Gasket for main steel Gear BBSHD",
+   "name": "Bafang BBSHD Secondary Reduction Gear Cover Gasket",
    "brand": "",
    "sku": "BBSHD-GSKET",
    "price": 4.95,
@@ -7151,7 +7151,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/individual-spacers-for-bbshd-bottom-bracket-fitting/",
-   "name": "Individual spacers for BBSHD Bottom Bracket Fitting",
+   "name": "Luna Individual Bottom Bracket Spacers for Bafang BBSHD",
    "brand": "",
    "sku": "",
    "price": 2.95,
@@ -7166,7 +7166,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Aluminum spacers made by Luna for fitting of the BBSHD Helps with odd sized Bottom Brackets and other fitting issues You can choose 1mm thick, 2mm, or...",
+   "short": "Aluminum spacers for adjusting BBSHD motor position and bottom bracket fitment. Choose the thickness needed for your frame. Fitment ✓ Bafang BBSHD mot...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -7174,7 +7174,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/luna-chain-ring-spacer-for-the-bafang-hd/",
-   "name": "Luna Chain Ring Spacer for the Bafang HD",
+   "name": "Luna Cycle Chainring Spacer for Bafang BBSHD | 1.78 mm",
    "brand": "Luna Cycle",
    "sku": "BBSHD-CRSPCR-LUNA",
    "price": 2.95,
@@ -7189,7 +7189,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "1.78mm Spacer Custom made for the Bafang BBSHD Beautiful CNC work done lovingly in California Composed of polished alloy for a clean look and lighter ...",
+   "short": "Create additional clearance between your BBSHD chainring and the bicycle frame. This spacer moves the chainring outward without moving the entire moto...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -7197,7 +7197,7 @@
   {
    "id": null,
    "path": "/permatex-dielectric-grease-0-33-oz/",
-   "name": "PERMATEX Dielectric Grease 0.33 oz",
+   "name": "Permatex Dielectric Grease for E-Bike Electrical Connectors | 0.33 oz",
    "brand": "",
    "sku": "ACCS-PERMTX-DGRS-033",
    "price": 5,
@@ -7220,7 +7220,7 @@
   {
    "id": null,
    "path": "/pf-41-adapter-for-pressfit-bottom-brackets/",
-   "name": "PF-41 adapter for Pressfit bottom brackets",
+   "name": "Luna PF41 Press-Fit Bottom Bracket Adapter for 100 mm and 120 mm Bafang BBSHD",
    "brand": "",
    "sku": "BB-PF41-2PC",
    "price": 36,
@@ -7243,7 +7243,7 @@
   {
    "id": null,
    "path": "/replacement-bbshd-rubber-gasket/",
-   "name": "BBSHD Controller Gasket",
+   "name": "Bafang BBSHD Rubber Controller Gasket",
    "brand": "Bafang",
    "sku": "BBSHD-RBR-GASKET",
    "price": 9.95,
@@ -7312,7 +7312,7 @@
   {
    "id": null,
    "path": "/replacement-luna-surron-gates-belt/",
-   "name": "Replacement Luna Surron Gates Belt",
+   "name": "Gates Carbon Replacement Belt for Luna Sur-Ron Secondary Belt Drive Kit",
    "brand": "Luna Cycle",
    "sku": "SURON-LUNA-GATESBLT",
    "price": 45,
@@ -7335,7 +7335,7 @@
   {
    "id": null,
    "path": "/replacement-x2-and-z1-derailleur-hanger/",
-   "name": "Replacement X2 and Z1 Derailleur Hanger",
+   "name": "Luna Rear Derailleur Hanger for X1, X2 and Z1",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-DHANGER",
    "price": 25,
@@ -7358,7 +7358,7 @@
   {
    "id": null,
    "path": "/right-half-twist-throttle-for-cyclone-drive-with-led-voltage-display/",
-   "name": "Right Half Twist Throttle for Cyclone Drive with LED Voltage Display",
+   "name": "Cyclone Right Half-Twist Throttle with 48V LED Battery Indicator",
    "brand": "Cyclone",
    "sku": "CYCLONE-TWST-R",
    "price": 24.95,
@@ -7381,7 +7381,7 @@
   {
    "id": null,
    "path": "/riser-bar/",
-   "name": "Luna Pro Riser Handlebars for Sur-Ron",
+   "name": "Luna Pro Riser Handlebar for Sur-Ron Light Bee X: +2.5 in Rise, 800 mm Wide",
    "brand": "Luna Cycle",
    "sku": "TALARIA-LUNA-HBAR",
    "price": 35,
@@ -7404,7 +7404,7 @@
   {
    "id": null,
    "path": "/rosenberger-magnetic-cap/",
-   "name": "Rosenberger Magnetic Cap",
+   "name": "Rosenberger Magnetic Protective Cap for Luna Connector Sets",
    "brand": "Rosenberger",
    "sku": "ROSEN-CAP",
    "price": 20,
@@ -7427,7 +7427,7 @@
   {
    "id": null,
    "path": "/s1-mini-rear-light-with-g-sensor-brake-light/",
-   "name": "S1 Mini Rear Light with G-Sensor (brake light)*",
+   "name": "S1 Mini USB Rechargeable Bicycle Rear Light with Brake Sensor",
    "brand": "",
    "sku": "LIGHT-MEILN-S1",
    "price": 22.5,
@@ -7450,7 +7450,7 @@
   {
    "id": null,
    "path": "/schwalbe-tubeless-ready-nobby-nic-tire/",
-   "name": "Schwalbe Tubeless Ready Nobby Nic Tire",
+   "name": "Schwalbe Nobby Nic Tubeless-Ready Trail Tire for Luna X1 Enduro",
    "brand": "Luna Cycle",
    "sku": "LUNA-X1-TIRE",
    "price": 55,
@@ -7496,7 +7496,7 @@
   {
    "id": null,
    "path": "/shark-discharge-retrofit-connector/",
-   "name": "Shark Discharge Retrofit Connector",
+   "name": "Shark Four-Pin Battery Discharge Retrofit Connector",
    "brand": "",
    "sku": "SHRK-BULLET",
    "price": 15,
@@ -7542,7 +7542,7 @@
   {
    "id": null,
    "path": "/shinko-sr-241-trials-tires-for-surron-talaria/",
-   "name": "Shinko SR 241 Trials Tires for Surron / Talaria",
+   "name": "Shinko SR241 Trials Tires for Sur-Ron and Talaria",
    "brand": "",
    "sku": "",
    "price": 75,
@@ -7565,7 +7565,7 @@
   {
    "id": null,
    "path": "/shrink-wrap-tube-glossy-black-ebike-battery-pack-per-foot/",
-   "name": "Shrink Wrap Tube Glossy Black Ebike Battery Pack (per foot)",
+   "name": "Luna Glossy Black Heat Shrink Wrap for E-Bike Battery Packs | Per Foot",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 2.95,
@@ -7588,7 +7588,7 @@
   {
    "id": null,
    "path": "/shrink-wrap-tube-matte-black-rubber-like-ebike-battery-pack-per-foot/",
-   "name": "Shrink Wrap Tube Matte Black Rubber Like Ebike Battery Pack (per foot)",
+   "name": "Luna Matte Black Heavy-Duty Heat Shrink Wrap for E-Bike Battery Packs | Per Foot",
    "brand": "",
    "sku": "",
    "price": 2.95,
@@ -7611,7 +7611,7 @@
   {
    "id": null,
    "path": "/skf-upgraded-seals-for-surron-talaria-fast-ace-fork/",
-   "name": "SKF Upgraded Seals for Surron/Talaria Fast Ace Fork",
+   "name": "SKF 37mm Fork Oil & Dust Seal Kit | FastAce Sur-Ron & Talaria",
    "brand": "",
    "sku": "FASTACE-FRNTSEAL-SFK",
    "price": 98,
@@ -7634,7 +7634,7 @@
   {
    "id": null,
    "path": "/solderless-barrel-connector/",
-   "name": "Solderless Barrel Connector",
+   "name": "Luna 5.5 × 2.1 mm Solderless DC Barrel Plug for E-Bike Chargers",
    "brand": "",
    "sku": "BRL-FIX",
    "price": 4,
@@ -7657,7 +7657,7 @@
   {
    "id": null,
    "path": "/super-moto-wheel-set-for-komodo/",
-   "name": "Super Moto Wheel Set for Komodo",
+   "name": "Talaria OEM 17-Inch Supermoto Wheel Set for Komodo MX6",
    "brand": "Talaria",
    "sku": "TL-WHEL-MOTOS-KMD",
    "price": 789,
@@ -7680,7 +7680,7 @@
   {
    "id": null,
    "path": "/super-moto-wheel-set-for-mx5-pro/",
-   "name": "Super Moto Wheel Set for MX5 Pro",
+   "name": "Talaria MX5 Pro OEM 17-Inch Supermoto Wheel Set",
    "brand": "Talaria",
    "sku": "TL-WHEL-MOTOS-MX5",
    "price": 650,
@@ -7703,7 +7703,7 @@
   {
    "id": null,
    "path": "/super-moto-wheel-set-for-talaria-sting/",
-   "name": "Super Moto Wheel Set for Talaria STING",
+   "name": "Talaria OEM 17-Inch Supermoto Wheel Set for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-WHEL-MOTOS-MX4",
    "price": 500,
@@ -7726,7 +7726,7 @@
   {
    "id": null,
    "path": "/sur-ron-anime-skin/",
-   "name": "Sur-Ron Anime Skin",
+   "name": "Luna Anime Graphics Wrap Kit | Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 69,
@@ -7749,7 +7749,7 @@
   {
    "id": null,
    "path": "/sur-ron-armored-vehicle-skins/",
-   "name": "Sur-Ron Armored Vehicle Skins",
+   "name": "Luna Military-Inspired Graphics Wrap Kit | Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 69,
@@ -7772,7 +7772,7 @@
   {
    "id": null,
    "path": "/sur-ron-battery-wrap-kit/",
-   "name": "Sur-Ron Battery Wrap Kit",
+   "name": "Luna 3M 2080 Battery Wrap Kit | Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "SURON-BATTWRAP-CF",
    "price": 20,
@@ -7795,7 +7795,7 @@
   {
    "id": null,
    "path": "/sur-ron-center-mount-speedometer-bracket/",
-   "name": "Sur-Ron Center Mount Speedometer Bracket",
+   "name": "Luna Cycle Center Mount Speedometer Bracket for Sur-Ron | 3D-Printed Resin",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 9,
@@ -7818,7 +7818,7 @@
   {
    "id": null,
    "path": "/sur-ron-float-seat/",
-   "name": "Luna Float Seat for Sur-Ron (Vinyl)",
+   "name": "Luna Vinyl Float Seat for Sur-Ron Light Bee X and S",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 55,
@@ -7841,7 +7841,7 @@
   {
    "id": null,
    "path": "/sur-ron-front-light-dropper/",
-   "name": "Sur-Ron Front Light Dropper",
+   "name": "Luna CNC Headlight Lowering Brackets | Sur-Ron",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 25,
@@ -7864,7 +7864,7 @@
   {
    "id": null,
    "path": "/sur-ron-pedal-system/",
-   "name": "Sur-Ron Pedal System",
+   "name": "Sur-Ron MX Pedal Conversion Kit with 28T Chainring",
    "brand": "SUR-RON",
    "sku": "SURON-PDL",
    "price": 128,
@@ -7910,7 +7910,7 @@
   {
    "id": null,
    "path": "/sur-ron-rst-front-axle-replacement/",
-   "name": "Sur-Ron RST Front Axle Replacement",
+   "name": "Sur-Ron X and MX OEM RST Front Axle with Retaining Screw",
    "brand": "SUR-RON",
    "sku": "SURON-RSTF-FTAXL",
    "price": 55,
@@ -7933,7 +7933,7 @@
   {
    "id": null,
    "path": "/sur-ron-s-segway-x160-short-9-5-dnm-burner-rcp-2s-rear-shock/",
-   "name": "Sur-Ron S / Segway X160 SHORT 9.5'' DNM Burner RCP-2S Rear Shock",
+   "name": "DNM Burner RCP-2S Short Rear Shock | Sur-Ron S and Segway X160",
    "brand": "SUR-RON",
    "sku": "SURON-DNM-RR-SHRT",
    "price": 165,
@@ -7956,7 +7956,7 @@
   {
    "id": null,
    "path": "/sur-ron-talaria-dnm-volcano-replacement-fork/",
-   "name": "Sur-Ron- Talaria DNM Volcano Replacement Fork",
+   "name": "DNM Volcano Inverted Fork for Sur-Ron X and Talaria XXX, XXX Pro, MX3 and MX4",
    "brand": "SUR-RON",
    "sku": "SURON-DNM-FORK",
    "price": 475,
@@ -8025,7 +8025,7 @@
   {
    "id": null,
    "path": "/sur-ron-titanium-upgraded-rear-axle/",
-   "name": "Sur-Ron Titanium Upgraded Rear Axle",
+   "name": "Solid Titanium Rear Axle with Nut for Sur-Ron Light Bee X and Segway X160/X260",
    "brand": "SUR-RON",
    "sku": "SURON-LUNA-AXLRR-BLU",
    "price": 42,
@@ -8048,7 +8048,7 @@
   {
    "id": null,
    "path": "/surron-billet-brake-reservoir-cap-left-and-right/",
-   "name": "Surron Billet Brake Reservoir Cap (Left and Right)",
+   "name": "Luna CNC Brake Reservoir Caps for Sur-Ron X | Left and Right",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 25,
@@ -8071,7 +8071,7 @@
   {
    "id": null,
    "path": "/surron-chain-guard/",
-   "name": "Surron Chain Guard",
+   "name": "Sur-Ron X/MX OEM Chain Guard",
    "brand": "SUR-RON",
    "sku": "SURON-CHAINGRD",
    "price": 20,
@@ -8094,7 +8094,7 @@
   {
    "id": null,
    "path": "/surron-cnc-sprocket-42-64-tooth/",
-   "name": "Surron CNC Sprocket (42 - 64 Tooth)",
+   "name": "Luna CNC 7075 Rear Sprocket 42–64T | Sur-Ron, Talaria & Segway",
    "brand": "",
    "sku": "",
    "price": 42,
@@ -8110,14 +8110,14 @@
    "opts": [],
    "otherOpts": false,
    "short": "Surron CNC Sprocket (42 - 64 Tooth). Fits on Sur-Ron (light bee x) and Segway 260/160 and Talaria mx4 and mx3.",
-   "desc": "<table>\n<tbody>\n<tr>\n<td><strong>Sprocket Size&nbsp;</strong></td>\n<td><strong>Chain Size (in links)</strong></td>\n</tr>\n<tr>\n<td>42 Tooth</td>\n<td>104</td>\n</tr>\n<tr>\n<td>48 Tooth</td>\n<td>106</td>\n</tr>\n<tr>\n<td>50 Tooth</td>\n<td>108</td>\n</tr>\n<tr>\n<td>52 Tooth</td>\n<td>108</td>\n</tr>\n<tr>\n<td>54 Tooth</td>\n<td>110</td>\n</tr>\n<tr>\n<td>56 Tooth</td>\n<td>112</td>\n</tr>\n<tr>\n<td>58 Tooth</td>\n<td>112</td>\n</tr>\n<tr>\n<td>60 Tooth</td>\n<td>114</td>\n</tr>\n<tr>\n<td>64 Tooth</td>\n<td>116</td>\n</tr>\n</tbody>\n</table>\n\n<h2>Install Instructions:&nbsp;</h2>",
+   "desc": "",
    "videos": [],
    "cats": []
   },
   {
    "id": null,
    "path": "/surron-complete-ebrake-assembly/",
-   "name": "Surron Complete Ebrake Assembly",
+   "name": "Sur-Ron Light Bee X OEM Hydraulic Brake Assembly | Front or Rear",
    "brand": "SUR-RON",
    "sku": "",
    "price": 125,
@@ -8140,7 +8140,7 @@
   {
    "id": null,
    "path": "/surron-diagnostic-and-programming-dongle/",
-   "name": "Surron Diagnostic and Programming Dongle",
+   "name": "Sur-Ron Light Bee X Diagnostic and Regenerative Braking Cable",
    "brand": "",
    "sku": "SURON-PARTS-PROGCBL",
    "price": 20,
@@ -8163,7 +8163,7 @@
   {
    "id": null,
    "path": "/surron-footpeg-assembly/",
-   "name": "Surron Footpeg Assembly*",
+   "name": "Sur-Ron OEM Footpeg Assembly for Light Bee X and Segway X160/X260",
    "brand": "SUR-RON",
    "sku": "",
    "price": 25,
@@ -8186,7 +8186,7 @@
   {
    "id": null,
    "path": "/surron-mx3-stock-front-headlight-with-dual-leds/",
-   "name": "Surron /MX3 Stock Front Headlight with Dual LEDs",
+   "name": "Sur-Ron X & Talaria MX3 Dual-LED Headlight",
    "brand": "SUR-RON",
    "sku": "SURON-FRNT-LIGHT",
    "price": 10,
@@ -8209,7 +8209,7 @@
   {
    "id": null,
    "path": "/surron-oem-replacement-front-hub/",
-   "name": "Surron OEM Replacement Front Hub *",
+   "name": "Sur-Ron OEM Front Wheel Hub for Light Bee X and MX",
    "brand": "SUR-RON",
    "sku": "SURON-HUB-FRNT",
    "price": 49,
@@ -8232,7 +8232,7 @@
   {
    "id": null,
    "path": "/surron-oem-replacement-rear-hub/",
-   "name": "Surron OEM Replacement Rear Hub",
+   "name": "Sur-Ron OEM Rear Wheel Hub for Light Bee X and MX",
    "brand": "SUR-RON",
    "sku": "SURON-HUB-REAR",
    "price": 62,
@@ -8255,7 +8255,7 @@
   {
    "id": null,
    "path": "/surron-peg-bracket-brace/",
-   "name": "Surron Peg Bracket Brace",
+   "name": "Luna Stainless Steel Footpeg Bracket Brace for Sur-Ron Light Bee",
    "brand": "Luna Cycle",
    "sku": "SURON-PEG-FORCE",
    "price": 20,
@@ -8278,7 +8278,7 @@
   {
    "id": null,
    "path": "/surron-replacement-bashguard/",
-   "name": "Surron Replacement Bashguard",
+   "name": "Sur-Ron MX OEM Motor Bash Guard",
    "brand": "SUR-RON",
    "sku": "SURON-BASHGRD-STCK",
    "price": 49,
@@ -8301,7 +8301,7 @@
   {
    "id": null,
    "path": "/surron-replacement-handlebar-stem/",
-   "name": "Surron Replacement Handlebar Stem",
+   "name": "Sur-Ron Replacement Handlebar Stem for Light Bee X, MX and Segway X260",
    "brand": "SUR-RON",
    "sku": "SURON-STEM",
    "price": 35,
@@ -8324,7 +8324,7 @@
   {
    "id": null,
    "path": "/surron-replacement-kickstand/",
-   "name": "Surron Replacement Kickstand",
+   "name": "Sur-Ron Light Bee X OEM Replacement Kickstand",
    "brand": "SUR-RON",
    "sku": "SURON-KCKSTND",
    "price": 25,
@@ -8347,7 +8347,7 @@
   {
    "id": null,
    "path": "/surron-replacement-tensioner-block/",
-   "name": "Surron Replacement Tensioner Block",
+   "name": "Sur-Ron X and MX OEM Rear Axle Chain Tensioner Block",
    "brand": "SUR-RON",
    "sku": "SURON-TNSNR-NUT",
    "price": 6,
@@ -8370,7 +8370,7 @@
   {
    "id": null,
    "path": "/surron-replacement-tilt-sensor/",
-   "name": "Surron Replacement Tilt Sensor",
+   "name": "Sur-Ron Light Bee X OEM Tilt Sensor",
    "brand": "SUR-RON",
    "sku": "SURON-TILTSNSR",
    "price": 20,
@@ -8393,7 +8393,7 @@
   {
    "id": null,
    "path": "/surron-replacement-usb-output-terminal/",
-   "name": "Surron Replacement USB Output Terminal",
+   "name": "Sur-Ron Light Bee X Replacement USB Accessory Port",
    "brand": "SUR-RON",
    "sku": "SURON-USB",
    "price": 15,
@@ -8416,7 +8416,7 @@
   {
    "id": null,
    "path": "/surron-stock-replacement-rotor/",
-   "name": "Surron Stock Replacement Rotor",
+   "name": "Sur-Ron Light Bee X OEM 203 mm Brake Rotor | Front or Rear",
    "brand": "SUR-RON",
    "sku": "",
    "price": 25,
@@ -8439,7 +8439,7 @@
   {
    "id": null,
    "path": "/surron-stock-rim-tape/",
-   "name": "Surron Stock Rim Tape",
+   "name": "Sur-Ron OEM 19-Inch Rim Band for Light Bee X and MX",
    "brand": "SUR-RON",
    "sku": "SURON-RIMSTRIP",
    "price": 5,
@@ -8462,7 +8462,7 @@
   {
    "id": null,
    "path": "/surron-talaria-mx-replacement-spokes/",
-   "name": "Surron -Talaria MX Replacement Spokes",
+   "name": "Silver 19-Inch Three-Cross Spokes for Sur-Ron X and Talaria",
    "brand": "SUR-RON",
    "sku": "",
    "price": 2,
@@ -8485,7 +8485,7 @@
   {
    "id": null,
    "path": "/surron-talaria-sprocket-adapter-for-honda-sprockets/",
-   "name": "Surron / Talaria Sprocket Adapter for Honda Sprockets",
+   "name": "Luna Four-Bolt Honda Sprocket Adapter for Sur-Ron | 130 mm Bolt Circle",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 35,
@@ -8508,7 +8508,7 @@
   {
    "id": null,
    "path": "/surron-to-talaria-wheel-adapter/",
-   "name": "Surron To Talaria Wheel Adapter",
+   "name": "Luna Sur-Ron Light Bee Rear Wheel Adapter Kit for Talaria Sting MX3, MX4 and XXX",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 29,
@@ -8531,7 +8531,7 @@
   {
    "id": null,
    "path": "/surron-upgraded-rst-front-axle/",
-   "name": "Surron Upgraded RST Front Axle",
+   "name": "Sur-Ron Upgraded RST Front Axle",
    "brand": "SUR-RON",
    "sku": "SURON-RST-FRNTAXL-GRN",
    "price": 30,
@@ -8577,7 +8577,7 @@
   {
    "id": null,
    "path": "/surron-x-deluxe-wheel-21-inch-front-wheel-only/",
-   "name": "Surron X Deluxe Wheel 21 inch (front wheel only)",
+   "name": "Luna Deluxe 21-Inch Front Wheel for Sur-Ron Light Bee X",
    "brand": "",
    "sku": "",
    "price": 275,
@@ -8646,7 +8646,7 @@
   {
    "id": null,
    "path": "/talaria-21-18-wheelset-replacement-tube/",
-   "name": "Talaria 21 18 Wheelset Replacement Tube",
+   "name": "Luna 21-Inch Front and 18-Inch Rear Replacement Tubes for Talaria and Sur-Ron",
    "brand": "Talaria",
    "sku": "",
    "price": 10,
@@ -8669,7 +8669,7 @@
   {
    "id": null,
    "path": "/talaria-6mm-clip-nut/",
-   "name": "Talaria 6mm Clip Nut",
+   "name": "Talaria 6 mm Clip Nut",
    "brand": "Talaria",
    "sku": "TL-FRME-CLP6N-ALL",
    "price": 1,
@@ -8715,7 +8715,7 @@
   {
    "id": null,
    "path": "/talaria-battery-discharge-connector-for-xxx-and-sting/",
-   "name": "Talaria Battery Discharge Connector for XXX and Sting",
+   "name": "Talaria OEM Battery-Side Discharge Connector for XXX and Sting Battery Packs",
    "brand": "Talaria",
    "sku": "TL-FRME-DCHRG-Q",
    "price": 59,
@@ -8738,7 +8738,7 @@
   {
    "id": null,
    "path": "/talaria-battery-pack-tensioner-bracket/",
-   "name": "Talaria Battery Pack Tensioner Bracket",
+   "name": "Talaria OEM Battery Tensioner Bracket for Early Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-FRME-BPBKT-MXS",
    "price": 29,
@@ -8761,7 +8761,7 @@
   {
    "id": null,
    "path": "/talaria-battery-rear-lower-cover/",
-   "name": "Talaria Battery Rear Lower Cover",
+   "name": "Talaria OEM Lower Rear Battery Cover for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-LWCVR-MXS",
    "price": 3.5,
@@ -8784,7 +8784,7 @@
   {
    "id": null,
    "path": "/talaria-brake-caliper-bolt-m6x30/",
-   "name": "Talaria Brake Caliper Bolt – M6 × 30mm",
+   "name": "Talaria OEM M6 × 30 Brake Caliper Mounting Bolt | XXX and FAST Brakes",
    "brand": "Talaria",
    "sku": "TL-BRKE-HWSH1-XXX",
    "price": 1,
@@ -8799,7 +8799,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria brake caliper bolt, M6 x 30 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 35458-56A00-000 Hex socket bolt with washer, M6 x 30...",
+   "short": "Replace a damaged or missing caliper mounting bolt with the original Talaria hardware. Match your brake assembly and original bolt length before order...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -8830,7 +8830,7 @@
   {
    "id": null,
    "path": "/talaria-button-head-screw-m5x10/",
-   "name": "Talaria Button Head Screw – M5 × 10mm",
+   "name": "Talaria OEM M5 × 10 Button Head Screw | Body Panels, Covers and Trim",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH7-ALL",
    "price": 1,
@@ -8845,7 +8845,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M5 x 10 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10428-56000-000 Hex socket button head, M5 x 0.8 thre...",
+   "short": "Original Talaria screw used throughout the bike for covers, trim and other mounting points. A useful replacement when servicing the XXX bodywork. Fitm...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -8853,7 +8853,7 @@
   {
    "id": null,
    "path": "/talaria-button-head-screw-m5x12/",
-   "name": "Talaria Button Head Screw – M5 × 12mm",
+   "name": "Talaria OEM M5 × 12 Button Head Screw | XXX DC Converter and Swingarm",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH8-ALL",
    "price": 1,
@@ -8868,7 +8868,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M5 x 12 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10429-56000-000 Hex socket button head, M5 x 0.8 thre...",
+   "short": "Replace the original mounting screws used around the XXX DC converter and swingarm. Each screw is sold separately. Fitment ✓Talaria models specifying ...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -8876,7 +8876,7 @@
   {
    "id": null,
    "path": "/talaria-button-head-screw-m5x8/",
-   "name": "Talaria Button Head Screw – M5 × 8mm",
+   "name": "Talaria XXX / XXX Pro Button-Head Screw — M5 × 8 mm",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH1-XXS",
    "price": 1,
@@ -8891,7 +8891,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M5 x 8 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10427-56000-000 Hex socket button head, M5 x 0.8 threa...",
+   "short": "Genuine Talaria replacement button-head screw for the XXX and XXX Pro. Sold individually. Specifications Head type — Hex-socket button headThread — M5...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -8899,7 +8899,7 @@
   {
    "id": null,
    "path": "/talaria-button-head-screw-m6x10/",
-   "name": "Talaria Button Head Screw – M6 × 10mm",
+   "name": "Talaria OEM M6 × 10 Button Head Screw | Controller, Headlight and Swingarm",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH9-ALL",
    "price": 1,
@@ -8914,7 +8914,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M6 x 10 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10438-56000-000 Hex socket button head, M6 x 1.0 thre...",
+   "short": "Original Talaria hardware used at several mounting points, including the XXX front subframe, headlight and swingarm. Fitment ✓Talaria models specifyin...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -8922,7 +8922,7 @@
   {
    "id": null,
    "path": "/talaria-button-head-screw-m6x12/",
-   "name": "Talaria Button Head Screw – M6 × 12mm",
+   "name": "Talaria OEM M6 × 12 Button Head Screw | XXX Seat and Rear Trim",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH1-STING",
    "price": 1,
@@ -8937,7 +8937,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M6 x 12 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10439-56000-000 Hex socket button head, M6 x 1.0 thre...",
+   "short": "Original Talaria mounting screw used around the XXX seat and rear trim. Also supplied in Luna's front fender hardware kit. Fitment ✓ Talaria models sp...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -8945,7 +8945,7 @@
   {
    "id": null,
    "path": "/talaria-button-head-screw-m6x14/",
-   "name": "Talaria Button Head Screw – M6 × 14mm",
+   "name": "Talaria OEM M6 × 14 Button Head Screw | Sting Battery Holder",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH2-ALL",
    "price": 1,
@@ -8960,7 +8960,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M6 x 14 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10440-56000-000 Hex socket button head, M6 thread, 14...",
+   "short": "Replacement hardware used in the Talaria Sting battery holder assembly. Match the original screw length and diagram position before ordering. Fitment ...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -8968,7 +8968,7 @@
   {
    "id": null,
    "path": "/talaria-button-head-screw-m6x16/",
-   "name": "Talaria Button Head Screw – M6 × 16mm",
+   "name": "Talaria OEM M6 × 16 Button Head Screw | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH11-ALL",
    "price": 1,
@@ -8983,7 +8983,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M6 x 16 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10441-56000-000 Hex socket button head, M6 thread, 16...",
+   "short": "The longer button-head screw used in specified Sting battery holder positions. Ideal for replacing missing or damaged original hardware. Fitment ✓ Tal...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -8991,7 +8991,7 @@
   {
    "id": null,
    "path": "/talaria-button-head-screw-m6x8/",
-   "name": "Talaria Button Head Screw – M6 × 8mm",
+   "name": "Talaria OEM M6 × 8 Button Head Screw | XXX Controller and Mounting Brackets",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH2-STING",
    "price": 1,
@@ -9006,7 +9006,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M6 x 8 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10437-56000-000 Hex socket button head, M6 x 1.0 threa...",
+   "short": "A short original mounting screw used on the XXX controller brackets, motor cover supports and tip-over sensor holder. Fitment ✓ Talaria XXX and XXX Mi...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9083,7 +9083,7 @@
   {
    "id": null,
    "path": "/talaria-cnc-mx5-stem/",
-   "name": "Talaria CNC MX5 Stem",
+   "name": "Talaria OEM CNC Alloy Handlebar Stem | MX5, MX4, MX3 and XXX",
    "brand": "Talaria",
    "sku": "TL-HNDL-STMPC-MX5",
    "price": 56,
@@ -9106,7 +9106,7 @@
   {
    "id": null,
    "path": "/talaria-cnc-sprocket-42-64-tooth/",
-   "name": "Talaria CNC Sprocket (42 - 64 Tooth)",
+   "name": "CNC 7075 Aluminum Rear Sprocket, 42–64T | Talaria, Sur-Ron and Segway",
    "brand": "",
    "sku": "",
    "price": 42,
@@ -9152,7 +9152,7 @@
   {
    "id": null,
    "path": "/talaria-dc-converter-harness-pigtail/",
-   "name": "Talaria Dc Converter Harness Pigtail",
+   "name": "Talaria 4-Pin DC Converter Repair Pigtail | Wiring Harness Side",
    "brand": "",
    "sku": "TL-HRNS-DCFPT-ALL",
    "price": 14,
@@ -9175,7 +9175,7 @@
   {
    "id": null,
    "path": "/talaria-deluxe-wheel-21-inch-front-wheel-only/",
-   "name": "Talaria Deluxe Wheel 21 inch (Front Wheel Only)",
+   "name": "Luna Deluxe 21-Inch Front Wheel for Talaria MX3, MX4 and XXX",
    "brand": "",
    "sku": "",
    "price": 250,
@@ -9198,7 +9198,7 @@
   {
    "id": null,
    "path": "/talaria-disc-spring-25x3/",
-   "name": "Talaria Disc Spring (25x3)",
+   "name": "Talaria OEM 25 × 3 mm Disc Spring | XXX Motor Pulley",
    "brand": "Talaria",
    "sku": "TL-MOTR-HWFW2-XXS",
    "price": 1,
@@ -9211,7 +9211,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria disc spring, 25 x 3 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10682-56000-000 Disc spring, 25 mm diameter, 3 mm (Talaria s...",
+   "short": "The original disc spring used in the Talaria XXX primary transmission assembly. Replace a missing or damaged spring when servicing the motor pulley. F...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9426,7 +9426,7 @@
   {
    "id": null,
    "path": "/talaria-factory-fork-lower-leg-bolt/",
-   "name": "Talaria Factory Fork Lower Leg Bolt",
+   "name": "Talaria Factory Fork Lower Leg Retaining Bolt for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-TLFF-LWRBT-ALL",
    "price": 12.5,
@@ -9472,7 +9472,7 @@
   {
    "id": null,
    "path": "/talaria-factory-fork-replacement-seals/",
-   "name": "Talaria Factory Fork Replacement Seals",
+   "name": "Talaria Factory Fork Oil Seal Pair for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-TLFF-FRKOS-ALL",
    "price": 38,
@@ -9518,7 +9518,7 @@
   {
    "id": null,
    "path": "/talaria-flat-washer-m6x12/",
-   "name": "Talaria Flat Washer (m6x12)",
+   "name": "Talaria OEM M6 Flat Washer | 12 mm Outside Diameter",
    "brand": "Talaria",
    "sku": "TL-FRME-HWFW1-ALL",
    "price": 1,
@@ -9533,7 +9533,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria flat washer, M6 x 12 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10723-56000-000 Flat washer for M6 bolts, size m6x12 Fits: ...",
+   "short": "Original Talaria flat washer for specified M6 mounting points. Replace missing or damaged washers when servicing your bike's mounting hardware. Fitmen...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9541,7 +9541,7 @@
   {
    "id": null,
    "path": "/talaria-footpeg-connector-alignment-pin-4x10/",
-   "name": "Talaria Footpeg Connector Alignment Pin (4x10)",
+   "name": "Talaria XXX Footpeg Alignment Pin — 4 × 10 mm",
    "brand": "Talaria",
    "sku": "TL-FRME-HWPIN-XXX",
    "price": 1,
@@ -9556,7 +9556,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria footpeg connector alignment pin, 4 x 10 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 43643-56000-000 Pin, 4 mm diameter, 10 m...",
+   "short": "Genuine Talaria replacement alignment pin for the XXX footpeg assembly. Sold individually. Diameter — 4 mmLength — 10 mmQuantity per bike — 2 The Tala...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9610,7 +9610,7 @@
   {
    "id": null,
    "path": "/talaria-front-caliper-holder/",
-   "name": "Talaria Front Caliper Holder",
+   "name": "Talaria OEM 10 mm Front Brake Caliper Spacer | XXX 220 mm Rotor",
    "brand": "Talaria",
    "sku": "TL-BRKE-BRKAD-STING",
    "price": 6,
@@ -9625,7 +9625,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria front caliper holder. OEM Talaria part, sold each (qty 1). Talaria part no. 43751-56A00-000 Bracket for the front brake caliper (Talaria name:...",
+   "short": "The original spacer used to position the front brake caliper on compatible Talaria XXX 220 mm brake assemblies. Two spacers are used at the front cali...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9679,7 +9679,7 @@
   {
    "id": null,
    "path": "/talaria-front-rotor-bolt-m5x10/",
-   "name": "Talaria Front Rotor Bolt – M5 × 10mm",
+   "name": "Talaria OEM M5 × 10 Front Brake Rotor Bolt | XXX",
    "brand": "Talaria",
    "sku": "TL-BRKE-HWBH5-ALL",
    "price": 1,
@@ -9694,7 +9694,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria front rotor bolt, M5 x 10 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10628-56000-000 Pan head bolt, M5 x 0.8 thread, 10 mm ...",
+   "short": "Original Talaria front rotor mounting bolt for compatible XXX wheels. Order individually to replace missing hardware or purchase six for a complete ma...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9702,7 +9702,7 @@
   {
    "id": null,
    "path": "/talaria-gearbox-assembly/",
-   "name": "Talaria Gearbox Assembly",
+   "name": "Talaria Sting MX3 / MX4 Gearbox Assembly",
    "brand": "Talaria",
    "sku": "TL-GRBX-MAINP-MXS",
    "price": 375,
@@ -9771,7 +9771,7 @@
   {
    "id": null,
    "path": "/talaria-headlight-mx4-5/",
-   "name": "Talaria Headlight MX4/5",
+   "name": "Talaria MX4 & MX5 OEM Headlight",
    "brand": "Talaria",
    "sku": "TL-FRME-HDLGT-MX5",
    "price": 45,
@@ -9794,7 +9794,7 @@
   {
    "id": null,
    "path": "/talaria-headset-bearing-32906/",
-   "name": "Talaria Headset Bearing (32906)",
+   "name": "Talaria OEM 32906 Steering Headset Bearing | Sting MX3, MX4, MX5, XXX Series and Komodo | Sold Each",
    "brand": "Talaria",
    "sku": "TL-TLFF-HDBRG-ALL",
    "price": 15,
@@ -9807,7 +9807,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria head tube bearing, 32906. OEM Talaria part, sold each (qty 1). Talaria part no. 13213-56000-000 Bearing 32906 (30 x 47 x 12 mm) Bearing only, ...",
+   "short": "Replace a worn steering bearing when the handlebars feel rough or develop play. Each bearing comes packed with waterproof grease. Fitment ✓ Talaria St...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9815,7 +9815,7 @@
   {
    "id": null,
    "path": "/talaria-headset-spacer/",
-   "name": "Talaria Headset spacer",
+   "name": "Talaria 10 mm Headset Spacer — 1⅛-Inch Steerer",
    "brand": "Talaria",
    "sku": "TL-HNDL-HDSPC-STING",
    "price": 5,
@@ -9884,7 +9884,7 @@
   {
    "id": null,
    "path": "/talaria-horn-wire/",
-   "name": "Talaria Horn Wire",
+   "name": "Talaria Sting MX4 Horn Switch Adapter Cable – Red Harness to Black Switch",
    "brand": "Talaria",
    "sku": "TL-HRNS-HNCBL-MX4",
    "price": 4.99,
@@ -9953,7 +9953,7 @@
   {
    "id": null,
    "path": "/talaria-kickstand-sensor/",
-   "name": "Talaria Kickstand Sensor",
+   "name": "Talaria OEM Kickstand Safety Sensor for Sting MX3, MX4, MX5 and XXX",
    "brand": "Talaria",
    "sku": "TL-HRNS-KCKSR-ALL",
    "price": 16,
@@ -10045,7 +10045,7 @@
   {
    "id": null,
    "path": "/talaria-komodo-18-bare-rear-wheel/",
-   "name": "Talaria Komodo 18'' Bare Rear wheel",
+   "name": "Talaria Komodo OEM 18 × 2.15-Inch Bare Rear Wheel",
    "brand": "Talaria",
    "sku": "TL-WHEL-RW18X-KMD",
    "price": 345,
@@ -10091,7 +10091,7 @@
   {
    "id": null,
    "path": "/talaria-komodo-axle-bolt/",
-   "name": "Talaria Komodo Axle Bolt",
+   "name": "Talaria Komodo OEM Front or Rear Wheel Axle Bolt | Sold Each",
    "brand": "Talaria",
    "sku": "TL-TLFF-AXLBT-KMD",
    "price": 11,
@@ -10106,7 +10106,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Komodo axle bolt. OEM Talaria hardware, sold each (qty 1). Talaria part no. 40487-56D00-000 Axle bolt for the Talaria Komodo, front or rear Fi...",
+   "short": "Replace a lost or damaged axle-end bolt on either wheel of your Komodo. Fitment ✓ Komodo front axle✓ Komodo rear axle✕ Complete wheel axle✕ Brake roto...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -10114,7 +10114,7 @@
   {
    "id": null,
    "path": "/talaria-komodo-maxxis-front-tire/",
-   "name": "Talaria Komodo Maxxis Front Tire",
+   "name": "Maxxis Maxxcross 70/100-21 Front Dirt Tire for Talaria Komodo",
    "brand": "Talaria",
    "sku": "TL-WHEL-DT21F-KMD",
    "price": 99,
@@ -10137,7 +10137,7 @@
   {
    "id": null,
    "path": "/talaria-komodo-maxxis-rear-tire/",
-   "name": "Talaria Komodo Maxxis Rear Tire",
+   "name": "Maxxis Maxxcross 90/100-18 Rear Tire for Talaria Komodo",
    "brand": "Talaria",
    "sku": "TL-WHEL-DT18R-KMD",
    "price": 99,
@@ -10160,7 +10160,7 @@
   {
    "id": null,
    "path": "/talaria-komodo-replacement-rotor/",
-   "name": "Talaria Komodo Replacement Rotor",
+   "name": "Talaria Komodo OEM 240 mm Brake Rotor | Front or Rear",
    "brand": "Talaria",
    "sku": "",
    "price": 28,
@@ -10183,7 +10183,7 @@
   {
    "id": null,
    "path": "/talaria-komodo-rotor-bolt-kit/",
-   "name": "Talaria Komodo Rotor Bolt Kit",
+   "name": "Talaria Komodo OEM Brake Rotor Bolt Kit | Front or Rear | 6 Bolts",
    "brand": "Talaria",
    "sku": "TL-FRME-HWRBS-KMD",
    "price": 7.5,
@@ -10321,7 +10321,7 @@
   {
    "id": null,
    "path": "/talaria-mx3-complete-e-brake-assembly-with-caliper/",
-   "name": "Talaria MX3 Complete E-Brake Assembly with Caliper",
+   "name": "Talaria Sting MX3 Complete Hydraulic Brake Assembly with Red Caliper – Front or Rear",
    "brand": "Talaria",
    "sku": "",
    "price": 115,
@@ -10344,7 +10344,7 @@
   {
    "id": null,
    "path": "/talaria-mx3-controller/",
-   "name": "Talaria MX3 Controller",
+   "name": "Talaria Sting MX3 OEM Replacement Motor Controller",
    "brand": "Talaria",
    "sku": "TL-HRNS-CNTRL-MX3",
    "price": 550,
@@ -10367,7 +10367,7 @@
   {
    "id": null,
    "path": "/talaria-mx3-e-brake-assembly/",
-   "name": "Talaria MX3 E-Brake Assembly",
+   "name": "Talaria Sting MX3 Brake Lever and Master Cylinder Assembly – Front or Rear",
    "brand": "Talaria",
    "sku": "",
    "price": 50,
@@ -10390,7 +10390,7 @@
   {
    "id": null,
    "path": "/talaria-mx3-motor/",
-   "name": "Talaria MX3 Motor",
+   "name": "Genuine Talaria MX3 Replacement Motor",
    "brand": "",
    "sku": "TL-MOTR-MAINP-MX3",
    "price": 550,
@@ -10436,7 +10436,7 @@
   {
    "id": null,
    "path": "/talaria-mx3-rear-light/",
-   "name": "Talaria MX3 Rear Light",
+   "name": "Talaria OEM Rear Light for Sting MX3 and Select Early MX4 Models",
    "brand": "Talaria",
    "sku": "TL-HRNS-LIGRR-MX3",
    "price": 25,
@@ -10482,7 +10482,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-battery-latch-spacer/",
-   "name": "Talaria MX4 Battery Latch Spacer",
+   "name": "Talaria OEM Battery Lid Spacer for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-FRME-BTLLN-MX4",
    "price": 1.5,
@@ -10505,7 +10505,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-controller/",
-   "name": "Talaria MX4 Controller",
+   "name": "Talaria OEM Motor Controller for Sting R MX4",
    "brand": "Talaria",
    "sku": "TL-HRNS-CNTRL-MX4",
    "price": 421,
@@ -10528,7 +10528,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-factory-rear-shock/",
-   "name": "Talaria MX4 Factory Rear Shock",
+   "name": "Talaria Factory Adjustable Rear Shock for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-TLFF-SHKRR-MXS",
    "price": 225,
@@ -10551,7 +10551,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-horn-cover/",
-   "name": "Talaria MX4 Horn Cover",
+   "name": "Talaria OEM Horn Cover for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-FRME-HNCVR-MXS",
    "price": 5,
@@ -10574,7 +10574,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-horn-switch/",
-   "name": "Talaria MX4 Horn Switch",
+   "name": "Talaria OEM Handlebar Horn Switch for Sting R MX4",
    "brand": "Talaria",
    "sku": "TL-HNDL-SWTHN-MX4",
    "price": 15,
@@ -10597,7 +10597,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-light-harness-adapter/",
-   "name": "Talaria MX4 Light Harness Adapter",
+   "name": "Talaria MX4 Light Harness Adapter — Blue Display Connector",
    "brand": "Talaria",
    "sku": "TL-HRNS-HLATP-STING",
    "price": 15,
@@ -10620,7 +10620,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-motor/",
-   "name": "Talaria MX4 Motor",
+   "name": "Talaria OEM IPM Replacement Motor for Sting R MX4",
    "brand": "Talaria",
    "sku": "TL-MOTR-MAINP-MX4",
    "price": 795,
@@ -10643,7 +10643,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-stem/",
-   "name": "Talaria MX4 Stem",
+   "name": "Talaria OEM Complete Handlebar Stem for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-HNDL-STMPC-MXS",
    "price": 30,
@@ -10666,7 +10666,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-sticker-kit/",
-   "name": "Talaria MX4 Sticker Kit",
+   "name": "Talaria Sting R MX4 OEM 3M Graphics & Sticker Kit",
    "brand": "Talaria",
    "sku": "",
    "price": 55,
@@ -10689,7 +10689,7 @@
   {
    "id": null,
    "path": "/talaria-mx4-xxx-black-replacement-spokes/",
-   "name": "Talaria MX4 -XXX Black Replacement Spokes",
+   "name": "Talaria Black Replacement Spokes — XXX, XXX Pro, Sting MX3 and MX4",
    "brand": "SUR-RON",
    "sku": "",
    "price": 2,
@@ -10712,7 +10712,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-battery-lead/",
-   "name": "Talaria MX5 Battery Lead",
+   "name": "Talaria MX5 OEM Battery Discharge Cable | Main Battery Lead",
    "brand": "Talaria",
    "sku": "TL-HRNS-RPLBL-MX5",
    "price": 140,
@@ -10735,7 +10735,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-battery-lid-pin/",
-   "name": "Talaria MX5 Battery Lid Pin",
+   "name": "Talaria MX5 OEM Battery Lid Hinge Pin | Sold Each",
    "brand": "Talaria",
    "sku": "TL-FRME-BCVPN-MX5",
    "price": 7,
@@ -10781,7 +10781,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-battery-pack-holder/",
-   "name": "Talaria MX5 Battery Pack Holder",
+   "name": "Talaria MX5 OEM Lower Battery Pack Holder | Support Bracket",
    "brand": "Talaria",
    "sku": "TL-FRME-BPHLD-MX5",
    "price": 80,
@@ -10827,7 +10827,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-battery/",
-   "name": "Talaria MX5 Battery",
+   "name": "Talaria MX5 OEM Greenway 72V Replacement Battery",
    "brand": "Talaria",
    "sku": "TL-BATT-MAING-MX5",
    "price": 2150,
@@ -10850,7 +10850,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-black-protective-cap/",
-   "name": "Talaria MX5 Black Protective Cap",
+   "name": "Talaria MX5 Black Battery Power Lug Protective Cap",
    "brand": "Talaria",
    "sku": "TL-FRME-RBCPB-MX5",
    "price": 3,
@@ -10873,7 +10873,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-brake-lever/",
-   "name": "Talaria MX5 Brake Lever",
+   "name": "Talaria OEM Front or Rear Brake Lever Blade for Sting MX5 Pro",
    "brand": "Talaria",
    "sku": "",
    "price": 15,
@@ -10896,7 +10896,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-chain-guide-assembly/",
-   "name": "Talaria MX5 Chain Guide Assembly",
+   "name": "Talaria MX5 OEM Complete Chain Guide Assembly with Mounting Bracket",
    "brand": "Talaria",
    "sku": "TL-FRME-CHGDX-MX5",
    "price": 110,
@@ -10942,7 +10942,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-charger/",
-   "name": "Talaria MX5 Charger",
+   "name": "Talaria OEM 72V 15A Smart Charger for Sting MX5 Pro | US Version",
    "brand": "Talaria",
    "sku": "TL-BATT-CHRGR-MX5",
    "price": 380,
@@ -10965,7 +10965,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-complete-e-brake-assembly-with-caliper/",
-   "name": "Talaria Mx5 Complete E-Brake Assembly with Caliper",
+   "name": "Talaria MX5 OEM Complete Hydraulic Brake Assembly | Front or Rear | Pre-Bled",
    "brand": "Talaria",
    "sku": "",
    "price": 200,
@@ -11011,7 +11011,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-dirt-wheelset/",
-   "name": "Talaria MX5 Dirt Wheelset",
+   "name": "Talaria MX5 OEM 19-Inch Dirt Wheels | Front, Rear or Complete Set",
    "brand": "Talaria",
    "sku": "TL-WHEL-DTBKS-MX5",
    "price": 750,
@@ -11034,7 +11034,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-driving-sprocket/",
-   "name": "Talaria MX5 Driving Sprocket",
+   "name": "Talaria MX5 OEM 13-Tooth Front Drive Sprocket | 428 Chain",
    "brand": "Talaria",
    "sku": "TL-MOTR-SP13T-MX5",
    "price": 22,
@@ -11057,7 +11057,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-factory-rear-shock/",
-   "name": "Talaria MX5 Factory Rear Shock",
+   "name": "Talaria Factory Rear Shock for Sting MX5 | Adjustable OEM Suspension",
    "brand": "Talaria",
    "sku": "TL-TLFF-RSHCK-MX5",
    "price": 220,
@@ -11103,7 +11103,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-fork-upper-crown/",
-   "name": "Talaria MX5 Fork Upper Crown",
+   "name": "Talaria Factory Fork Upper Crown for Sting MX5 | OEM Triple Clamp",
    "brand": "Talaria",
    "sku": "TL-TLFF-UCRWN-MX5",
    "price": 60,
@@ -11126,7 +11126,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-front-battery-plate/",
-   "name": "Talaria MX5 Front Battery Plate",
+   "name": "Talaria Front Battery Compartment Plate with Cushion for MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-RPLPS-MX5",
    "price": 38,
@@ -11149,7 +11149,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-gearbox-brace/",
-   "name": "Talaria MX5 Gearbox Brace",
+   "name": "Talaria Gearbox Reinforcement Brace for Sting MX5",
    "brand": "Talaria",
    "sku": "TL-GRBX-RFBRK-MX5",
    "price": 25,
@@ -11172,7 +11172,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-gearbox-clip/",
-   "name": "Talaria Mx5 Gearbox Clip",
+   "name": "Talaria MX5 Drive Sprocket Retaining Clip",
    "brand": "Talaria",
    "sku": "TL-GRBX-HWCC1-MX5",
    "price": 2,
@@ -11218,7 +11218,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-handlebars/",
-   "name": "Talaria MX5 Handlebars",
+   "name": "Talaria Sting MX5 OEM Aluminum Handlebars | 31.8 mm Clamp",
    "brand": "Talaria",
    "sku": "TL-HNDL-MAINX-MX5",
    "price": 45,
@@ -11264,7 +11264,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-o428-chain/",
-   "name": "Talaria MX5 O428 Chain",
+   "name": "Talaria OEM 428 Drive Chain, 108 Links, for Sting MX5 Pro",
    "brand": "Talaria",
    "sku": "TL-WHEL-CH108-MX5",
    "price": 60,
@@ -11287,7 +11287,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-brake-caliper/",
-   "name": "Talaria MX5 Pro Brake Caliper",
+   "name": "Talaria OEM Front or Rear DOT Brake Caliper with Pads for MX5 Pro",
    "brand": "Talaria",
    "sku": "TL-BRKE-LBCLP-MX5",
    "price": 65,
@@ -11310,7 +11310,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-brake-hose/",
-   "name": "Talaria MX5 Pro Brake Hose",
+   "name": "Talaria OEM 7mm DOT Brake Hose for MX5 Pro, Front or Rear",
    "brand": "Talaria",
    "sku": "",
    "price": 45,
@@ -11333,7 +11333,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-e-brake-assembly/",
-   "name": "Talaria MX5 Pro E-Brake Assembly",
+   "name": "Talaria OEM Brake Lever and Master Cylinder Assembly with Cutoff Sensor for MX5 Pro",
    "brand": "Talaria",
    "sku": "",
    "price": 54,
@@ -11356,7 +11356,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-encoder/",
-   "name": "Talaria MX5 Pro Encoder",
+   "name": "Talaria OEM Motor Encoder with Side Cover for Sting MX5 Pro",
    "brand": "Talaria",
    "sku": "TL-HRNS-ENCDR-MX5",
    "price": 65,
@@ -11402,7 +11402,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-factory-fork/",
-   "name": "Talaria MX5 Pro Factory Fork",
+   "name": "Talaria OEM 38 mm Factory Suspension Fork for Sting MX5 Pro",
    "brand": "Talaria",
    "sku": "TL-TLFF-MAINP-MX5",
    "price": 650,
@@ -11425,7 +11425,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-front-wheel-bushings/",
-   "name": "Talaria MX5 Pro Front Wheel Bushings",
+   "name": "Talaria OEM Front Wheel Spacers for MX5 Pro | Left and Right Set",
    "brand": "Talaria",
    "sku": "TL-WHEL-SPCST-MX5",
    "price": 6,
@@ -11448,7 +11448,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-gearbox-assembly/",
-   "name": "Talaria MX5 Pro Gearbox Assembly",
+   "name": "Talaria OEM Complete Gearbox Assembly for Sting MX5 Pro",
    "brand": "",
    "sku": "TL-GRBX-MAINP-MX5",
    "price": 425,
@@ -11471,7 +11471,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-main-harness/",
-   "name": "Talaria MX5 Pro Main Harness",
+   "name": "Talaria OEM Main Wiring Harness with Fuses for Sting MX5 Pro, Off-Road Version",
    "brand": "Talaria",
    "sku": "TL-HRNS-MAINP-MX5",
    "price": 100,
@@ -11494,7 +11494,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-rear-axle/",
-   "name": "Talaria MX5 Pro Rear Axle",
+   "name": "Talaria OEM 15 × 204 mm Rear Wheel Axle for Sting MX5 Pro",
    "brand": "Talaria",
    "sku": "TL-FRME-AXLRR-MX5",
    "price": 15,
@@ -11517,7 +11517,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-regen-lever/",
-   "name": "Talaria MX5 Pro Regen Lever",
+   "name": "Talaria OEM Regenerative Braking Thumb Lever for Sting MX5 Pro",
    "brand": "Talaria",
    "sku": "TL-HNDL-SWTRN-MX5",
    "price": 26,
@@ -11540,7 +11540,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-replacement-motor/",
-   "name": "Talaria MX5 Pro Replacement Motor",
+   "name": "Talaria OEM 72V IPM Replacement Motor for Sting MX5 Pro",
    "brand": "Talaria",
    "sku": "TL-MOTR-MAINP-MX5",
    "price": 795,
@@ -11563,7 +11563,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-pro-stock-replacement-brake-pads/",
-   "name": "Talaria MX5 Pro Stock Replacement Brake Pads",
+   "name": "Talaria OEM MX5 Pro Brake Pads | One Pair for Front or Rear",
    "brand": "Talaria",
    "sku": "TL-BRKE-SKPDS-MX5",
    "price": 15,
@@ -11586,7 +11586,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-programmer-box/",
-   "name": "Talaria MX5 Programmer Box",
+   "name": "Talaria MX5 OEM Controller Firmware Reflash Box – Regen Error Update",
    "brand": "Talaria",
    "sku": "TL-HRNS-PRGRM-MX5",
    "price": 25,
@@ -11601,7 +11601,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Mx5 Programmer Box The very first batch of MX5 bikes had regen braking issues and these programmers were used to fix errors at top speed We ha...",
+   "short": "For the original Talaria MX5 controller only. This box reinstalls factory firmware with the fix for a high-speed regenerative braking error on first-b...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -11609,7 +11609,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-rear-brake-mount/",
-   "name": "Talaria MX5 Rear Brake Mount",
+   "name": "Talaria MX5 Rear Brake Caliper Mount | OEM Rear Wheel Bracket",
    "brand": "Talaria",
    "sku": "TL-FRME-DSGRD-MX5",
    "price": 45,
@@ -11678,7 +11678,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-replacement-peg/",
-   "name": "Talaria MX5 Replacement Peg",
+   "name": "Talaria OEM MX5 Pro Footpeg | Left, Right or Pair",
    "brand": "Talaria",
    "sku": "",
    "price": 35,
@@ -11701,7 +11701,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-replacement-rotor/",
-   "name": "Talaria MX5 Replacement Rotor",
+   "name": "Talaria MX5 Brake Rotor — 220 × 3 mm",
    "brand": "Talaria",
    "sku": "TL-BRKE-RTROS-MX5",
    "price": 25,
@@ -11724,7 +11724,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-replacement-seat/",
-   "name": "Talaria MX5 Replacement Seat",
+   "name": "Talaria MX5 OEM Replacement Seat",
    "brand": "Talaria",
    "sku": "TL-FRME-SEATX-MX5",
    "price": 45,
@@ -11747,7 +11747,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-seat-plastic-cover/",
-   "name": "Talaria MX5 Seat Plastic Cover",
+   "name": "Talaria MX5 Front Seat Plastic Trim Cover | OEM Seat Support Panel",
    "brand": "Talaria",
    "sku": "TL-FRME-STHLD-MX5",
    "price": 14,
@@ -11770,7 +11770,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-swing-arm/",
-   "name": "Talaria MX5 Swing Arm",
+   "name": "Talaria Sting MX5 OEM Rear Swingarm",
    "brand": "Talaria",
    "sku": "TL-FRME-SWAMX-MX5",
    "price": 430,
@@ -11793,7 +11793,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-xxx-pro-display/",
-   "name": "Talaria MX5 XXX Pro Display",
+   "name": "Talaria OEM Color Dash Display for MX5 Pro and XXX Pro",
    "brand": "Talaria",
    "sku": "TL-HNDL-DASHX-MX5",
    "price": 99,
@@ -11816,7 +11816,7 @@
   {
    "id": null,
    "path": "/talaria-nut-m10/",
-   "name": "Talaria Nut (M10)",
+   "name": "Talaria OEM M10 × 1.5 Nut for XXX and Sting | Sold Individually",
    "brand": "Talaria",
    "sku": "TL-FRME-HWPNT-ALL",
    "price": 1,
@@ -11831,7 +11831,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria nut, M10 x 1.5. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10044-56000-000 M10 x 1.5 nut (Talaria spec GB/T 6187.1) Fits: Used ...",
+   "short": "Replace missing or damaged factory hardware with the correct M10 × 1.5 nut. This nut appears in several Talaria assemblies. Fitment ✓ Talaria XXX foot...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -11862,7 +11862,7 @@
   {
    "id": null,
    "path": "/talaria-pan-head-screw-st4-8x13/",
-   "name": "Talaria Pan Head Screw – ST4.8 × 13mm",
+   "name": "Talaria ST4.8 × 13 mm Self-Tapping Pan Head Screw | OEM Bodywork Hardware",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH10-ALL",
    "price": 1,
@@ -11877,7 +11877,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria pan head screw, ST4.8 x 13 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10611-56000-000 Pan head self-tapping screw, ST4.8 x ...",
+   "short": "Replace missing factory screws used in Talaria covers, plastic panels and related fittings. Sold individually so you can order the quantity needed. Fi...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -11908,7 +11908,7 @@
   {
    "id": null,
    "path": "/talaria-rear-axle-motor-pulley-nut-m12x1-25/",
-   "name": "Talaria Rear Axle / Motor Pulley Nut (m12x1.25)",
+   "name": "Talaria M12 × 1.25 Rear Axle / XXX Motor Pulley Nut",
    "brand": "Talaria",
    "sku": "TL-FRME-AXLNT-STING",
    "price": 3.5,
@@ -11977,7 +11977,7 @@
   {
    "id": null,
    "path": "/talaria-rear-rotor-bolt-m6x12/",
-   "name": "Talaria Rear Rotor Bolt – M6 × 12mm",
+   "name": "Talaria Rear Brake Rotor Bolt M6 × 12 mm | XXX and Sting OEM",
    "brand": "Talaria",
    "sku": "TL-BRKE-HWBH4-ALL",
    "price": 1,
@@ -11992,7 +11992,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria rear rotor bolt, M6 x 12 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10634-56000-000 Pan head bolt, M6 x 1.0 thread, 12 mm l...",
+   "short": "Secure the rear brake rotor with the original Talaria mounting bolt. Order individual replacements or six for a complete XXX rear rotor installation. ...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12000,7 +12000,7 @@
   {
    "id": null,
    "path": "/talaria-rear-sprocket-bolt-m8x18/",
-   "name": "Talaria Rear Sprocket Bolt – M8 × 18mm",
+   "name": "Talaria Rear Sprocket Bolt M8 × 18 mm for XXX, MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-FRME-HWSH1-STING",
    "price": 1.25,
@@ -12015,7 +12015,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria rear sprocket bolt, M8 x 18 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10373-56000-000 Hex socket cap head, M8 x 1.25 threa...",
+   "short": "Replace missing or damaged rear sprocket hardware with the original Talaria bolt. The XXX parts catalog specifies five bolts for the rear sprocket. Fi...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12023,7 +12023,7 @@
   {
    "id": null,
    "path": "/talaria-replacement-circuit-breaker/",
-   "name": "Talaria Replacement Circuit Breaker",
+   "name": "Talaria Sting MX3 OEM 100A Circuit Breaker",
    "brand": "Talaria",
    "sku": "TL-HRNS-CRCBK-MX3",
    "price": 15,
@@ -12046,7 +12046,7 @@
   {
    "id": null,
    "path": "/talaria-replacement-fork-pinch-bolts/",
-   "name": "Talaria Replacement Fork Pinch Bolts",
+   "name": "Talaria Factory & FastAce Fork Pinch Bolts | M6×20 Stainless, Set of 4",
    "brand": "Talaria",
    "sku": "TL-TLFF-PNBLT-ALL",
    "price": 5,
@@ -12069,7 +12069,7 @@
   {
    "id": null,
    "path": "/talaria-replacement-peg/",
-   "name": "Talaria Replacement Peg",
+   "name": "Talaria OEM Replacement Footpeg | Sting & XXX, Left or Right",
    "brand": "Talaria",
    "sku": "",
    "price": 25.5,
@@ -12092,7 +12092,7 @@
   {
    "id": null,
    "path": "/talaria-replacement-seat/",
-   "name": "Talaria Replacement Seat",
+   "name": "Talaria Sting MX3 / MX4 OEM Replacement Seat | Black",
    "brand": "Talaria",
    "sku": "TL-FRME-SEATX-MX4",
    "price": 30,
@@ -12115,7 +12115,7 @@
   {
    "id": null,
    "path": "/talaria-rst-fork-lower-crown-with-steerer-tube/",
-   "name": "Talaria RST Fork Lower Crown with Steerer Tube",
+   "name": "RST Killah Lower Fork Crown with Steerer Tube for Talaria and Sur-Ron",
    "brand": "Talaria",
    "sku": "TL-RSTF-LCRWN-ALL",
    "price": 27,
@@ -12138,7 +12138,7 @@
   {
    "id": null,
    "path": "/talaria-rst-fork-upper-crown/",
-   "name": "Talaria RST Fork Upper Crown",
+   "name": "Talaria OEM RST Killah Fork Upper Crown for Sur-Ron and Talaria",
    "brand": "Talaria",
    "sku": "TL-RSTF-UCRWN-ALL",
    "price": 27,
@@ -12161,7 +12161,7 @@
   {
    "id": null,
    "path": "/talaria-segway-surron-x260-missing-axle-bushing/",
-   "name": "Talaria Segway Surron x260 Missing Axle Bushing",
+   "name": "Front Hub Spacer for Sur-Ron X/MX, Talaria and Segway X260",
    "brand": "SUR-RON",
    "sku": "TL-WHEL-AXLBS-ALL",
    "price": 5.5,
@@ -12184,7 +12184,7 @@
   {
    "id": null,
    "path": "/talaria-socket-cap-bolt-m8x50/",
-   "name": "Talaria Socket Cap Bolt – M8 × 50mm",
+   "name": "Talaria XXX Rear Shock Mounting Bolt M8 × 50 mm | OEM Socket Cap",
    "brand": "Talaria",
    "sku": "TL-FRME-HWSH6-XXX",
    "price": 2.5,
@@ -12199,7 +12199,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria socket cap bolt, M8 x 50 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10380-56000-000 Hex socket cap head, M8 x 1.25 thread, ...",
+   "short": "This factory 50 mm socket cap bolt is used in the Talaria XXX rear shock assembly. Match the length and part number to your original hardware. Fitment...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12207,7 +12207,7 @@
   {
    "id": null,
    "path": "/talaria-socket-cap-bolt-m8x55/",
-   "name": "Talaria Socket Cap Bolt – M8 × 55mm",
+   "name": "Talaria Rear Shock Mounting Bolt M8 × 55 mm for XXX and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-HWSH7-XXX",
    "price": 2.5,
@@ -12222,7 +12222,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria socket cap bolt, M8 x 55 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10381-56000-000 Hex socket cap head, M8 x 1.25 thread, ...",
+   "short": "Replace the original 55 mm rear suspension bolt with the correct Talaria socket cap fastener. This part appears in both XXX and MX5 suspension catalog...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12230,7 +12230,7 @@
   {
    "id": null,
    "path": "/talaria-socket-cap-screw-m6x14/",
-   "name": "Talaria Socket Cap Screw – M6 × 14mm",
+   "name": "Talaria OEM Jackshaft Pulley Screw M6 × 14 | XXX",
    "brand": "Talaria",
    "sku": "TL-MOTR-HWCS1-XXS",
    "price": 1,
@@ -12245,7 +12245,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria socket cap screw, M6 x 14 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10412-56000-000 Hex socket cap head, M6 x 1.0 thread, ...",
+   "short": "Original socket cap screw used to secure the jackshaft pulley on the Talaria XXX. Replace individual damaged screws or order six for a complete pulley...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12276,7 +12276,7 @@
   {
    "id": null,
    "path": "/talaria-sting-60v-45ah-spare-battery/",
-   "name": "Talaria STING 60v 45ah Spare Battery (LG 50LT Cells)",
+   "name": "Talaria Sting R MX4 / MX3 OEM 60V Battery | 43.2Ah Nominal, 45Ah Maximum",
    "brand": "Talaria",
    "sku": "TL-BATT-MAINP-MX4",
    "price": 1650,
@@ -12322,7 +12322,7 @@
   {
    "id": null,
    "path": "/talaria-sting-battery-anti-move-rubber/",
-   "name": "Talaria Sting Battery Anti Move Rubber",
+   "name": "Talaria Sting MX3 / MX4 Battery Anti-Rattle Rubber Inserts",
    "brand": "Talaria",
    "sku": "TL-BATT-RBRST-MX",
    "price": 7.5,
@@ -12345,7 +12345,7 @@
   {
    "id": null,
    "path": "/talaria-sting-battery-cushion/",
-   "name": "TALARIA Sting Battery Cushion",
+   "name": "Talaria Sting MX3 / MX4 Front Battery Rubber Cushion with 3M Adhesive",
    "brand": "Talaria",
    "sku": "TL-BATT-CSHST-MXS",
    "price": 6,
@@ -12391,7 +12391,7 @@
   {
    "id": null,
    "path": "/talaria-sting-battery-lid-latch/",
-   "name": "Talaria Sting Battery Lid Latch",
+   "name": "Talaria OEM Battery Lid Latch Bracket | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-BTBKT-MXS",
    "price": 10,
@@ -12414,7 +12414,7 @@
   {
    "id": null,
    "path": "/talaria-sting-battery-lid/",
-   "name": "Talaria Sting Battery Lid",
+   "name": "Talaria Sting MX3 and MX4 R OEM Battery Compartment Lid",
    "brand": "Talaria",
    "sku": "TL-FRME-BTCVR-MXS",
    "price": 15,
@@ -12437,7 +12437,7 @@
   {
    "id": null,
    "path": "/talaria-sting-battery-rear-rubber-bumper/",
-   "name": "Talaria STING Battery Rear Rubber Bumper",
+   "name": "Talaria Sting MX3 / MX4 Rear Battery Rubber Bumper",
    "brand": "Talaria",
    "sku": "TL-BATT-BUMPR-MX",
    "price": 5,
@@ -12460,7 +12460,7 @@
   {
    "id": null,
    "path": "/talaria-sting-battery-tray/",
-   "name": "TALARIA STING Battery Tray",
+   "name": "Talaria Sting MX3 / MX4 / MX5 OEM Lower Battery Tray",
    "brand": "Talaria",
    "sku": "TL-FRME-RPLTY-MXS",
    "price": 10,
@@ -12483,7 +12483,7 @@
   {
    "id": null,
    "path": "/talaria-sting-brake-hose-clip/",
-   "name": "Talaria Sting Brake Hose Clip",
+   "name": "Talaria Sting MX3 / MX4 Rear Brake Hose & Wiring Clip",
    "brand": "Talaria",
    "sku": "TL-FRME-BRKCP-MXS",
    "price": 3,
@@ -12506,7 +12506,7 @@
   {
    "id": null,
    "path": "/talaria-sting-brake-hose-with-barb-and-olive/",
-   "name": "Talaria STING Brake Hose with Barb and Olive",
+   "name": "Talaria OEM Hydraulic Brake Hose with Barb & Olive | MX3, MX4 & XXX",
    "brand": "Talaria",
    "sku": "",
    "price": 15,
@@ -12529,7 +12529,7 @@
   {
    "id": null,
    "path": "/talaria-sting-button-head-screw-m5x14/",
-   "name": "Talaria Sting Button Head Screw – M5 × 14mm",
+   "name": "Talaria M5 × 14 mm Button Head Screw",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH3-ALL",
    "price": 1,
@@ -12544,7 +12544,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria button head screw, M5 x 14 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10430-56000-000 Hex socket button head, M5 thread, 14...",
+   "short": "Genuine Talaria replacement hex-socket button head screw. Thread size — M5Screw length — 14 mmSold individually OEM part number 10430-56000-000. Match...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12552,7 +12552,7 @@
   {
    "id": null,
    "path": "/talaria-sting-chain-guard-and-mount/",
-   "name": "Talaria Sting Chain Guard and Mount",
+   "name": "Talaria Sting MX3 / MX4 OEM Chain Guard with Metal Mounting Bracket",
    "brand": "Talaria",
    "sku": "TL-FRME-CHGRD-MX4",
    "price": 15,
@@ -12575,7 +12575,7 @@
   {
    "id": null,
    "path": "/talaria-sting-chain-upper-guard/",
-   "name": "Talaria Sting Chain Upper Guard",
+   "name": "Talaria Sting MX3 / MX4 / MX5 Upper Swingarm Chain Bumper",
    "brand": "Talaria",
    "sku": "TL-FRME-RBRUG-MXS",
    "price": 5,
@@ -12598,7 +12598,7 @@
   {
    "id": null,
    "path": "/talaria-sting-controller-mount-plate-set/",
-   "name": "Talaria Sting Controller Mount Plate Set",
+   "name": "Talaria Sting MX3 / MX4 Controller Mounting Plates",
    "brand": "Talaria",
    "sku": "TL-FRME-CTMTS-MX4",
    "price": 5,
@@ -12621,7 +12621,7 @@
   {
    "id": null,
    "path": "/talaria-sting-dc-converter-mount/",
-   "name": "Talaria Sting DC Converter Mount",
+   "name": "Talaria Sting MX3 / MX4 / MX5 OEM DC Converter Mounting Bracket",
    "brand": "Talaria",
    "sku": "TL-FRME-DCMNT-MXS",
    "price": 9,
@@ -12667,7 +12667,7 @@
   {
    "id": null,
    "path": "/talaria-sting-dnm-fork-leg/",
-   "name": "Talaria Sting DNM Fork Leg",
+   "name": "DNM USD-8 Replacement Fork Leg | Talaria Sting, XXX & Sur-Ron Light Bee",
    "brand": "Talaria",
    "sku": "",
    "price": 150,
@@ -12690,7 +12690,7 @@
   {
    "id": null,
    "path": "/talaria-sting-driving-sprocket/",
-   "name": "TALARIA STING Driving Sprocket",
+   "name": "Talaria Sting MX3/MX4 13T Drive Sprocket",
    "brand": "Talaria",
    "sku": "TL-WHEL-SP13T-MXS",
    "price": 15,
@@ -12713,7 +12713,7 @@
   {
    "id": null,
    "path": "/talaria-sting-factory-fork-coil-leg/",
-   "name": "Talaria Sting Factory Fork Coil Leg",
+   "name": "Talaria Sting MX3 / MX4 Factory Fork Left Coil Spring Leg",
    "brand": "Talaria",
    "sku": "TL-TLFF-FRKLL",
    "price": 69,
@@ -12759,7 +12759,7 @@
   {
    "id": null,
    "path": "/talaria-sting-factory-fork-upper-crown/",
-   "name": "TALARIA STING Factory Fork Upper Crown",
+   "name": "Talaria Sting MX4 / 2024 MX3 Factory Fork Upper Crown — 45 mm",
    "brand": "Talaria",
    "sku": "TL-TLFF-UCRWN-MX4",
    "price": 50,
@@ -12782,7 +12782,7 @@
   {
    "id": null,
    "path": "/talaria-sting-front-battery-plate/",
-   "name": "Talaria Sting Front Battery Plate",
+   "name": "Talaria Sting MX3 / MX4 Front Battery Plate & Circuit Breaker Mount",
    "brand": "Talaria",
    "sku": "TL-FRME-RPLPL-MXS",
    "price": 25,
@@ -12805,7 +12805,7 @@
   {
    "id": null,
    "path": "/talaria-sting-front-headlight-conversion-kit/",
-   "name": "Talaria STING Front Headlight Conversion Kit",
+   "name": "Talaria OEM XXX High/Low Beam Headlight Conversion Kit for Sting R MX4",
    "brand": "Talaria",
    "sku": "TL-HRNS-LIGST-MX4",
    "price": 120,
@@ -12851,7 +12851,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gear-box-plug-with-dipstick/",
-   "name": "Talaria Sting Gear Box Plug with Dipstick",
+   "name": "Talaria Sting MX3 / MX4 / MX5 Gearbox Oil Filler Plug with Dipstick",
    "brand": "Luna Cycle",
    "sku": "TL-GEARBOX-PLUG-MX4",
    "price": 7,
@@ -12874,7 +12874,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gear-oil/",
-   "name": "Talaria Sting Gear Oil",
+   "name": "Talaria Sting Gearbox Oil · SAE 85W-90 · 90 mL",
    "brand": "Talaria",
    "sku": "TL-GRBX-BXOIL-ALL",
    "price": 10,
@@ -12897,7 +12897,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gearbox-cover/",
-   "name": "TALARIA STING Gearbox Cover",
+   "name": "Talaria Sting Gearbox Cover — MX3, MX4 & MX5",
    "brand": "Talaria",
    "sku": "TL-GEARBOX-CVR-M",
    "price": 3,
@@ -12943,7 +12943,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gearbox-face-plate/",
-   "name": "Talaria Sting Gearbox Face Plate",
+   "name": "Talaria Sting Gearbox Face Plate — MX3, MX4 R and MX5",
    "brand": "Talaria",
    "sku": "TL-GRBX-FCEPL-MXS",
    "price": 65,
@@ -12966,7 +12966,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gearbox-mount-plate/",
-   "name": "Talaria STING Gearbox Mount Plate",
+   "name": "Talaria OEM Gearbox Reinforcement Plate for Sting R MX4",
    "brand": "Talaria",
    "sku": "TL-GEARBOX-TRIPLATE-MX4",
    "price": 5,
@@ -12989,7 +12989,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gearbox-mounts/",
-   "name": "Talaria Sting Gearbox Mounts",
+   "name": "Talaria OEM Gearbox Cover Mounting Bracket for Sting MX3, MX4 and MX5 | Single",
    "brand": "Talaria",
    "sku": "TL-GRBX-GBMNT-MX4",
    "price": 2.5,
@@ -13012,7 +13012,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gearbox-screw-m6x25/",
-   "name": "Talaria Sting Gearbox Screw – M6 × 25mm",
+   "name": "Talaria OEM Gearbox-to-Motor Screw M6 × 25 | Sting",
    "brand": "Bafang",
    "sku": "TL-FRME-HWSH4-MXS",
    "price": 1,
@@ -13027,7 +13027,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting gearbox screw, M6 x 25 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10515-56000-000 Hex socket cap head, M6 x 1.0 threa...",
+   "short": "Replacement mounting screw for securing the Sting gearbox to the motor. Match the original part number and head profile before ordering. Fitment ✓ Tal...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -13035,7 +13035,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gearbox-vent-tube-clip/",
-   "name": "Talaria Sting Gearbox Vent Tube Clip",
+   "name": "Talaria Sting MX3 / MX4 Gearbox Vent Tube Clip",
    "brand": "Talaria",
    "sku": "TL-GRBX-VNTCP-MXS",
    "price": 3,
@@ -13058,7 +13058,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gearbox-vent-tube/",
-   "name": "TALARIA STING Gearbox Vent Tube",
+   "name": "Talaria OEM Gearbox Breather Hose with Clip for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-GRBX-TUBE-MX",
    "price": 2.5,
@@ -13081,7 +13081,7 @@
   {
    "id": null,
    "path": "/talaria-sting-harness-mounting-plate/",
-   "name": "Talaria Sting Harness Mounting Plate",
+   "name": "Talaria OEM Main Wiring Harness Mounting Plate | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-HMPLT-MX4",
    "price": 1,
@@ -13096,7 +13096,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting harness mounting plate. OEM Talaria hardware, sold each (qty 1). Talaria part no. 43354-56000-000 Harness mounting plate Fits: Battery c...",
+   "short": "This small retaining plate helps secure the main wiring harness inside the Sting battery compartment. Replace a missing or damaged plate when servicin...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -13104,7 +13104,7 @@
   {
    "id": null,
    "path": "/talaria-sting-headset-bearing-kit/",
-   "name": "Talaria Sting Headset Bearing Kit",
+   "name": "Talaria OEM Complete Headset Bearing Kit for XXX and Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-TLFF-HDSET-ALL",
    "price": 38,
@@ -13127,7 +13127,7 @@
   {
    "id": null,
    "path": "/talaria-sting-ignition-plate/",
-   "name": "Talaria Sting Ignition Plate",
+   "name": "Talaria OEM Ignition Switch Cover Plate for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-IGPLT-MXS",
    "price": 8,
@@ -13150,7 +13150,7 @@
   {
    "id": null,
    "path": "/talaria-sting-linkage-assembly/",
-   "name": "Talaria Sting Linkage Assembly",
+   "name": "Talaria OEM Rear Suspension Rocker Linkage Assembly for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-LNKST-MX4",
    "price": 55,
@@ -13173,7 +13173,7 @@
   {
    "id": null,
    "path": "/talaria-sting-lower-chain-bumper/",
-   "name": "Talaria Sting Lower Chain Bumper",
+   "name": "Talaria OEM Lower Swingarm Chain Bumper | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-BUMPR-MXS",
    "price": 4,
@@ -13196,7 +13196,7 @@
   {
    "id": null,
    "path": "/talaria-sting-lower-controller-bracket/",
-   "name": "Talaria Sting Lower Controller Bracket",
+   "name": "Talaria OEM Lower Controller Mounting Bracket | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-CLBKT-MXS",
    "price": 4,
@@ -13219,7 +13219,7 @@
   {
    "id": null,
    "path": "/talaria-sting-lower-frame-bushing-kit/",
-   "name": "Talaria Sting Lower Frame Bushing kit",
+   "name": "Talaria Sting Lower Frame Bushing Kit — MX3 / MX4 / MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-LFBSS-MXS",
    "price": 13,
@@ -13242,7 +13242,7 @@
   {
    "id": null,
    "path": "/talaria-sting-lower-linkage-spacer-m12-m8-29/",
-   "name": "Talaria Sting Lower Linkage Spacer (m12-m8-29)",
+   "name": "Talaria OEM Lower Suspension Linkage Spacer | 8 × 12 × 29 mm | Sting",
    "brand": "Talaria",
    "sku": "TL-HDWR-BTBSH-MXS",
    "price": 5,
@@ -13257,7 +13257,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting lower linkage spacer. OEM Talaria hardware, sold each (qty 1). Talaria part no. 42801-56000-000 Spacer, size m12-m8-29 Fits: Lower linka...",
+   "short": "The inner spacer used in the lower suspension linkage on the Talaria Sting. Replace the original sleeve when servicing a worn or damaged linkage. Fitm...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -13265,7 +13265,7 @@
   {
    "id": null,
    "path": "/talaria-sting-main-frame/",
-   "name": "Talaria Sting Main Frame",
+   "name": "Talaria OEM Replacement Main Frame | Sting MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-MAINP-MXS",
    "price": 800,
@@ -13288,7 +13288,7 @@
   {
    "id": null,
    "path": "/talaria-sting-motor-mounting-bolt-80mm/",
-   "name": "Talaria Sting Motor Mounting Bolt 80mm",
+   "name": "Talaria OEM Lower Motor Mounting Bolt M8 × 80 | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-HWSH2-ALL",
    "price": 2.5,
@@ -13311,7 +13311,7 @@
   {
    "id": null,
    "path": "/talaria-sting-mx-battery-lead/",
-   "name": "Talaria Sting MX Battery Lead",
+   "name": "Talaria Sting Battery Discharge Cable 50020-56000-000 | MX3 and Select MX4",
    "brand": "Talaria",
    "sku": "TL-HRNS-RPLBL-MXS",
    "price": 100,
@@ -13380,7 +13380,7 @@
   {
    "id": null,
    "path": "/talaria-sting-mx3-main-harness/",
-   "name": "Talaria Sting MX3 Main Harness",
+   "name": "Talaria Sting MX3 OEM Main Wiring Harness with Fuse",
    "brand": "Talaria",
    "sku": "TL-HRNS-MAINP-MX3",
    "price": 90,
@@ -13403,7 +13403,7 @@
   {
    "id": null,
    "path": "/talaria-sting-mx3-replacement-rotor/",
-   "name": "Talaria Sting MX3 Replacement Rotor",
+   "name": "Talaria Sting MX3 OEM 203 mm Brake Rotor – Front or Rear",
    "brand": "SUR-RON",
    "sku": "",
    "price": 25,
@@ -13426,7 +13426,7 @@
   {
    "id": null,
    "path": "/talaria-sting-mx4-circuit-breaker/",
-   "name": "Talaria STING MX4 Circuit Breaker",
+   "name": "Talaria Sting MX4 OEM Circuit Breaker",
    "brand": "Talaria",
    "sku": "TL-HRNS-CRCBK-MX4",
    "price": 11.5,
@@ -13495,7 +13495,7 @@
   {
    "id": null,
    "path": "/talaria-sting-plastic-subframe-cover-lower/",
-   "name": "Talaria Sting Plastic Subframe Cover (lower)",
+   "name": "Talaria OEM Lower Underseat Subframe Cover for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-SFCVR-MXS",
    "price": 5,
@@ -13541,7 +13541,7 @@
   {
    "id": null,
    "path": "/talaria-sting-rear-fender-mount/",
-   "name": "Talaria Sting Rear Fender Mount",
+   "name": "Talaria OEM Alloy Rear Fender Support Bracket for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-FNDRM-MX4",
    "price": 10,
@@ -13564,7 +13564,7 @@
   {
    "id": null,
    "path": "/talaria-sting-rear-fender/",
-   "name": "Talaria Sting Rear Fender",
+   "name": "Talaria OEM Long Rear Fender for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-FNDRR-MX5",
    "price": 10,
@@ -13610,7 +13610,7 @@
   {
    "id": null,
    "path": "/talaria-sting-rear-stock-fender/",
-   "name": "TALARIA Sting Rear Stock Fender",
+   "name": "Talaria OEM Short Rear Fender for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-FRME-FNDRR-MXS",
    "price": 7.5,
@@ -13633,7 +13633,7 @@
   {
    "id": null,
    "path": "/talaria-sting-replacement-420-o-ring-chain/",
-   "name": "Talaria STING Replacement 420 O-Ring Chain",
+   "name": "Talaria OEM 420 O-Ring Drive Chain, 106 Links for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-WHEL-CH106-MX",
    "price": 30,
@@ -13656,7 +13656,7 @@
   {
    "id": null,
    "path": "/talaria-sting-replacement-ignition-and-lock-set/",
-   "name": "TALARIA Sting Replacement Ignition and Lock Set",
+   "name": "Talaria OEM Ignition Switch and Battery Lock Set with Two Keys for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-HRNS-IGLCK-MXS",
    "price": 35,
@@ -13679,7 +13679,7 @@
   {
    "id": null,
    "path": "/talaria-sting-replacement-kickstand-side-peg-bracket/",
-   "name": "Talaria STING Replacement Kickstand Side Peg Bracket",
+   "name": "Talaria Sting Left Kickstand-Side Footpeg Bracket — MX3 / MX4 / MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-KSBKS-MXS",
    "price": 20,
@@ -13702,7 +13702,7 @@
   {
    "id": null,
    "path": "/talaria-sting-replacement-kickstand/",
-   "name": "TALARIA Sting Replacement Kickstand",
+   "name": "Talaria OEM Replacement Kickstand for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-KSTND-MXS",
    "price": 28,
@@ -13725,7 +13725,7 @@
   {
    "id": null,
    "path": "/talaria-sting-replacement-right-side-peg-bracket/",
-   "name": "Talaria STING Replacement Right Side Peg Bracket",
+   "name": "Talaria OEM Right Footpeg Mounting Bracket for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-PGBKS-MXS",
    "price": 20,
@@ -13748,7 +13748,7 @@
   {
    "id": null,
    "path": "/talaria-sting-seat-plastic-cover/",
-   "name": "Talaria Sting Seat Plastic Cover",
+   "name": "Talaria OEM Front Seat Trim Cover for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-FRME-STHLD-MXS",
    "price": 5,
@@ -13771,7 +13771,7 @@
   {
    "id": null,
    "path": "/talaria-sting-shock-mud-guard/",
-   "name": "Talaria Sting Shock Mud Guard",
+   "name": "Talaria OEM Rear Shock Mudguard | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-MDGRD-MX5",
    "price": 20,
@@ -13794,7 +13794,7 @@
   {
    "id": null,
    "path": "/talaria-sting-socket-cap-linkage-screw-m10x65/",
-   "name": "Talaria Sting Socket Cap Linkage Screw – M10 × 65mm",
+   "name": "Talaria OEM Upper Suspension Linkage Bolt M10 × 65 | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-HWSH1-MXS",
    "price": 2,
@@ -13809,7 +13809,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting upper linkage screw, M10 x 65 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10402-56000-000 Socket cap screw, M10 x 65 m...",
+   "short": "Original socket cap bolt for the upper rear suspension linkage on the Talaria Sting. The matching M10 nut is available separately. Fitment ✓ Talaria S...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -13817,7 +13817,7 @@
   {
    "id": null,
    "path": "/talaria-sting-socket-cap-motor-screw-m8x75/",
-   "name": "Talaria Sting Socket Cap Motor Screw – M8 × 75mm",
+   "name": "Talaria OEM Upper Motor Mounting Bolt M8 × 75 | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-HWSH2-MXS",
    "price": 2.5,
@@ -13832,7 +13832,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting upper motor mount screw, M8 x 75 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10385-56000-000 Socket cap screw, M8 x 75...",
+   "short": "Factory socket cap bolt for the upper motor mounting position. The 75 mm length distinguishes it from the longer lower mounting bolt. Fitment ✓ Talari...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -13840,7 +13840,7 @@
   {
    "id": null,
    "path": "/talaria-sting-stem-faceplate-bolt-with-washer-m6x20/",
-   "name": "Talaria Sting Stem Faceplate Bolt with Washer – M6 × 20mm",
+   "name": "Talaria Sting MX3 / MX4 Stem Faceplate Bolt with Washer — M6 × 20 mm",
    "brand": "Bafang",
    "sku": "TL-FRME-HWSH3-MXS",
    "price": 1.1,
@@ -13855,7 +13855,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting stem faceplate bolt with washer, M6 x 20 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10574-56000-000 Bolt with washer,...",
+   "short": "Genuine Talaria replacement bolt and washer for the handlebar stem faceplate on the Sting MX3 and MX4. Thread size — M6Bolt length — 20 mmWasher inclu...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -13863,7 +13863,7 @@
   {
    "id": null,
    "path": "/talaria-sting-stock-bash-guard/",
-   "name": "Talaria Sting Stock Bash Guard",
+   "name": "Talaria OEM Alloy Bash Guard for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-BSGRD-MXS",
    "price": 45,
@@ -13886,7 +13886,7 @@
   {
    "id": null,
    "path": "/talaria-sting-subframe/",
-   "name": "Talaria Sting Subframe",
+   "name": "Talaria OEM Rear Seat Subframe for Sting MX3, MX4 and MX5 Pro",
    "brand": "Talaria",
    "sku": "TL-FRME-SSBFM-MXS",
    "price": 120,
@@ -13909,7 +13909,7 @@
   {
    "id": null,
    "path": "/talaria-sting-swing-arm-bumper-bushing/",
-   "name": "Talaria Sting Swing Arm Bumper Bushing",
+   "name": "Talaria OEM Lower Chain Bumper Bushing | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-SWMNS-MX5",
    "price": 2,
@@ -13932,7 +13932,7 @@
   {
    "id": null,
    "path": "/talaria-sting-swing-arm-linkage/",
-   "name": "Talaria Sting Swing Arm Linkage",
+   "name": "Talaria Sting MX4/MX5 Swingarm Linkage",
    "brand": "Talaria",
    "sku": "TL-FRME-SALNK-MXS",
    "price": 22,
@@ -13955,7 +13955,7 @@
   {
    "id": null,
    "path": "/talaria-sting-swing-arm/",
-   "name": "Talaria Sting Swing Arm",
+   "name": "Talaria Sting MX3 / MX4 R OEM Swingarm",
    "brand": "Talaria",
    "sku": "TL-FRME-SWGAM-MX4",
    "price": 425,
@@ -14047,7 +14047,7 @@
   {
    "id": null,
    "path": "/talaria-sting-upper-battery-cover/",
-   "name": "Talaria Sting Upper Battery Cover",
+   "name": "Talaria OEM Upper Rear Battery Compartment Cover for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-UPCVS-MXS",
    "price": 7,
@@ -14070,7 +14070,7 @@
   {
    "id": null,
    "path": "/talaria-sting-upper-linkage-spacer-m14-m10-29/",
-   "name": "Talaria Sting Upper Linkage Spacer (m14-m10-29)",
+   "name": "Talaria OEM Upper Rear Suspension Linkage Spacer for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-HDWR-TPBSH-MXS",
    "price": 5,
@@ -14085,7 +14085,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting upper linkage spacer. OEM Talaria hardware, sold each (qty 1). Talaria part no. 42802-56000-000 Spacer, size m14-m10-29 Fits: Upper link...",
+   "short": "Replace the inner spacer in your Sting's upper rear suspension linkage. This is the factory sleeve with a 10 mm center opening. Fitment ✓ Sting MX3, M...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -14093,7 +14093,7 @@
   {
    "id": null,
    "path": "/talaria-sting-upper-nylon-bushing/",
-   "name": "Talaria Sting Upper Nylon Bushing",
+   "name": "Talaria OEM Upper Suspension Linkage Nylon Bushing | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-HDWR-NYB14-STING",
    "price": 1.5,
@@ -14108,7 +14108,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting upper linkage nylon bushing. OEM Talaria hardware, sold each (qty 1). Talaria part no. 42804-56000-000 Nylon bushing Fits: Upper linkage...",
+   "short": "Replace a worn nylon bushing in the upper rear suspension linkage. Order two to replace both sides of the upper pivot. Fitment ✓ Sting MX3, MX4 and MX...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -14185,7 +14185,7 @@
   {
    "id": null,
    "path": "/talaria-stubby-fender-for-sting/",
-   "name": "Talaria Stubby Fender for STING",
+   "name": "Talaria OEM Stubby Swingarm Fender for Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-FNDRS-MXS",
    "price": 9,
@@ -14254,7 +14254,7 @@
   {
    "id": null,
    "path": "/talaria-sur-ron-rst-fork-replacement-seals/",
-   "name": "Talaria - Sur-Ron RST Fork Replacement Seals",
+   "name": "Talaria and Sur-Ron RST Fork Oil Seals | Set of Two",
    "brand": "Talaria",
    "sku": "TL-RSTF-OILST-ALL",
    "price": 27,
@@ -14277,7 +14277,7 @@
   {
    "id": null,
    "path": "/talaria-sur-ron-rst-steering-bumper/",
-   "name": "Talaria - Sur-Ron RST Steering Bumper",
+   "name": "RST Fork Steering Bumper for Talaria Sting and Sur-Ron",
    "brand": "Talaria",
    "sku": "TL-RSTF-BUMPR-ALL",
    "price": 1,
@@ -14300,7 +14300,7 @@
   {
    "id": null,
    "path": "/talaria-surron-replacement-super-moto-tire-front-17/",
-   "name": "Talaria / Surron Replacement Super Moto Tire Front 17''",
+   "name": "Talaria and Sur-Ron 70/90-17 Front Supermoto Replacement Tire",
    "brand": "SUR-RON",
    "sku": "",
    "price": 65,
@@ -14346,7 +14346,7 @@
   {
    "id": null,
    "path": "/talaria-swing-arm-bearing-kit/",
-   "name": "Talaria Swing Arm Bearing Kit",
+   "name": "Talaria OEM Swingarm Pivot Bearing and Bushing Kit for Sting MX3 and MX4",
    "brand": "Talaria",
    "sku": "TL-FRME-BRGST-MXS",
    "price": 25,
@@ -14438,7 +14438,7 @@
   {
    "id": null,
    "path": "/talaria-titanium-upgraded-rear-axle/",
-   "name": "Talaria Titanium Upgraded Rear Axle",
+   "name": "Solid Titanium Rear Axle with Nut for Talaria Sting MX3, MX4 and XXX",
    "brand": "SUR-RON",
    "sku": "TALARIA-LUNA-AXLRR-BLU",
    "price": 60,
@@ -14484,7 +14484,7 @@
   {
    "id": null,
    "path": "/talaria-wheel-bushing-set/",
-   "name": "Talaria Wheel Bushing Set",
+   "name": "Talaria OEM Rear Wheel Spacer Set for Sting MX3, MX4, XXX and XXX Pro",
    "brand": "Talaria",
    "sku": "TL-WHEL-BSHST-Q",
    "price": 18,
@@ -14714,7 +14714,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pedal-kit-hardware-kit/",
-   "name": "Talaria XXX Pedal Kit Hardware Kit",
+   "name": "Luna Talaria XXX Pedal Kit — Replacement Crank Hardware",
    "brand": "Talaria",
    "sku": "TL-FRME-PDLHW-XXX",
    "price": 5,
@@ -14806,7 +14806,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-17-bare-rear-wheel/",
-   "name": "Talaria XXX Pro 17'' Bare Rear wheel",
+   "name": "Talaria XXX Pro 17-Inch Bare Rear Wheel",
    "brand": "Talaria",
    "sku": "",
    "price": 190,
@@ -14875,7 +14875,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-bashguard/",
-   "name": "Talaria XXX Pro Bashguard",
+   "name": "Talaria XXX, XXX Pro & XXX Mini OEM Bash Guard",
    "brand": "Talaria",
    "sku": "TL-FRME-BSGRD-XXS",
    "price": 45,
@@ -14898,7 +14898,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-battery-lead/",
-   "name": "Talaria XXX Pro Battery Lead",
+   "name": "Talaria XXX Series OEM Battery Discharge Cable",
    "brand": "Talaria",
    "sku": "TL-HRNS-RPLBL-XXX",
    "price": 125,
@@ -14967,7 +14967,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-battery-lid/",
-   "name": "Talaria XXX Pro Battery Lid",
+   "name": "Talaria XXX, XXX Pro and XXX Mini Battery Lid",
    "brand": "Talaria",
    "sku": "",
    "price": 58,
@@ -15036,7 +15036,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-chain-guard/",
-   "name": "Talaria XXX Pro Chain Guard",
+   "name": "Talaria XXX / XXX Pro / XXX Mini OEM Chain Guard",
    "brand": "Talaria",
    "sku": "TL-FRME-CHGRD-XXS",
    "price": 15,
@@ -15174,7 +15174,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-front-light/",
-   "name": "Talaria XXX Pro Front Light",
+   "name": "Talaria XXX Pro & XXX Mini OEM Headlight",
    "brand": "Talaria",
    "sku": "TL-HRNS-FTLGT-PRO",
    "price": 75,
@@ -15243,7 +15243,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-harness-guide-clip-mgcl/",
-   "name": "Talaria XXX Pro Harness Guide Clip",
+   "name": "Talaria XXX Side Harness Guide Clip — 12579-54000-000",
    "brand": "Talaria",
    "sku": "TL-FRME-CBLTH-PRO",
    "price": 5,
@@ -15289,7 +15289,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-horn-cover/",
-   "name": "Talaria XXX Pro Horn Cover",
+   "name": "Talaria XXX / XXX Pro / XXX Mini Horn Cover",
    "brand": "Talaria",
    "sku": "TL-FRME-HNCVR-XXS",
    "price": 7,
@@ -15312,7 +15312,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-jackshaft-axle/",
-   "name": "Talaria XXX Pro Jackshaft Axle",
+   "name": "Talaria XXX Jackshaft Axle — XXX, Pro & Mini",
    "brand": "Talaria",
    "sku": "TL-FRME-AXLRR-XXX",
    "price": 15,
@@ -15427,7 +15427,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-jackshaft-washer/",
-   "name": "Talaria XXX Pro Jackshaft Washer",
+   "name": "Talaria XXX, XXX Pro & XXX Mini Jackshaft Nut Washer",
    "brand": "Talaria",
    "sku": "TL-MOTR-HWFW1-XXS",
    "price": 2,
@@ -15450,7 +15450,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-jackshaft/",
-   "name": "Talaria XXX Pro Jackshaft",
+   "name": "Talaria XXX / XXX Pro / XXX Mini OEM Jackshaft",
    "brand": "Talaria",
    "sku": "TL-FRME-RPLJS-XXX",
    "price": 60,
@@ -15496,7 +15496,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-key-fob-kit/",
-   "name": "Talaria XXX Pro Key Fob Kit",
+   "name": "Talaria XXX / XXX Pro Key Fob Kit",
    "brand": "Talaria",
    "sku": "TL-HRNS-KFOB-XXX",
    "price": 85,
@@ -15818,7 +15818,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-power-button/",
-   "name": "Talaria XXX Pro Power Button",
+   "name": "Talaria XXX / XXX Pro Keyless Power Button",
    "brand": "Talaria",
    "sku": "TL-HRNS-NFCPB-XXX",
    "price": 25,
@@ -15841,7 +15841,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-primary-drive-shaft-pulley/",
-   "name": "Talaria XXX Pro Primary Drive Shaft Pulley",
+   "name": "Talaria XXX 46T Jackshaft Pulley",
    "brand": "Talaria",
    "sku": "TL-MOTR-PL46T-XXX",
    "price": 42,
@@ -15864,7 +15864,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-primary-motor-pulley/",
-   "name": "Talaria XXX Pro Primary Motor Pulley",
+   "name": "Talaria XXX Primary Motor Pulley — 23T | XXX, Pro & Mini",
    "brand": "Talaria",
    "sku": "TL-MOTR-PL23T-XXX",
    "price": 20,
@@ -15910,7 +15910,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-rear-fender-mount/",
-   "name": "Talaria XXX Pro Rear Fender Mount",
+   "name": "Talaria XXX Pro / Mini Rear Fender Mount",
    "brand": "Talaria",
    "sku": "TL-FRME-RFBKT-PRO",
    "price": 8,
@@ -15956,7 +15956,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-rear-light/",
-   "name": "Talaria XXX Pro Rear Light",
+   "name": "Talaria XXX Pro / XXX Mini OEM Rear Light",
    "brand": "Talaria",
    "sku": "TL-HRNS-LIGRR-PRO",
    "price": 28,
@@ -16002,7 +16002,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-rear-wheel-fender/",
-   "name": "Talaria XXX Pro Rear Wheel Fender",
+   "name": "Talaria XXX Rear Wheel Fender — XXX, Pro & Mini",
    "brand": "Talaria",
    "sku": "TL-FRME-FNDRS-XXS",
    "price": 15,
@@ -16071,7 +16071,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-replacement-controller/",
-   "name": "Talaria XXX Pro Replacement Controller",
+   "name": "Talaria XXX, XXX Pro & XXX Mini OEM Controller",
    "brand": "Talaria",
    "sku": "TL-HRNS-CNTRL-XXX",
    "price": 449,
@@ -16094,7 +16094,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-replacement-kickstand-side-peg-bracket/",
-   "name": "Talaria XXX Pro Replacement Kickstand Side Peg Bracket",
+   "name": "Talaria XXX Left Footpeg Bracket — Kickstand Side",
    "brand": "Talaria",
    "sku": "TL-FRME-KSBKT-XXX",
    "price": 30,
@@ -16117,7 +16117,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-replacement-kickstand/",
-   "name": "Talaria XXX Pro Replacement Kickstand",
+   "name": "Talaria XXX / XXX Pro Replacement Kickstand",
    "brand": "Talaria",
    "sku": "TL-FRME-KSTND-XXX",
    "price": 25,
@@ -16186,7 +16186,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-screw-st4-2x19/",
-   "name": "Talaria XXX Pro Screw – ST4.2 × 19mm",
+   "name": "Talaria XXX and XXX Pro Under-Seat Screw — ST4.2 × 19 mm",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH1-PRO",
    "price": 1,
@@ -16201,7 +16201,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria seat screw, ST4.2 x 19 mm. OEM Talaria hardware, sold each (qty 1). Talaria part no. 10608-56000-000 Self-tapping screw, ST4.2 x 19 mm Fits: U...",
+   "short": "OEM Talaria self-tapping screw for the under-seat mounting location on the Talaria XXX and XXX Pro. Size — ST4.2 × 19 mmSold individuallyThree screws ...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -16370,7 +16370,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-swing-arm/",
-   "name": "Talaria XXX Pro Swing Arm",
+   "name": "Talaria XXX / XXX Pro / XXX Mini OEM Swingarm",
    "brand": "Talaria",
    "sku": "",
    "price": 399,
@@ -16393,7 +16393,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-tilt-sensor-mount/",
-   "name": "Talaria XXX Pro Tilt Sensor Mount",
+   "name": "Talaria XXX Tilt Sensor Mount — OEM 43198-54000-000",
    "brand": "Talaria",
    "sku": "TL-FRME-TSBKT-XXS",
    "price": 4,
@@ -16416,7 +16416,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-toolkit/",
-   "name": "Talaria XXX Pro Toolkit",
+   "name": "Talaria OEM Metric Tool Kit with Pouch for XXX Pro",
    "brand": "Talaria",
    "sku": "TL-FRME-TLKIT-XXS",
    "price": 25,
@@ -16462,7 +16462,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-upper-motor-bushing/",
-   "name": "Talaria XXX Pro Upper Motor Bushing",
+   "name": "Talaria XXX / XXX Pro / XXX Mini Upper Motor Bushing",
    "brand": "Talaria",
    "sku": "TL-MOTR-HWSP1-XXS",
    "price": 3.5,
@@ -16485,7 +16485,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-rear-fender/",
-   "name": "Talaria XXX Rear Fender",
+   "name": "Talaria XXX Rear Fender — Standard Model Only",
    "brand": "Talaria",
    "sku": "TL-FRME-FNDRR-XXX",
    "price": 10,
@@ -16577,7 +16577,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-replacement-key-fob/",
-   "name": "Talaria XXX Replacement Key Fob",
+   "name": "Blank NFC Replacement Key Fobs for Talaria XXX | Two-Pack",
    "brand": "",
    "sku": "TL-HRNS-NFCKS-XXX",
    "price": 10,
@@ -16715,7 +16715,7 @@
   {
    "id": null,
    "path": "/timer-to-auto-shut-off-ebike-charger/",
-   "name": "Timer to auto shut off Ebike Charger",
+   "name": "E-Bike Charger Shutoff Timer",
    "brand": "",
    "sku": "PLUG-TIMER",
    "price": 25.95,
@@ -16738,7 +16738,7 @@
   {
    "id": null,
    "path": "/titanium-upgraded-rst-fork-front-axle/",
-   "name": "Titanium Upgraded RST Fork Front Axle",
+   "name": "Titanium Front Axle for Sur-Ron and Talaria with Matching RST Killah Fork",
    "brand": "SUR-RON",
    "sku": "TALARIA-LUNA-STCKFRNTAXL-BLU",
    "price": 45,
@@ -16761,7 +16761,7 @@
   {
    "id": null,
    "path": "/waterproof-rechargeable-rear-light/",
-   "name": "Waterproof Rechargeable Rear Light",
+   "name": "Luna Rechargeable Bicycle Rear Light with Removable Elastic Strap",
    "brand": "Luna Cycle",
    "sku": "LIGHT-RR-LR03",
    "price": 12,
@@ -16784,7 +16784,7 @@
   {
    "id": null,
    "path": "/wtb-volt-saddle/",
-   "name": "WTB Volt Saddle",
+   "name": "WTB Volt Narrow Saddle for Luna X2 and Z1 | 135 mm Wide, Steel Rails",
    "brand": "",
    "sku": "LUNA-X2-WTBVOLT",
    "price": 28,
@@ -16807,7 +16807,7 @@
   {
    "id": null,
    "path": "/x1-and-x2-m600-middle-gear-replacement/",
-   "name": "X1 and X2 M600 Middle Gear Replacement",
+   "name": "Bafang M600 OEM Middle Gear Assembly for Luna X1 and X2",
    "brand": "Bafang",
    "sku": "M600-MDL-GEAR",
    "price": 55,
@@ -16830,7 +16830,7 @@
   {
    "id": null,
    "path": "/x1-and-x2-replacement-spider/",
-   "name": "X1 and X2 Replacement Spider",
+   "name": "Bafang M600 104 mm BCD Chainring Spider for Luna X1 and X2",
    "brand": "",
    "sku": "M600-CRA-SPYDER",
    "price": 20,
@@ -16853,7 +16853,7 @@
   {
    "id": null,
    "path": "/x1-x2-and-z1-replacement-spokes/",
-   "name": "X1 X2 and Z1 replacement Spokes",
+   "name": "Luna 262 mm 13G Replacement Spoke and Nipple | X1, X2 and Z1 QUANTA Wheels",
    "brand": "",
    "sku": "XZ-SPOKE",
    "price": 3,
@@ -16899,7 +16899,7 @@
   {
    "id": null,
    "path": "/x2-and-z1-battery-cradle-replacement/",
-   "name": "X2 and Z1 Battery Cradle Replacement",
+   "name": "Luna X2 and Z1 OEM Battery Cradle and Mounting Assembly",
    "brand": "",
    "sku": "LUNA-X2-BATTCRDL",
    "price": 50,
@@ -16922,7 +16922,7 @@
   {
    "id": null,
    "path": "/x2-and-z1-carbon-battery-cover/",
-   "name": "X2 and Z1 Carbon Battery Cover",
+   "name": "Luna X2 and Z1 OEM Carbon Fiber Battery Cover | Matte Black",
    "brand": "",
    "sku": "LUNA-X2-BATTCVR",
    "price": 50,
@@ -16945,7 +16945,7 @@
   {
    "id": null,
    "path": "/x2-and-z1-dropper-seat-post/",
-   "name": "X2 and Z1 Dropper Seat Post",
+   "name": "KS Dropper Seatpost for Luna X1, X2 & Z1 — 31.6 mm / 100 mm",
    "brand": "Luna Cycle",
    "sku": "LUNA-X2-SEATPOST",
    "price": 99,
@@ -16968,7 +16968,7 @@
   {
    "id": null,
    "path": "/x2-and-z1-replacement-charge-port/",
-   "name": "X2 and Z1 replacement charge port",
+   "name": "Luna X2 & Z1 Replacement Charge Port",
    "brand": "",
    "sku": "LUNA-X2-CHRGPORT",
    "price": 9,
@@ -16991,7 +16991,7 @@
   {
    "id": null,
    "path": "/x2-and-z1-replacement-rear-thru-axle/",
-   "name": "X2 and Z1 Replacement Rear Thru Axle",
+   "name": "Luna X2 and Z1 Rear Thru-Axle | 12 × 174 mm, M12 × 1.5",
    "brand": "Luna Cycle",
    "sku": "LUNA-X2-THRUAXL",
    "price": 29,
@@ -17037,7 +17037,7 @@
   {
    "id": null,
    "path": "/x2-x1-m600-beauty-cover/",
-   "name": "X2 X1 M600 beauty cover",
+   "name": "Bafang M600 Motor Trim Cover for Luna X1 and X2",
    "brand": "",
    "sku": "M600-PLSTC-CVR",
    "price": 15,
@@ -17060,7 +17060,7 @@
   {
    "id": null,
    "path": "/x2-x1-z1-freehub-body/",
-   "name": "X2 X1 Z1 Freehub body",
+   "name": "Luna X1, X2 and Z1 Freehub Body — Non-SYZYGY Hubs",
    "brand": "",
    "sku": "LUNA-X2-FREEHUB",
    "price": 38,
@@ -17083,7 +17083,7 @@
   {
    "id": null,
    "path": "/xt60-female-to-female/",
-   "name": "XT60 FEMALE to FEMALE",
+   "name": "Luna XT60 Female-to-Female Adapter for Two Male XT60 Plugs",
    "brand": "",
    "sku": "XT60-F-F",
    "price": 2.95,
@@ -17106,7 +17106,7 @@
   {
    "id": null,
    "path": "/xt60-set-connectors-with-pigtails/",
-   "name": "XT60 Set Connectors with Pigtails",
+   "name": "Luna Cycle XT60 Connector Pair with 14 AWG Pigtails | Male and Female",
    "brand": "",
    "sku": "XT60-PIGS",
    "price": 2.69,
@@ -17129,7 +17129,7 @@
   {
    "id": null,
    "path": "/xt60-to-deans-adapter/",
-   "name": "XT60 to Deans Adapter",
+   "name": "Luna Cycle Male XT60 to Female Deans T-Plug Adapter",
    "brand": "",
    "sku": "",
    "price": 5.95,
@@ -17152,7 +17152,7 @@
   {
    "id": null,
    "path": "/xt90-parallel-adapter-run-2-batteries-as-one/",
-   "name": "Xt90 Parallel Adapter / Run 2 Batteries as One",
+   "name": "Luna XT90 Parallel Battery Adapter for Two Matching E-Bike Batteries",
    "brand": "",
    "sku": "XT90-PARALLEL",
    "price": 11.95,
@@ -17198,7 +17198,7 @@
   {
    "id": null,
    "path": "/xt90-spark-resistant-connector-set/",
-   "name": "XT90 Spark Resistant Connector (Set)",
+   "name": "XT90 Spark-Resistant Connector Set",
    "brand": "",
    "sku": "XT90-SPRK",
    "price": 2.95,
@@ -17267,7 +17267,7 @@
   {
    "id": null,
    "path": "/z1-apollo-apex-ultra-motor-beauty-cover/",
-   "name": "Z1, Apollo, Apex Ultra Motor Beauty Cover",
+   "name": "Bafang Ultra M620 Motor Trim Cover for Luna Z1, Apollo and Apex",
    "brand": "Bafang",
    "sku": "ULTRA-PLSTC-CVR",
    "price": 15,
@@ -17290,7 +17290,7 @@
   {
    "id": null,
    "path": "/z1-apollo-apex-ultra-motor-flat-key-gear/",
-   "name": "Z1, Apollo, Apex Ultra Motor Flat Key Gear",
+   "name": "Bafang Ultra M620 Rotor Flat-Key Gear for Luna Z1, Apollo and Apex",
    "brand": "Bafang",
    "sku": "ULTRA-AXL-KEYGEAR",
    "price": 35,
@@ -17313,7 +17313,7 @@
   {
    "id": null,
    "path": "/z1-apollo-apex-ultra-motor-mid-steel-gear/",
-   "name": "Z1, Apollo, Apex Ultra Motor Mid Steel Gear",
+   "name": "Bafang Ultra M620 Middle Steel Reduction Gear for Luna Z1, Apollo and Apex",
    "brand": "Bafang",
    "sku": "ULTRA-STL-GEAR",
    "price": 35,
