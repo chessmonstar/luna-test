@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T07:40:00.097Z",
+ "fetchedAt": "2026-12-16T04:46:17.542Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 793,
   "errors": 0,
-  "seconds": 64
+  "seconds": 74
  },
  "categories": [
   {
@@ -573,7 +573,7 @@
   {
    "id": null,
    "path": "/48v-3amp-luna-mini-charger/",
-   "name": "48v 3amp Luna Mini Charger",
+   "name": "Luna Cycle 48V 3A Mini E-Bike Charger | Adjustable Charge Limit and XT60",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 59.95,
@@ -619,7 +619,7 @@
   {
    "id": null,
    "path": "/52v-3amp-luna-mini-charger/",
-   "name": "52v 3amp Luna Mini Charger",
+   "name": "Luna Cycle 52V Mini E-Bike Charger | Adjustable 80%, 90% and 100% Charging",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 59.95,
@@ -688,7 +688,7 @@
   {
    "id": null,
    "path": "/72v-mega-17-amp-charger-with-xt60/",
-   "name": "72v Mega 17 Amp Charger with XT60",
+   "name": "Luna 72V 17A Mega Charger for Compatible 20S Batteries | Male XT60",
    "brand": "",
    "sku": "CHRGR-72-MEGA",
    "price": 229,
@@ -1240,7 +1240,7 @@
   {
    "id": null,
    "path": "/bafang-half-grip-twist-throttle-right-side-1/",
-   "name": "BAFANG Half Grip Twist Throttle (Right Side)",
+   "name": "Bafang Right Half-Twist Throttle with Matching Left Grip | BBS02 and BBSHD",
    "brand": "",
    "sku": "BBSXX-TWST-R2",
    "price": 19.95,
@@ -2114,7 +2114,7 @@
   {
    "id": null,
    "path": "/cirrus-bodyfloat-3-1-carbon-suspension-seat-post/",
-   "name": "Cirrus BodyFloat 3.1 Carbon Suspension Seat Post",
+   "name": "KINEKT Suspension Seatpost | 27.2 mm",
    "brand": "KINEKT",
    "sku": "",
    "price": 319.95,
@@ -2804,7 +2804,7 @@
   {
    "id": null,
    "path": "/eclipse-replacement-bafang-motor-extension-cable/",
-   "name": "Eclipse Replacement Bafang Motor Extension Cable",
+   "name": "Bafang Rear Hub Motor Extension Cable for Compatible Luna Eclipse Models",
    "brand": "",
    "sku": "LUNA-ECLIPSE-EXTCBL",
    "price": 20,
@@ -2827,7 +2827,7 @@
   {
    "id": null,
    "path": "/eclipse-replacement-fold-pedal/",
-   "name": "Eclipse Replacement Fold Pedal",
+   "name": "Luna Eclipse Folding Pedal Replacement | 9/16-Inch Thread",
    "brand": "",
    "sku": "LUNA-ECLIPSE-FLD-PDL",
    "price": 20,
@@ -3310,7 +3310,7 @@
   {
    "id": null,
    "path": "/gear-sensor-for-bafang-ultra-and-max-motors/",
-   "name": "Gear Sensor for Bafang Ultra and Max Motors",
+   "name": "GearSensor Shift Sensor for Bafang Ultra M620 and Max M400",
    "brand": "",
    "sku": "ULTRA-GEARSNSR",
    "price": 49.95,
@@ -3639,7 +3639,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1260/7810/BBSXX_LUNA_750_DISPLAY-1-12__21657.1513326783.jpg?compression=lossy"
@@ -3908,7 +3908,7 @@
   {
    "id": null,
    "path": "/luna-charger-48v-advanced-300w-ebike-charger/",
-   "name": "Luna Charger 48V Advanced 300W Ebike Charger",
+   "name": "Luna Advanced 300W Smart E-Bike Charger | 48V 13S | Adjustable Charge Level and Current",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 99.95,
@@ -4391,7 +4391,7 @@
   {
    "id": null,
    "path": "/luna-deluxe-21-18-complete-wheel-set-upgrade-for-surron-x/",
-   "name": "LUNA Deluxe 21 / 18 Complete Wheel Set Upgrade for Surron X",
+   "name": "Luna Deluxe 21/18 Off-Road Wheel Set with 220 mm Front Rotor for Sur-Ron Light Bee X",
    "brand": "",
    "sku": "",
    "price": 550,
@@ -4414,7 +4414,7 @@
   {
    "id": null,
    "path": "/luna-deluxe-21-18-wheel-set-for-talaria-sting/",
-   "name": "LUNA Deluxe 21 / 18 Wheel Set for Talaria Sting",
+   "name": "Luna Deluxe 21/18 Off-Road Wheel Set for Talaria Sting MX3 and MX4",
    "brand": "",
    "sku": "",
    "price": 600,
@@ -4575,7 +4575,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-folder-brake-levers/",
-   "name": "Luna Eclipse Folder Brake Levers",
+   "name": "Luna Eclipse Mechanical E-Brake Lever | Left Front or Right Rear",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 19,
@@ -4805,7 +4805,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-clutch/",
-   "name": "Luna FIXED Replacement Clutch",
+   "name": "Luna Fixed Stealth OEM Replacement Clutch",
    "brand": "",
    "sku": "FIXED-CLUTCH",
    "price": 45,
@@ -4943,7 +4943,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-gates-sprocket/",
-   "name": "Luna FIXED Replacement Gates Sprocket",
+   "name": "Gates Carbon Drive 22T Rear Belt Sprocket",
    "brand": "Luna Cycle",
    "sku": "FIXED-GATES-FWCOG",
    "price": 65,
@@ -6507,7 +6507,7 @@
   {
    "id": null,
    "path": "/luna-x2-enduro-upper-shock-bolt/",
-   "name": "Luna X2 Enduro Upper Shock Bolt",
+   "name": "Luna X1, X2 and Z1 Enduro Upper Rear Shock Mounting Bolt",
    "brand": "Luna Cycle",
    "sku": "M600-FRME-BLT-X2",
    "price": 18,
@@ -6668,7 +6668,7 @@
   {
    "id": null,
    "path": "/o-ring-420-master-link/",
-   "name": "O-Ring 420 Master Link",
+   "name": "420 O-Ring Chain Master Link",
    "brand": "",
    "sku": "",
    "price": 10,
@@ -7013,7 +7013,7 @@
   {
    "id": null,
    "path": "/parts/bafang-parts/bbshd-parts/bafang-wiring-harness/",
-   "name": "Bafang Wiring Harness",
+   "name": "Bafang 1-to-4 Main Wiring Harness for BBS01, BBS02 and BBSHD",
    "brand": "Bafang",
    "sku": "",
    "price": 25.95,
@@ -7519,7 +7519,7 @@
   {
    "id": null,
    "path": "/shimano-rt76-deore-xt-rotor-with-6-bolt-pattern/",
-   "name": "SHIMANO RT76 Deore XT Rotor with 6 Bolt Pattern",
+   "name": "Shimano Six-Bolt Bicycle Disc Brake Rotor",
    "brand": "Shimano",
    "sku": "",
    "price": 40,
@@ -7887,7 +7887,7 @@
   {
    "id": null,
    "path": "/sur-ron-reinforced-riser-clamp/",
-   "name": "Sur-Ron Reinforced Riser Clamp",
+   "name": "Sur-Ron OEM Reinforced Riser Clamp",
    "brand": "SUR-RON",
    "sku": "SURON-HDSET-CLAMP",
    "price": 25,
@@ -9014,7 +9014,7 @@
   {
    "id": null,
    "path": "/talaria-cable-management-straps/",
-   "name": "Talaria Cable Management Straps",
+   "name": "Talaria OEM Rubber Cable Management Straps | XXX and Sting | Pair",
    "brand": "Talaria",
    "sku": "TL-FRME-RBSTR-ALL",
    "price": 3,
@@ -10459,7 +10459,7 @@
   {
    "id": null,
    "path": "/talaria-mx3-throttle/",
-   "name": "Talaria MX3 Throttle",
+   "name": "Talaria Replacement Twist Throttle | Grip Not Included",
    "brand": "Talaria",
    "sku": "TL-HNDL-THRTL-MX3",
    "price": 65,
@@ -10919,7 +10919,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-chain-tensioner-block/",
-   "name": "Talaria MX5 Chain Tensioner Block",
+   "name": "Talaria Sting MX5 OEM Rear Axle Chain Adjuster Block",
    "brand": "Talaria",
    "sku": "TL-FRME-TNSNT-MX5",
    "price": 9,
@@ -11195,7 +11195,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-gearbox-pin/",
-   "name": "Talaria Mx5 Gearbox Pin",
+   "name": "Talaria Sting MX5 OEM Gearbox Alignment Pin | 8 × 30 mm",
    "brand": "Talaria",
    "sku": "TL-MOTR-CYPIN-MX5",
    "price": 3,
@@ -11501,7 +11501,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2757/17234/TALARIA_MX5_-_REAR_AXLE_02__04235.1771292694.jpg?compression=lossy"
@@ -11655,7 +11655,7 @@
   {
    "id": null,
    "path": "/talaria-mx5-red-protective-cap/",
-   "name": "Talaria MX5 Red Protective Cap",
+   "name": "Talaria MX5 Red Power Lug Protective Cap",
    "brand": "Talaria",
    "sku": "TL-FRME-RBCPR-MX5",
    "price": 3,
@@ -12828,7 +12828,7 @@
   {
    "id": null,
    "path": "/talaria-sting-fuse/",
-   "name": "Talaria Sting Fuse",
+   "name": "Talaria OEM Glass Fuse | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-HRNS-FUSEP-R",
    "price": 3,
@@ -13334,7 +13334,7 @@
   {
    "id": null,
    "path": "/talaria-sting-mx-fast-ace-rear-shock/",
-   "name": "Talaria Sting MX Fast Ace Rear Shock",
+   "name": "Adjustable Coil Rear Shock for Talaria Sting",
    "brand": "Talaria",
    "sku": "TL-FSTF-RSHCK",
    "price": 250,
@@ -16209,7 +16209,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-screw-st4-8x12/",
-   "name": "Talaria XXX Pro Screw – ST4.8 × 12mm",
+   "name": "Talaria OEM Under-Seat Self-Tapping Screw | 10605-56000-000",
    "brand": "Talaria",
    "sku": "TL-FRME-HWBH2-XXS",
    "price": 1,
@@ -16224,7 +16224,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria XXX Screw , used under seat on all xxx models Use parts finder for diagram Qty 1 Part No. 10605-56000-000...",
+   "short": "Original Talaria self-tapping screw for under-seat hardware. Sold individually. Fitment ✓ Talaria XXX, XXX Pro and XXX Mini at mounting points that us...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -16692,7 +16692,7 @@
   {
    "id": null,
    "path": "/thudbuster-sondors-ebike-shim/",
-   "name": "Canecreek Thudbuster Shim 27.2 / 28.6",
+   "name": "Cane Creek Thudbuster Seatpost Shim | 27.2 mm to 28.6 mm",
    "brand": "Cane Creek",
    "sku": "THDBSTR-SHIM-28.6",
    "price": 8.95,
@@ -17175,7 +17175,7 @@
   {
    "id": null,
    "path": "/xt90-s-connector-female-with-pigtails/",
-   "name": "XT90-S Connector Female with Pigtails",
+   "name": "XT90-S Female Anti-Spark Battery Connector with Prewired Leads",
    "brand": "",
    "sku": "XT90S-F-PIG",
    "price": 2.99,
