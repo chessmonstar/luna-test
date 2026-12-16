@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T04:46:17.542Z",
+ "fetchedAt": "2026-12-16T19:56:03.285Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 793,
   "errors": 0,
-  "seconds": 74
+  "seconds": 65
  },
  "categories": [
   {
@@ -596,7 +596,7 @@
   {
    "id": null,
    "path": "/48v-standard-lithium-charger-with-mini-xlr/",
-   "name": "48v Standard Lithium Charger with Mini XLR",
+   "name": "Luna 48V Standard Lithium Charger for Shark Batteries | Male Mini-XLR",
    "brand": "",
    "sku": "CHRGR-48-BASIC-MINIXLR",
    "price": 35.95,
@@ -2291,29 +2291,6 @@
    "opts": [],
    "otherOpts": false,
    "short": "LUNA 220mm Rear Rotor Upgrade Kit for Sur-Ron. Fits on the Sur-Ron rear bolt pattern. Upgrade your stock 203mm rotor to the bigger 220mm.",
-   "desc": "",
-   "videos": [],
-   "cats": []
-  },
-  {
-   "id": null,
-   "path": "/copy-of-luna-gator-seat-for-surron-vinyl/",
-   "name": "Luna Non-Slip Vinyl Seat for Talaria Sting MX3, MX4 and MX5",
-   "brand": "Luna Cycle",
-   "sku": "",
-   "price": 51.5,
-   "was": null,
-   "from": false,
-   "high": null,
-   "avail": "in",
-   "stock": null,
-   "imgs": [
-    "products/2623/16268/TALARIA_SEATS_-_ALL__17942.1710400692.jpg?compression=lossy"
-   ],
-   "crumbs": [],
-   "opts": [],
-   "otherOpts": false,
-   "short": "Luna Vinyl Seat for Talaria MX. Made from high quality vegan leather (vinyl). Non slip material. Shop at Luna Cycle.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -4874,7 +4851,7 @@
   {
    "id": null,
    "path": "/luna-fixed-replacement-front-gates-carbon-cdx-chainring/",
-   "name": "Gates Carbon Drive CDX 55T Front Belt Sprocket for Luna Fixed",
+   "name": "Gates Carbon Drive CDX 55T Front Belt Sprocket for Luna Fixed Stealth",
    "brand": "Luna Cycle",
    "sku": "FIXED-CR-FRNT",
    "price": 75,
@@ -6086,6 +6063,29 @@
    "opts": [],
    "otherOpts": false,
    "short": "Luna Threaded BB Adapter for Niner Eccentric Bottom Brackets. Fits Niner Eccentric Bottom Bracket (EBB) bikes with a ~55mm ID.",
+   "desc": "",
+   "videos": [],
+   "cats": []
+  },
+  {
+   "id": null,
+   "path": "/luna-vinyl-seat-for-talaria-mx/",
+   "name": "Luna Non-Slip Vinyl Seat for Talaria Sting MX3, MX4 and MX5",
+   "brand": "Luna Cycle",
+   "sku": "",
+   "price": 51.5,
+   "was": null,
+   "from": false,
+   "high": null,
+   "avail": "in",
+   "stock": null,
+   "imgs": [
+    "products/2623/16268/TALARIA_SEATS_-_ALL__17942.1710400692.jpg?compression=lossy"
+   ],
+   "crumbs": [],
+   "opts": [],
+   "otherOpts": false,
+   "short": "Luna Vinyl Seat for Talaria MX. Made from high quality vegan leather (vinyl). Non slip material. Shop at Luna Cycle.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -14231,7 +14231,7 @@
   {
    "id": null,
    "path": "/talaria-sur-ron-fastace-fork-replacement-seals/",
-   "name": "Talaria Sur-Ron FastAce Fork Replacement Seals",
+   "name": "FastAce Main Fork Oil Seals for Talaria and Sur-Ron | [card number redacted]",
    "brand": "Talaria",
    "sku": "TL-FSTF-FRKOS-ALL",
    "price": 35,
@@ -15473,7 +15473,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-key-fob-bypass-kit/",
-   "name": "Talaria XXX Pro Key Fob Bypass kit",
+   "name": "Talaria XXX and XXX Pro Key Fob Bypass Kit",
    "brand": "Talaria",
    "sku": "TL-HRNS-NFCFX-XXX",
    "price": 30,
@@ -16255,7 +16255,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-small-triangle-rear-linkage/",
-   "name": "Talaria XXX Pro Small triangle rear linkage",
+   "name": "Talaria XXX Pro Small Triangle Rear Suspension Linkage",
    "brand": "Talaria",
    "sku": "TL-FRME-STLNK-PRO",
    "price": 39,
@@ -17247,7 +17247,7 @@
    "name": "Talaria XXX Pro",
    "brand": "Talaria",
    "sku": "STING-XXX0",
-   "price": 3500,
+   "price": 3800,
    "was": null,
    "from": false,
    "high": null,

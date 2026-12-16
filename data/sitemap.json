@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T04:47:14.775Z",
+ "fetchedAt": "2026-12-16T19:56:54.553Z",
  "origin": "https://lunacycle.com",
  "total": 884,
  "types": {
@@ -666,7 +666,7 @@
    "/parts/bafang-parts/bbs02-parts/bbs02-replacement-pinion-bearing/",
    "/luna-fixed-replacement-torque-sensor/",
    "/talaria-front-rotor-bolt-m5x10/",
-   "/copy-of-luna-gator-seat-for-surron-vinyl/",
+   "/luna-vinyl-seat-for-talaria-mx/",
    "/replacement-bbshd-rubber-gasket/",
    "/luna-surron-upgraded-front-hub/",
    "/talaria-mx5-pro-brake-hose/",
@@ -900,18 +900,24 @@
  },
  "brandNames": {
   "/brands/Cyclone.html": "Cyclone",
-  "/eride/": "ERide",
   "/brands/Golden-Motor.html": "Golden Motor",
-  "/kinekt/": "KINEKT",
+  "/eride/": "ERide",
   "/brands/CHAOYANG.html": "CHAOYANG",
-  "/brands/BROOKS.html": "BROOKS"
+  "/kinekt/": "KINEKT",
+  "/brands/BROOKS.html": "BROOKS",
+  "/brands/Bafang.html": "Bafang",
+  "/brands/KMC.html": "KMC",
+  "/brands/SU%252dRON.html": "Sur-Ron Parts"
  },
  "brandProducts": {
   "/brands/Cyclone.html": [],
-  "/eride/": [],
   "/brands/Golden-Motor.html": [],
-  "/kinekt/": [],
+  "/eride/": [],
   "/brands/CHAOYANG.html": [],
-  "/brands/BROOKS.html": []
+  "/kinekt/": [],
+  "/brands/BROOKS.html": [],
+  "/brands/Bafang.html": [],
+  "/brands/KMC.html": [],
+  "/brands/SU%252dRON.html": []
  }
 }
