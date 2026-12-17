@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T19:56:54.553Z",
+ "fetchedAt": "2026-12-17T16:34:23.442Z",
  "origin": "https://lunacycle.com",
  "total": 884,
  "types": {
@@ -900,24 +900,14 @@
  },
  "brandNames": {
   "/brands/Cyclone.html": "Cyclone",
-  "/brands/Golden-Motor.html": "Golden Motor",
   "/eride/": "ERide",
-  "/brands/CHAOYANG.html": "CHAOYANG",
-  "/kinekt/": "KINEKT",
-  "/brands/BROOKS.html": "BROOKS",
-  "/brands/Bafang.html": "Bafang",
-  "/brands/KMC.html": "KMC",
-  "/brands/SU%252dRON.html": "Sur-Ron Parts"
+  "/brands/Golden-Motor.html": "Golden Motor",
+  "/brands/CHAOYANG.html": "CHAOYANG"
  },
  "brandProducts": {
   "/brands/Cyclone.html": [],
-  "/brands/Golden-Motor.html": [],
   "/eride/": [],
-  "/brands/CHAOYANG.html": [],
-  "/kinekt/": [],
-  "/brands/BROOKS.html": [],
-  "/brands/Bafang.html": [],
-  "/brands/KMC.html": [],
-  "/brands/SU%252dRON.html": []
+  "/brands/Golden-Motor.html": [],
+  "/brands/CHAOYANG.html": []
  }
 }

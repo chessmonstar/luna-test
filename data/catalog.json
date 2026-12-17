@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T19:56:03.285Z",
+ "fetchedAt": "2026-12-17T16:33:20.718Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 793,
   "errors": 0,
-  "seconds": 65
+  "seconds": 93
  },
  "categories": [
   {
@@ -34,7 +34,7 @@
   },
   {
    "path": "/bafang-parts/",
-   "name": "Bafang parts",
+   "name": "Bafang Mid-Drive Parts and Upgrades",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -83,7 +83,7 @@
   },
   {
    "path": "/bbs02-parts/",
-   "name": "BBS02 parts",
+   "name": "Bafang BBS02 Parts and Motor Diagram",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -118,7 +118,7 @@
   },
   {
    "path": "/blackfriday/",
-   "name": "Black Friday Sale",
+   "name": "Current Deals",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -181,14 +181,14 @@
   },
   {
    "path": "/install-tools/",
-   "name": "Install Tools",
+   "name": "Bafang Bottom Bracket Adapters and Stabilizers",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/kits/",
-   "name": "KITS",
+   "name": "E-bike conversion kits",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -209,7 +209,7 @@
   },
   {
    "path": "/mid-drive-kits/",
-   "name": "Mid Drive Kits",
+   "name": "Bafang Mid-Drive Kits — BBS02 and BBSHD",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -279,7 +279,7 @@
   },
   {
    "path": "/parts/saddles/",
-   "name": "Saddles",
+   "name": "E-Bike Saddles, Suspension Seatposts & Droppers",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -335,7 +335,7 @@
   },
   {
    "path": "/ultra-parts/",
-   "name": "Ultra Parts",
+   "name": "Bafang Ultra M620 Motor Parts",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -1976,7 +1976,7 @@
   {
    "id": null,
    "path": "/brooks-cambium-c13-saddle-black/",
-   "name": "Brooks Cambium C13 Black Saddle | 132mm, 7 × 9mm Carbon Rails",
+   "name": "Brooks Cambium C13 Black Saddle | 132 mm, 7 × 9 mm Carbon Rails",
    "brand": "BROOKS",
    "sku": "SDL-BROOKS-C13-BLK",
    "price": 176.5,
@@ -2147,7 +2147,7 @@
    "avail": "in",
    "stock": null,
    "imgs": [
-    "products/2266/14404/LUNA_SURRON_AXLE_BLOCK_04__99772.1678420385.jpg?compression=lossy"
+    "products/2266/14408/LUNA_SURRON_AXLE_BLOCK_ALL__51575.1797446121.jpg?compression=lossy"
    ],
    "crumbs": [],
    "opts": [],
@@ -3800,7 +3800,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2424/15317/LUNA_CNC_CF_PEDALS_02__96240.1696460710.jpg?compression=lossy"
@@ -7979,7 +7979,7 @@
   {
    "id": null,
    "path": "/sur-ron-talaria-xxx-jackshaft-seals/",
-   "name": "Sur-Ron -Talaria XXX Jackshaft Seals",
+   "name": "Sur-Ron Light Bee & Talaria XXX Jackshaft Seals | Pair",
    "brand": "SUR-RON",
    "sku": "TL-MOTR-OILST-XXX",
    "price": 10,
@@ -13058,7 +13058,7 @@
   {
    "id": null,
    "path": "/talaria-sting-gearbox-vent-tube/",
-   "name": "Talaria OEM Gearbox Breather Hose with Clip for Sting MX3 and MX4",
+   "name": "Talaria OEM Gearbox Breather Hose with Spring Clip | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-GRBX-TUBE-MX",
    "price": 2.5,
@@ -13817,7 +13817,7 @@
   {
    "id": null,
    "path": "/talaria-sting-socket-cap-motor-screw-m8x75/",
-   "name": "Talaria OEM Upper Motor Mounting Bolt M8 × 75 | Sting MX3, MX4 and MX5",
+   "name": "Talaria OEM Upper Motor Mounting Bolt M8 × 75 mm | Sting MX3, MX4 and MX5",
    "brand": "Talaria",
    "sku": "TL-FRME-HWSH2-MXS",
    "price": 2.5,
@@ -13832,7 +13832,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Factory socket cap bolt for the upper motor mounting position. The 75 mm length distinguishes it from the longer lower mounting bolt. Fitment ✓ Talari...",
+   "short": "Sold individually. Factory socket cap bolt for the upper motor mounting position. The 75 mm length distinguishes it from the longer lower mounting bol...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -15082,7 +15082,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-charge-port-hardware/",
-   "name": "Talaria XXX Pro Charge Port Hardware",
+   "name": "Talaria XXX Charge Port Mounting Hardware | Bolt and Nut",
    "brand": "Talaria",
    "sku": "TL-FRME-CHPHW-XXS",
    "price": 1.5,
@@ -15266,7 +15266,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-harness-guide-clip/",
-   "name": "Talaria XXX Pro Harness Guide Clip",
+   "name": "Talaria XXX, XXX Pro and XXX Mini Head Tube Harness Guide Clip | 12577-54000-000",
    "brand": "Talaria",
    "sku": "TL-FRME-CTHLD-XXS",
    "price": 1,
@@ -15749,7 +15749,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-nfc-sensor/",
-   "name": "Talaria XXX Pro NFC Sensor",
+   "name": "Talaria XXX and XXX Pro NFC Sensor with Adhesive",
    "brand": "Talaria",
    "sku": "TL-HRNS-NFCSS-XXX",
    "price": 11,
