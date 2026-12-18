@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T16:33:20.718Z",
+ "fetchedAt": "2026-12-18T16:16:47.693Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,26 +8,26 @@
   "categories": 50,
   "requests": 793,
   "errors": 0,
-  "seconds": 93
+  "seconds": 170
  },
  "categories": [
   {
    "path": "/18650-ebike-battery/",
-   "name": "Batteries & Chargers",
+   "name": "E-Bike Batteries & Chargers",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
-   "path": "/48v/",
-   "name": "48v",
+   "path": "/52v/",
+   "name": "52V conversion battery packs",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/accs/",
-   "name": "Accs",
+   "name": "Bafang Throttles, Brake Levers and Sensors",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -41,28 +41,28 @@
   },
   {
    "path": "/bare-bones/",
-   "name": "Bare Bones",
+   "name": "Bafang Replacement Motors and Controllers",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/batteries/battery-bags/",
-   "name": "Battery Bags",
+   "name": "E-Bike Battery Bags & Triangle Frame Bags",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/batteries/chargers/",
-   "name": "Chargers",
+   "name": "E-Bike Battery Chargers",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/batteries/connectors-and-wires/",
-   "name": "Connectors",
+   "name": "E-Bike Battery Connectors, Wire & Adapters",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -104,14 +104,14 @@
   },
   {
    "path": "/bbshd-parts/",
-   "name": "BBSHD parts",
+   "name": "Bafang BBSHD Parts and Motor Diagram",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/bbsxx-parts/",
-   "name": "BBSXX Parts",
+   "name": "Bafang BBS02 and BBSHD Accessories",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -132,21 +132,21 @@
   },
   {
    "path": "/displays/",
-   "name": "Displays",
+   "name": "Bafang Displays for BBSHD and BBS02",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/e-motos/",
-   "name": "E-Motos",
+   "name": "Electric Dirt Bikes & Off-Road E-Motos",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/ebikes/",
-   "name": "Ebikes",
+   "name": "Luna X2, X2.5, Eclipse & Fixed Stealth",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -174,7 +174,7 @@
   },
   {
    "path": "/forks/",
-   "name": "Suspension",
+   "name": "Talaria & Sur-Ron Forks, Headsets & Suspension",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -216,7 +216,7 @@
   },
   {
    "path": "/misc/",
-   "name": "Misc",
+   "name": "E-Bike Watt Meter",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -244,14 +244,14 @@
   },
   {
    "path": "/other-parts/",
-   "name": "Other Parts",
+   "name": "Luna E-Bike Displays, Controls & Replacement Parts",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/packs/",
-   "name": "Packs",
+   "name": "Luna E-Bike Replacement Batteries",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -265,14 +265,14 @@
   },
   {
    "path": "/parts/brakes/",
-   "name": "Brakes",
+   "name": "Talaria, Sur-Ron & E-Bike Brake Pads and Rotors",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/parts/misc/",
-   "name": "Accessories & Tools",
+   "name": "E-Bike Accessories, Lights & Tools",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -286,21 +286,21 @@
   },
   {
    "path": "/parts/wheels-and-tires/",
-   "name": "Wheels and Tires",
+   "name": "Talaria & Sur-Ron Wheels, Tires & Tubes",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/pit-bikes/",
-   "name": "Pit Bikes",
+   "name": "Electric Pit Bikes & Mini Dirt Bikes",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/replacement-parts/",
-   "name": "Replacement Parts",
+   "name": "Sur-Ron Replacement Parts for Light Bee X & MX",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -321,14 +321,14 @@
   },
   {
    "path": "/sur-ron-parts/",
-   "name": "Sur-Ron Parts",
+   "name": "Sur-Ron Light Bee Parts & Upgrades",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/talaria-parts/",
-   "name": "Talaria Parts",
+   "name": "Talaria Parts & Accessories",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -342,14 +342,14 @@
   },
   {
    "path": "/upgrade-parts/",
-   "name": "Upgrade parts",
+   "name": "Talaria Upgrades & Performance Parts",
    "crumbs": [],
    "desc": "",
    "products": []
   },
   {
    "path": "/upgrades/",
-   "name": "Upgrades",
+   "name": "Sur-Ron Light Bee Upgrades & Performance Parts",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -2620,7 +2620,7 @@
   {
    "id": null,
    "path": "/deposit-for-local-bike-pickup/",
-   "name": "Deposit for local bike pickup",
+   "name": "$100 Local Bike Pickup Deposit",
    "brand": "",
    "sku": "",
    "price": 100,
@@ -2957,7 +2957,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Electro & Co ETM RTR Lite 2.0 electric pit bike - a bigger 70H motor and 420 chain on the full-size RTR platform. Off-road use only, from Luna Cycle.",
+   "short": "Compare the RTR Lite 2.0’s 70H motor, 420 chain, removable 60V battery and adjustable footpegs with the original Lite.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -2965,7 +2965,7 @@
   {
    "id": null,
    "path": "/electro-co-etm-rtr-lite-electric-pit-bike/",
-   "name": "Electro & Co ETM RTR Lite Electric Pit Bike",
+   "name": "Electro & Co ETM RTR Lite Electric Pit Bike (Original)",
    "brand": "Electro & Co",
    "sku": "ELECTRO-ETMRTR",
    "price": 1499,
@@ -2980,7 +2980,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Electro & Co ETM RTR Lite electric pit bike — the full-size RTR e-moto platform tuned plush for riders stepping in. Off-road use only, from Luna Cycle.",
+   "short": "Check original RTR Lite specifications, including its 65H motor, 5 kW peak output and 30-inch seat. Compare the Lite 2.0.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -3003,7 +3003,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Electro & Co ETM RTR Scout electric pit bike - the lightest RTR, with 4kW, 40+ mph, and a 48V swappable battery. Off-road use only, from Luna Cycle.",
+   "short": "Explore the RTR Scout’s 4 kW peak output, removable 48V battery, three power settings and 30-inch seat.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -3011,7 +3011,7 @@
   {
    "id": null,
    "path": "/electro-co-etm-rtr-sport-electric-pit-bike/",
-   "name": "Electro & Co - ETM RTR Sport Electric Pit Bike",
+   "name": "Electro & Co ETM RTR Sport Electric Pit Bike (2026)",
    "brand": "Electro & Co",
    "sku": "ELECTRO-RTRSPT",
    "price": 2549.15,
@@ -3026,7 +3026,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Electro & Co ETM RTR Sport electric pit bike — a 2026 e-moto with the Revolver motor, 420 moto drivetrain and reinforced chassis. Off-road use only.",
+   "short": "Compare the 2026 RTR Sport’s 8 kW motor, removable 72V battery, adjustable suspension and 30-inch seat.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -3034,7 +3034,7 @@
   {
    "id": null,
    "path": "/electro-co-the-rizzler-electric-mini-bike/",
-   "name": "Electro & Co The Rizzler Electric Mini Bike",
+   "name": "Electro & Co Rizzler 60V Electric Mini Bike",
    "brand": "Electro & Co",
    "sku": "ELECTRO-RIZZLR",
    "price": 1784.15,
@@ -3057,7 +3057,7 @@
   {
    "id": null,
    "path": "/electro-co-the-rizzler-sport-electric-mini-bike/",
-   "name": "Electro & Co The Rizzler Sport Electric Mini Bike",
+   "name": "Electro & Co Rizzler Sport 72V Electric Mini Bike",
    "brand": "Electro & Co",
    "sku": "ELECTRO-RIZSPT",
    "price": 2294.15,
@@ -3080,7 +3080,7 @@
   {
    "id": null,
    "path": "/eride-mini-r/",
-   "name": "ERide Mini R",
+   "name": "E Ride Pro Mini R Electric Dirt Bike",
    "brand": "ERide",
    "sku": "ERIDE-MINIR",
    "price": 2999.95,
@@ -3103,7 +3103,7 @@
   {
    "id": null,
    "path": "/eride-pro-4-0/",
-   "name": "ERide PRO 4.0",
+   "name": "E Ride PRO 4.0",
    "brand": "ERide",
    "sku": "",
    "price": 4999,
@@ -3126,7 +3126,7 @@
   {
    "id": null,
    "path": "/eride-pro-ss-3-0/",
-   "name": "ERide Pro SS 3.0",
+   "name": "E Ride Pro SS 3.0",
    "brand": "ERide",
    "sku": "ERIDE-PROSS3",
    "price": 4699,
@@ -4598,7 +4598,7 @@
   {
    "id": null,
    "path": "/luna-eclipse-folding-ebike/",
-   "name": "Luna Eclipse Folding Ebike",
+   "name": "Luna Eclipse Folding Bike with Gates CDX Belt Drive",
    "brand": "",
    "sku": "",
    "price": 1199,
@@ -6714,7 +6714,7 @@
   {
    "id": null,
    "path": "/oem-super-moto-wheel-set-for-xxx/",
-   "name": "OEM Super Moto Wheel Set for XXX",
+   "name": "Talaria XXX and XXX Pro OEM 17-Inch Supermoto Wheels",
    "brand": "Talaria",
    "sku": "",
    "price": 500,
@@ -8301,7 +8301,7 @@
   {
    "id": null,
    "path": "/surron-replacement-handlebar-stem/",
-   "name": "Sur-Ron Replacement Handlebar Stem for Light Bee X, MX and Segway X260",
+   "name": "Sur-Ron Replacement Handlebar Stem | Light Bee X, MX and Segway X260",
    "brand": "SUR-RON",
    "sku": "SURON-STEM",
    "price": 35,
@@ -8554,7 +8554,7 @@
   {
    "id": null,
    "path": "/surron-x-bike-black-edition/",
-   "name": "Surron X Bike (Black Edition)",
+   "name": "Sur-Ron Light Bee X — Black Edition",
    "brand": "SUR-RON",
    "sku": "",
    "price": 3995,
@@ -10206,7 +10206,7 @@
   {
    "id": null,
    "path": "/talaria-komodo/",
-   "name": "Talaria Komodo",
+   "name": "Talaria Komodo 32 kW Electric Dirt Bike",
    "brand": "Talaria",
    "sku": "STING-KMD",
    "price": 5000,
@@ -10221,7 +10221,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Komodo electric dirt bike — a 96V closed-course e-moto with long-travel suspension and huge instant torque. Off-road use only, from Luna Cycle.",
+   "short": "The Talaria Komodo delivers 32 kW of peak power and 754 N·m of torque at the rear wheel. Standard wheels are 21 inches up front and 18 inches at the rear.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -11816,7 +11816,7 @@
   {
    "id": null,
    "path": "/talaria-nut-m10/",
-   "name": "Talaria OEM M10 × 1.5 Nut for XXX and Sting | Sold Individually",
+   "name": "Talaria OEM M10 Nut — 10044-56000-000 | Sold Individually",
    "brand": "Talaria",
    "sku": "TL-FRME-HWPNT-ALL",
    "price": 1,
@@ -11831,7 +11831,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Replace missing or damaged factory hardware with the correct M10 × 1.5 nut. This nut appears in several Talaria assemblies. Fitment ✓ Talaria XXX foot...",
+   "short": "Talaria OEM M10 nut, sold individually. Thread pitch is under review: confirm the pitch of your mating hardware with Luna Support before ordering. Thi...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12161,7 +12161,7 @@
   {
    "id": null,
    "path": "/talaria-segway-surron-x260-missing-axle-bushing/",
-   "name": "Front Hub Spacer for Sur-Ron X/MX, Talaria and Segway X260",
+   "name": "Front Hub Spacer for Select Talaria Models, Segway X260 and Sur-Ron Light Bee X (Through 2025)",
    "brand": "SUR-RON",
    "sku": "TL-WHEL-AXLBS-ALL",
    "price": 5.5,
@@ -12299,7 +12299,7 @@
   {
    "id": null,
    "path": "/talaria-sting-and-xxx-220mm-rotor/",
-   "name": "Talaria Sting and XXX 220mm Rotor",
+   "name": "Talaria 220 mm Brake Rotor — Front or Rear",
    "brand": "Talaria",
    "sku": "",
    "price": 15,
@@ -12644,7 +12644,7 @@
   {
    "id": null,
    "path": "/talaria-sting-dc-converter/",
-   "name": "Talaria Sting DC Converter",
+   "name": "Talaria OEM DC Converter — 50030-54001-000",
    "brand": "Talaria",
    "sku": "TL-HRNS-DCATP-ALL",
    "price": 21,
@@ -13610,7 +13610,7 @@
   {
    "id": null,
    "path": "/talaria-sting-rear-stock-fender/",
-   "name": "Talaria OEM Short Rear Fender for Sting MX3 and MX4",
+   "name": "Talaria OEM Short Rear Fender | Sting MX3 and Matching MX4 Applications",
    "brand": "Talaria",
    "sku": "TL-FRME-FNDRR-MXS",
    "price": 7.5,
@@ -14162,7 +14162,7 @@
   {
    "id": null,
    "path": "/talaria-stock-replacement-tire/",
-   "name": "Talaria Stock Replacement Tire",
+   "name": "Talaria Sting OEM 19-inch CST Replacement Tire",
    "brand": "SUR-RON",
    "sku": "",
    "price": 50,
@@ -14231,7 +14231,7 @@
   {
    "id": null,
    "path": "/talaria-sur-ron-fastace-fork-replacement-seals/",
-   "name": "FastAce Main Fork Oil Seals for Talaria and Sur-Ron | [card number redacted]",
+   "name": "FastAce Main Fork Oil Seals for Talaria and Sur-Ron | 40492-56002-000",
    "brand": "Talaria",
    "sku": "TL-FSTF-FRKOS-ALL",
    "price": 35,
@@ -14323,7 +14323,7 @@
   {
    "id": null,
    "path": "/talaria-surron-replacement-super-moto-tire-rear-17/",
-   "name": "Talaria / Surron Replacement Super Moto Tire Rear 17''",
+   "name": "Talaria XXX OEM Rear Supermoto Tire | 90/80-17",
    "brand": "SUR-RON",
    "sku": "",
    "price": 65,
@@ -14507,7 +14507,7 @@
   {
    "id": null,
    "path": "/talaria-wire-clip/",
-   "name": "Talaria Wire Clip",
+   "name": "Talaria XXX and Komodo Wire Clip | OEM 43356-54000-000",
    "brand": "Talaria",
    "sku": "TL-FRME-CBLGD-ALL",
    "price": 3,
@@ -14691,7 +14691,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-off-road-wheel-set/",
-   "name": "Talaria XXX Off-Road Wheel Set",
+   "name": "Talaria XXX and XXX Pro Off-Road Wheel Set | 19-Inch Front, 17-Inch Rear",
    "brand": "",
    "sku": "",
    "price": 500,
@@ -14944,7 +14944,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-battery-lid-quick-release/",
-   "name": "Talaria XXX Pro Battery Lid Quick Release",
+   "name": "Talaria XXX Battery Lid Quick Release | OEM 40452-54001-000",
    "brand": "Talaria",
    "sku": "TL-FRME-QRPN2-XXS",
    "price": 9,
@@ -14990,7 +14990,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-battery/",
-   "name": "Talaria XXX Pro Battery",
+   "name": "Talaria XXX / XXX Pro / XXX Mini OEM Battery — 60 V, 38.4 Ah Nominal",
    "brand": "Talaria",
    "sku": "TL-BATT-MAINP-XXS",
    "price": 1200,
@@ -15220,7 +15220,7 @@
   {
    "id": null,
    "path": "/talaria-xxx-pro-harness-guide-6m7b/",
-   "name": "Talaria XXX Pro Harness Guide",
+   "name": "Talaria XXX / XXX Pro / XXX Mini Main Harness Guide",
    "brand": "Talaria",
    "sku": "TL-HRNS-WGBKT-PRO",
    "price": 4,
@@ -17014,7 +17014,7 @@
   {
    "id": null,
    "path": "/x2-enduro-ebike-vh7d/",
-   "name": "X2 Enduro Ebike",
+   "name": "Luna X2 Enduro Carbon Full-Suspension Mountain Bike",
    "brand": "Luna Cycle",
    "sku": "EBIKE-LUNAX2",
    "price": 3800,
@@ -17247,7 +17247,7 @@
    "name": "Talaria XXX Pro",
    "brand": "Talaria",
    "sku": "STING-XXX0",
-   "price": 3800,
+   "price": 3500,
    "was": null,
    "from": false,
    "high": null,
