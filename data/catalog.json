@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T16:16:47.693Z",
+ "fetchedAt": "2026-12-19T15:29:33.316Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 793,
   "errors": 0,
-  "seconds": 170
+  "seconds": 70
  },
  "categories": [
   {
@@ -14836,7 +14836,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2787/17434/IMG_2937__62322.1787703579.jpg?compression=lossy"
