@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T15:29:33.316Z",
+ "fetchedAt": "2026-12-20T15:42:16.581Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 793,
   "errors": 0,
-  "seconds": 70
+  "seconds": 67
  },
  "categories": [
   {
@@ -15112,7 +15112,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2712/16878/TALARIA_XXX_-_CHARGEPORT_03__43910.1735872808.jpg?compression=lossy"
