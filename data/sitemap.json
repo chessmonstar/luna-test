@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20T15:43:08.218Z",
+ "fetchedAt": "2026-12-21T19:50:20.063Z",
  "origin": "https://lunacycle.com",
  "total": 884,
  "types": {
@@ -899,25 +899,27 @@
   ]
  },
  "brandNames": {
-  "/brands/Cyclone.html": "Cyclone",
-  "/brands/Golden-Motor.html": "Golden Motor",
   "/eride/": "ERide",
+  "/brands/Golden-Motor.html": "Golden Motor",
+  "/brands/Cyclone.html": "Cyclone",
   "/brands/CHAOYANG.html": "CHAOYANG",
-  "/kinekt/": "KINEKT",
   "/brands/BROOKS.html": "BROOKS",
-  "/brands/Bafang.html": "Bafang",
+  "/kinekt/": "KINEKT",
   "/brands/KMC.html": "KMC",
-  "/brands/SU%252dRON.html": "Sur-Ron Light Bee Parts & Upgrades"
+  "/brands/Bafang.html": "Bafang",
+  "/brands/SU%252dRON.html": "Sur-Ron Light Bee Parts & Upgrades",
+  "/magura/": "Magura"
  },
  "brandProducts": {
-  "/brands/Cyclone.html": [],
-  "/brands/Golden-Motor.html": [],
   "/eride/": [],
+  "/brands/Golden-Motor.html": [],
+  "/brands/Cyclone.html": [],
   "/brands/CHAOYANG.html": [],
-  "/kinekt/": [],
   "/brands/BROOKS.html": [],
-  "/brands/Bafang.html": [],
+  "/kinekt/": [],
   "/brands/KMC.html": [],
-  "/brands/SU%252dRON.html": []
+  "/brands/Bafang.html": [],
+  "/brands/SU%252dRON.html": [],
+  "/magura/": []
  }
 }
