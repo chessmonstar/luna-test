@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T19:49:33.761Z",
+ "fetchedAt": "2026-12-22T17:34:04.394Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 793,
   "errors": 0,
-  "seconds": 63
+  "seconds": 72
  },
  "categories": [
   {
@@ -146,7 +146,7 @@
   },
   {
    "path": "/ebikes/",
-   "name": "Luna X2, X2.5, Eclipse & Fixed Stealth",
+   "name": "Luna Electric Bikes: X2, X2.5, Eclipse & Fixed Stealth",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -396,7 +396,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/139/849/wire_12_gauge__21803.1441273080.jpg?compression=lossy"
@@ -419,7 +419,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/140/846/10_gauge_wire__19149.1441272412.jpg?compression=lossy"
@@ -550,7 +550,7 @@
   {
    "id": null,
    "path": "/4-ga-arctic-ultraflex-premier-single-conductor-wire-per-foot/",
-   "name": "Polar Wire Arctic Ultraflex Blue 4 AWG Battery Cable | Per Foot",
+   "name": "Polar Wire Arctic Ultraflex 4 AWG Battery Cable | Per Foot",
    "brand": "",
    "sku": "",
    "price": 2.5,
@@ -603,7 +603,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/904/12474/mini_xlr_charger_01__82018.1593488997.jpg?compression=lossy"
@@ -642,7 +642,7 @@
   {
    "id": null,
    "path": "/6-ga-arctic-ultraflex-premier-single-conductor-wire-per-foot/",
-   "name": "Polar Wire Arctic Ultraflex Blue 6 AWG Battery Cable | Per Foot",
+   "name": "Polar Wire Arctic Ultraflex 6 AWG Battery Cable | Per Foot",
    "brand": "",
    "sku": "",
    "price": 1.5,
@@ -718,7 +718,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/1783/10884/apocalypse_v1_controller_1_of_2__90689.1549511427.jpg?compression=lossy"
@@ -971,7 +971,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/525/4164/bbs02_lunacycle__06323.1471556781.jpg?compression=lossy"
@@ -994,7 +994,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/662/12964/bbs02kit__76535.1710154678.jpg?compression=lossy"
@@ -1569,7 +1569,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/136/851/awg_wire__87111.1441273314.jpg?compression=lossy"
@@ -3616,7 +3616,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/1260/7810/BBSXX_LUNA_750_DISPLAY-1-12__21657.1513326783.jpg?compression=lossy"
@@ -3800,7 +3800,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2424/15317/LUNA_CNC_CF_PEDALS_02__96240.1696460710.jpg?compression=lossy"
@@ -4820,7 +4820,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Luna FIXED Replacement Display Extension. Replacement Main Wire Harness for Luna FIXED. Shop at Luna Cycle.",
+   "short": "Luna FIXED Replacement Display Extension. Replacement display extension cable for the Luna FIXED. Shop at Luna Cycle.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -5702,7 +5702,7 @@
   {
    "id": null,
    "path": "/luna-rear-cnc-brake-guard-for-surron/",
-   "name": "LUNA Rear CNC Brake Guard for Surron",
+   "name": "Luna Rear CNC Brake Guard for Sur-Ron X",
    "brand": "Luna Cycle",
    "sku": "",
    "price": 40,
@@ -5717,7 +5717,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "LUNA Rear CNC Brake Guard for Surron. First Surron. CNC from 6061 Aluminum. Anodized in 4 possible colors. Easy 5 minute install.",
+   "short": "Luna Rear CNC Brake Guard for Sur-Ron X. First Surron. CNC from 6061 Aluminum. Anodized in 4 possible colors. Easy 5 minute install.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -5893,7 +5893,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2096/13214/luna_chain_guard_10__18615.1611284857.jpg?compression=lossy"
@@ -6652,7 +6652,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/1622/11369/nickel__01988.1558493580.jpg?compression=lossy"
@@ -6767,7 +6767,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/172/1003/gear_1__06178.1443911617.jpg?compression=lossy"
@@ -7572,7 +7572,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/1848/11366/glossy_wrap__88545.1558491854.jpg?compression=lossy"
@@ -8569,7 +8569,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Fast and fun emoto. We have the newest bikes at the best price.",
+   "short": "See photos, specs, stock and the current price of the Sur-Ron Light Bee X Black Edition electric dirt bike at Luna Cycle in El Segundo, California.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9288,7 +9288,7 @@
   {
    "id": null,
    "path": "/talaria-dnm-preload-knob/",
-   "name": "TALARIA DNM Preload Knob",
+   "name": "Talaria DNM Preload Knob",
    "brand": "Talaria",
    "sku": "TL-DNMF-FRKNB-XXX",
    "price": 10,
@@ -9303,7 +9303,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "TALARIA DNM Preload Knob. Official OEM Replacement DNM Knob for all USD-8 Forks Fits Mx3 and XXX. Shop at Luna Cycle.",
+   "short": "Talaria DNM Preload Knob. Official OEM Replacement DNM Knob for all USD-8 Forks Fits Mx3 and XXX. Shop at Luna Cycle.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9418,7 +9418,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Factory Fork Axle. Works on all models except the MX5 Pro. Genuine Talaria e-moto parts, shipped from Luna Cycle in California.",
+   "short": "Talaria Factory Fork Axle. Works on all models except the MX5 Pro and Komodo. Genuine Talaria e-moto parts, shipped from Luna Cycle in California.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -9709,7 +9709,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2523/15748/TALARIA_GEARBOX_-_01__16560.1700176297.jpg?compression=lossy"
@@ -9922,7 +9922,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Horn. OEM replacement horn for all Talaria models. Plug N play Replacement. Shop at Luna Cycle.",
+   "short": "Talaria Horn. OEM replacement horn for all Talaria Sting and XXX models, not the Komodo. Plug N play Replacement. Shop at Luna Cycle.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -11317,7 +11317,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2683/16656/TALARIA_MX5_FRONT_BRAKE_LINE_-_01__36288.1730348411.jpg?compression=lossy"
@@ -11340,7 +11340,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2686/16668/TALARIA_MX5_EBRAKE_LEVER_-_01__88352.1730349013.jpg?compression=lossy"
@@ -12751,7 +12751,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria STING Factory Fork for Talaria and Surron. OEM Replacement Talaria Factory Fork for all Models of the Talaria except the MX5 Pro.",
+   "short": "Talaria STING Factory Fork for Talaria and Surron. OEM Replacement Talaria Factory Fork for the Talaria Sting MX3 and MX4 and XXX models. Not for the MX5 Pro or Komodo.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12812,7 +12812,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2479/15637/TALARIA_MX4_HEADLIGHT_KIT_-_04__27346.1698714993.jpg?compression=lossy"
@@ -13548,7 +13548,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2405/15258/TALARIA_STING_-_REAR_SEAT_MOUNT__54303.1696315872.jpg?compression=lossy"
@@ -13755,7 +13755,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2592/16082/TALARIA_SEAT_PLASTIC_COVER_-_01__93130.1706599116.jpg?compression=lossy"
@@ -13870,7 +13870,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2593/16086/TALARIA_BASH_GUARD_-_02__20254.1706599165.jpg?compression=lossy"
@@ -14016,7 +14016,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Sting Tilt Sensor. Official OEM Replacement Tilt/Dump sensor. Compatible with all Talaria bikes. Shop at Luna Cycle.",
+   "short": "Talaria Sting Tilt Sensor. Official OEM Replacement Tilt/Dump sensor. Compatible with all Talaria XXX and Sting models. Shop at Luna Cycle.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -14407,7 +14407,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria Temp Sensor Repair Kit. Temperature sensor repair kit allows users to crimp on a replacement resistor to a replace a faulty sensor.",
+   "short": "Talaria Temp Sensor Repair Kit. Temperature sensor repair kit allows users to crimp on a replacement resistor to replace a faulty sensor.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -14683,7 +14683,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria XXX Mini electric pit bike — a small-wheel e-moto with a 1500Wh pack that accepts full-size XXX wheel upgrades. Off-road use only, from Luna Cycle.",
+   "short": "The Talaria XXX Mini, also called the X3 Mini, has a 14-inch front and 12-inch rear wheel and accepts full-size XXX wheels. See the current price and stock.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -14798,7 +14798,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria XXX Pedal Kit. Mechanically functional pedal kit that adds fully working pedals to the XXX or XXX Pro. Comparable to the Kanawaba kit.",
+   "short": "Talaria XXX Pedal Kit. Mechanically functional pedal kit that adds fully working pedals to the XXX or XXX Pro. Comparable to the Kaniwaba kit.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -16492,7 +16492,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2371/15059/TALARIA_XXX_REAR_FENDER_-_02__92323.1692683486.jpg?compression=lossy"
@@ -16569,7 +16569,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria XXX Replacement Horn Switch. OEM Talaria XXX Horn / Light switch - NOT OEM BUT WORKS WITH XXX PRO. Shop at Luna Cycle.",
+   "short": "Talaria XXX Replacement Horn Switch. OEM Talaria XXX Horn / Light switch - does not fit the XXX Pro. Shop at Luna Cycle.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -17236,7 +17236,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "The Talaria XXX has been discontinued and replaced by the Talaria XXX Pro. Shop the XXX Pro, or find OEM parts, replacement batteries, chargers and support for your XXX.",
+   "short": "The Talaria XXX, also called the X3, is discontinued. See the XXX Pro (X3 Pro) that replaced it, or find specs, manuals, OEM parts and support for your X3.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -17259,7 +17259,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria XXX Pro electric dirt bike — the most powerful, longest-range emoto in its class at a groundbreaking price. In stock at Luna Cycle, ships immediately.",
+   "short": "The Talaria XXX Pro, also called the X3 Pro, has linkage rear suspension, a color display and knobby 19/17-inch tires. See the current price, stock and freight.",
    "desc": "",
    "videos": [],
    "cats": []

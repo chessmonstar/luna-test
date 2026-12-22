@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T19:50:20.063Z",
+ "fetchedAt": "2026-12-22T17:35:02.962Z",
  "origin": "https://lunacycle.com",
  "total": 884,
  "types": {
@@ -899,27 +899,19 @@
   ]
  },
  "brandNames": {
-  "/eride/": "ERide",
-  "/brands/Golden-Motor.html": "Golden Motor",
   "/brands/Cyclone.html": "Cyclone",
-  "/brands/CHAOYANG.html": "CHAOYANG",
-  "/brands/BROOKS.html": "BROOKS",
+  "/brands/Golden-Motor.html": "Golden Motor",
+  "/eride/": "E Ride Pro Electric Dirt Bikes",
   "/kinekt/": "KINEKT",
-  "/brands/KMC.html": "KMC",
-  "/brands/Bafang.html": "Bafang",
-  "/brands/SU%252dRON.html": "Sur-Ron Light Bee Parts & Upgrades",
-  "/magura/": "Magura"
+  "/brands/BROOKS.html": "BROOKS",
+  "/brands/CHAOYANG.html": "CHAOYANG"
  },
  "brandProducts": {
-  "/eride/": [],
-  "/brands/Golden-Motor.html": [],
   "/brands/Cyclone.html": [],
-  "/brands/CHAOYANG.html": [],
-  "/brands/BROOKS.html": [],
+  "/brands/Golden-Motor.html": [],
+  "/eride/": [],
   "/kinekt/": [],
-  "/brands/KMC.html": [],
-  "/brands/Bafang.html": [],
-  "/brands/SU%252dRON.html": [],
-  "/magura/": []
+  "/brands/BROOKS.html": [],
+  "/brands/CHAOYANG.html": []
  }
 }
