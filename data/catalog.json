@@ -1,14 +1,14 @@
 {
- "fetchedAt": "2026-12-22T17:34:04.394Z",
+ "fetchedAt": "2026-12-23T17:16:25.887Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
  "counts": {
-  "products": 738,
+  "products": 736,
   "categories": 50,
-  "requests": 793,
+  "requests": 791,
   "errors": 0,
-  "seconds": 72
+  "seconds": 94
  },
  "categories": [
   {
@@ -69,7 +69,7 @@
   },
   {
    "path": "/bbs02-chainrings/",
-   "name": "Chainrings",
+   "name": "Bafang BBS02 Chainrings",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -90,7 +90,7 @@
   },
   {
    "path": "/bbshd-chainrings/",
-   "name": "Chainrings",
+   "name": "Bafang BBSHD Chainrings",
    "crumbs": [],
    "desc": "",
    "products": []
@@ -557,7 +557,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/1857/11433/arctic_black_4awg__58809.1560319848.jpg?compression=lossy"
@@ -1216,29 +1216,6 @@
   },
   {
    "id": null,
-   "path": "/bafang-gear-sensor-extension-cable/",
-   "name": "Bafang 3-Pin Extension Cable for Gear Sensors, Throttles and E-Brakes",
-   "brand": "Bafang",
-   "sku": "",
-   "price": 10,
-   "was": null,
-   "from": false,
-   "high": null,
-   "avail": "in",
-   "stock": null,
-   "imgs": [
-    "products/474/2867/40_speedo_extension_1__23611.1463106203.jpg?compression=lossy"
-   ],
-   "crumbs": [],
-   "opts": [],
-   "otherOpts": false,
-   "short": "Bafang Gear Sensor Extension Cable. 40\" Bafang three-pin cable extender. Extend your throttle, gear sensor, ebrakes or ebrake sensors (they all use.",
-   "desc": "",
-   "videos": [],
-   "cats": []
-  },
-  {
-   "id": null,
    "path": "/bafang-half-grip-twist-throttle-right-side-1/",
    "name": "Bafang Right Half-Twist Throttle with Matching Left Grip | BBS02 and BBSHD",
    "brand": "",
@@ -1316,7 +1293,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/1965/12202/bare_yellow_connector_03__87464.1586399591.jpg?compression=lossy"
@@ -2278,7 +2255,7 @@
    "name": "Luna 220 mm Rear Brake Rotor Kit for Sur-Ron Light Bee X",
    "brand": "Luna Cycle",
    "sku": "",
-   "price": 50,
+   "price": 60,
    "was": null,
    "from": false,
    "high": null,
@@ -3049,7 +3026,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Electro & Co The Rizzler electric pit bike — a stunt-ready mini e-moto with three ride modes, set up to ride out of the crate. Off-road use only, Luna Cycle.",
+   "short": "The Electro & Co Rizzler has a removable 60V 26Ah battery, 5 kW of peak power and three ride modes. Off-road only, riders 16 and older. See price and stock.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -3072,7 +3049,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Electro & Co The Rizzler Sport Electric Mini Bike. The mini bike, reimagined. Born from the DNA of the ETM RTR pit bike, the Rizzler Sport pairs.",
+   "short": "The Electro & Co Rizzler Sport has a removable 72V 25Ah battery, 8 kW of peak power and three ride modes. Off-road only, riders 16 and older.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -3095,7 +3072,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "ERide Mini R electric pit bike — a lightweight 72V e-moto with big-bike DNA for newer and smaller off-road riders. Off-road use only, from Luna Cycle.",
+   "short": "The E Ride Pro Mini R has a 26.7-inch seat, a swappable 72V 30Ah battery and a factory limit of about 20 mph. Off-road only, riders 16 and older.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -3118,7 +3095,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "ERide PRO 4.0 electric dirt bike — a full-size e-moto with integrated smart battery and trail-ready long-travel suspension. Off-road use only, from Luna Cycle.",
+   "short": "The E Ride Pro 4.0 has 18 kW of peak power, Race mode and a swappable 72V 50Ah battery. Off-road only, riders 16 and older. See price and stock.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -3141,7 +3118,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "ERide Pro SS 3.0 electric dirt bike — a 72V e-moto with a swappable pack and adjustable sport suspension for trail and track. Off-road use only, Luna Cycle.",
+   "short": "The E Ride Pro SS 3.0 has 15.8 kW of peak power, a swappable 72V 50Ah battery and a 32.7-inch seat. Off-road only, riders 16 and older.",
    "desc": "",
    "videos": [],
    "cats": []
@@ -3175,7 +3152,7 @@
    "name": "Luna Float Seat for Talaria XXX Pro (Vinyl)",
    "brand": "Luna Cycle",
    "sku": "",
-   "price": 95,
+   "price": 51.5,
    "was": null,
    "from": false,
    "high": null,
@@ -3455,7 +3432,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2225/14141/koolstop_enduro_brake_pads__93958.1653015807.png?compression=lossy"
@@ -5663,7 +5640,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1680/10353/luna_narrowwide_black__54696.1539732331.jpg?compression=lossy"
@@ -6031,7 +6008,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1184/7405/CNC_BELL-1-3__75971.1489367870.jpg?compression=lossy"
@@ -6123,7 +6100,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2014/12602/X1_SHORT_CRANK_ARMS_02__50784.1597804686.jpg?compression=lossy"
@@ -7472,29 +7449,6 @@
   },
   {
    "id": null,
-   "path": "/secret2/",
-   "name": "#### Secret",
-   "brand": "",
-   "sku": "LUDI-50AMP",
-   "price": 250,
-   "was": null,
-   "from": false,
-   "high": null,
-   "avail": "out",
-   "stock": null,
-   "imgs": [
-    "products/975/8525/image_7781__66839.1498169705.jpg?compression=lossy"
-   ],
-   "crumbs": [],
-   "opts": [],
-   "otherOpts": false,
-   "short": "#### Secret. This listing is hidden/restricted for a reason. Must get pre-approval from Eric or Gary to buy this unit before order is placed.",
-   "desc": "",
-   "videos": [],
-   "cats": []
-  },
-  {
-   "id": null,
    "path": "/shark-discharge-retrofit-connector/",
    "name": "Shark Four-Pin Battery Discharge Retrofit Connector",
    "brand": "",
@@ -8308,7 +8262,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2088/13147/surron_stem_04__66083.1607998290.jpg?compression=lossy"
@@ -9226,7 +9180,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2766/17309/TALARIA_FORK_-_DNM_BRAKE_ADAPTER_03__11728.1772243083.jpg?compression=lossy"
@@ -9663,7 +9617,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2373/15071/TALARIA_STING_FRONT_FENDER_-_01__75049.1692684496.jpg?compression=lossy"
@@ -9803,7 +9757,9 @@
    "high": null,
    "avail": "in",
    "stock": null,
-   "imgs": [],
+   "imgs": [
+    "products/2953/17682/C434E55A-9488-4A88-B0C7-999DB6C63C61__52423.1797972729.jpg?compression=lossy"
+   ],
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
@@ -11731,7 +11687,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2883/17553/IMG_3291__66821.1788482672.JPG?compression=lossy"
@@ -11831,7 +11787,7 @@
    "crumbs": [],
    "opts": [],
    "otherOpts": false,
-   "short": "Talaria OEM M10 nut, sold individually. Thread pitch is under review: confirm the pitch of your mating hardware with Luna Support before ordering. Thi...",
+   "short": "Talaria OEM M10 nut, sold individually. Confirm the thread pitch of your mating hardware with Luna Support before ordering. This nut appears in severa...",
    "desc": "",
    "videos": [],
    "cats": []
@@ -12812,7 +12768,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2479/15637/TALARIA_MX4_HEADLIGHT_KIT_-_04__27346.1698714993.jpg?compression=lossy"

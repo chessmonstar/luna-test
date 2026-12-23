@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-22T17:35:02.962Z",
+ "fetchedAt": "2026-12-23T17:17:24.263Z",
  "origin": "https://lunacycle.com",
- "total": 884,
+ "total": 882,
  "types": {
   "pages": [
    "/",
@@ -381,6 +381,7 @@
    "/luna-surron-stainless-steel-bash-guard/",
    "/talaria-mx5-programmer-box/",
    "/luna-narrow-wide-104-bcd-42t-chainring/",
+   "/48v-standard-lithium-charger-with-mini-xlr/",
    "/parts/bafang-parts/bbs02-parts/bafang-replacement-bbs02-secondary-reduction-gear-cover/",
    "/talaria-sting-headset-bearing-kit/",
    "/kool-stop-for-luna-enduro-sram-guide-brake-pads/",
@@ -396,8 +397,6 @@
    "/bafang-throttle-3-pin-female-bare-connector/",
    "/talaria-xxx-pro-toolkit/",
    "/talaria-xxx-pro-battery-lid-bolt/",
-   "/48v-standard-lithium-charger-with-mini-xlr/",
-   "/secret2/",
    "/talaria-xxx-pro-upper-motor-bushing/",
    "/talaria-socket-cap-bolt-m8x50/",
    "/talaria-mx4-light-harness-adapter/",
@@ -686,6 +685,7 @@
    "/luna-cnc-brake-adapter-for-220mm-disc-brake/",
    "/copy-of-luna-pro-riser-handlebars-for-sur-ron-1/",
    "/talaria-brake-caliper/",
+   "/talaria-sting-dc-converter/",
    "/talaria-mx5-replacement-peg/",
    "/talaria-xxx-pro-small-triangle-rear-linkage/",
    "/talaria-sting-gearbox-mounts/",
@@ -699,8 +699,6 @@
    "/batteries/wires/10-gauge-silicone-insulated-wire-per-meter/",
    "/luna-x1-x2-replacement-headset/",
    "/z1-apollo-apex-ultra-motor-beauty-cover/",
-   "/bafang-gear-sensor-extension-cable/",
-   "/talaria-sting-dc-converter/",
    "/talaria-sting-socket-cap-motor-screw-m8x75/",
    "/talaria-sting-and-xxx-220mm-rotor/",
    "/talaria-mx3-mx4-and-xxx-dash-display/",
@@ -900,16 +898,16 @@
  },
  "brandNames": {
   "/brands/Cyclone.html": "Cyclone",
-  "/brands/Golden-Motor.html": "Golden Motor",
   "/eride/": "E Ride Pro Electric Dirt Bikes",
+  "/brands/Golden-Motor.html": "Golden Motor",
   "/kinekt/": "KINEKT",
   "/brands/BROOKS.html": "BROOKS",
   "/brands/CHAOYANG.html": "CHAOYANG"
  },
  "brandProducts": {
   "/brands/Cyclone.html": [],
-  "/brands/Golden-Motor.html": [],
   "/eride/": [],
+  "/brands/Golden-Motor.html": [],
   "/kinekt/": [],
   "/brands/BROOKS.html": [],
   "/brands/CHAOYANG.html": []
