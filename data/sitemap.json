@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T17:15:59.625Z",
+ "fetchedAt": "2026-12-26T16:23:36.890Z",
  "origin": "https://lunacycle.com",
  "total": 882,
  "types": {
@@ -898,24 +898,22 @@
  },
  "brandNames": {
   "/brands/Cyclone.html": "Cyclone",
-  "/brands/Golden-Motor.html": "Golden Motor",
   "/eride/": "E Ride Pro Electric Dirt Bikes",
+  "/brands/Golden-Motor.html": "Golden Motor",
   "/brands/CHAOYANG.html": "CHAOYANG",
   "/kinekt/": "KINEKT",
   "/brands/BROOKS.html": "BROOKS",
   "/brands/Bafang.html": "Bafang",
-  "/brands/KMC.html": "KMC",
-  "/brands/SU%252dRON.html": "Sur-Ron Light Bee Parts & Upgrades"
+  "/brands/KMC.html": "KMC"
  },
  "brandProducts": {
   "/brands/Cyclone.html": [],
-  "/brands/Golden-Motor.html": [],
   "/eride/": [],
+  "/brands/Golden-Motor.html": [],
   "/brands/CHAOYANG.html": [],
   "/kinekt/": [],
   "/brands/BROOKS.html": [],
   "/brands/Bafang.html": [],
-  "/brands/KMC.html": [],
-  "/brands/SU%252dRON.html": []
+  "/brands/KMC.html": []
  }
 }
