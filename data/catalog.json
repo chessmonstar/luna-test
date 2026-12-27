@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T16:22:40.585Z",
+ "fetchedAt": "2026-12-27T16:58:47.162Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 791,
   "errors": 0,
-  "seconds": 84
+  "seconds": 71
  },
  "categories": [
   {
@@ -8737,29 +8737,6 @@
   },
   {
    "id": null,
-   "path": "/talaria-brake-caliper-bolt-m6x30/",
-   "name": "Talaria OEM M6 × 30 Brake Caliper Mounting Bolt | XXX and FAST Brakes",
-   "brand": "Talaria",
-   "sku": "TL-BRKE-HWSH1-XXX",
-   "price": 1,
-   "was": null,
-   "from": false,
-   "high": null,
-   "avail": "in",
-   "stock": null,
-   "imgs": [
-    "products/2946/17669/IMG_5554__34266.1795826372.png?compression=lossy"
-   ],
-   "crumbs": [],
-   "opts": [],
-   "otherOpts": false,
-   "short": "Replace a damaged or missing caliper mounting bolt with the original Talaria hardware. Match your brake assembly and original bolt length before order...",
-   "desc": "",
-   "videos": [],
-   "cats": []
-  },
-  {
-   "id": null,
    "path": "/talaria-brake-caliper/",
    "name": "Talaria Brake Caliper",
    "brand": "Talaria",
@@ -11817,6 +11794,29 @@
   },
   {
    "id": null,
+   "path": "/talaria-oem-m6-30-brake-caliper-mounting-bolt/",
+   "name": "Talaria OEM M6 × 30 Brake Caliper Mounting Bolt",
+   "brand": "Talaria",
+   "sku": "TL-BRKE-HWSH1-XXX",
+   "price": 1,
+   "was": null,
+   "from": false,
+   "high": null,
+   "avail": "in",
+   "stock": null,
+   "imgs": [
+    "products/2946/17669/IMG_5554__34266.1795826372.png?compression=lossy"
+   ],
+   "crumbs": [],
+   "opts": [],
+   "otherOpts": false,
+   "short": "Replace a damaged or missing caliper mounting bolt with the original Talaria hardware. Match your brake assembly and original bolt length before order...",
+   "desc": "",
+   "videos": [],
+   "cats": []
+  },
+  {
+   "id": null,
    "path": "/talaria-pan-head-screw-st4-8x13/",
    "name": "Talaria ST4.8 × 13 mm Self-Tapping Pan Head Screw | OEM Bodywork Hardware",
    "brand": "Talaria",
@@ -14792,7 +14792,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "out",
+   "avail": "in",
    "stock": null,
    "imgs": [
     "products/2787/17434/IMG_2937__62322.1787703579.jpg?compression=lossy"

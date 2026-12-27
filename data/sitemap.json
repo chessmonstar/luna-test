@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T16:23:36.890Z",
+ "fetchedAt": "2026-12-27T16:59:43.770Z",
  "origin": "https://lunacycle.com",
  "total": 882,
  "types": {
@@ -273,7 +273,7 @@
    "/luna-fixed-replacement-front-spoke/",
    "/luna-fixed-replacement-bare-motor/",
    "/talaria-kickstand-spring-short-pin/",
-   "/talaria-brake-caliper-bolt-m6x30/",
+   "/talaria-oem-m6-30-brake-caliper-mounting-bolt/",
    "/talaria-kickstand-spring/",
    "/copy-of-canecreek-thudbuster-shim-27-2-28-6/",
    "/talaria-sting-battery-lid-label/",
@@ -902,9 +902,7 @@
   "/brands/Golden-Motor.html": "Golden Motor",
   "/brands/CHAOYANG.html": "CHAOYANG",
   "/kinekt/": "KINEKT",
-  "/brands/BROOKS.html": "BROOKS",
-  "/brands/Bafang.html": "Bafang",
-  "/brands/KMC.html": "KMC"
+  "/brands/BROOKS.html": "BROOKS"
  },
  "brandProducts": {
   "/brands/Cyclone.html": [],
@@ -912,8 +910,6 @@
   "/brands/Golden-Motor.html": [],
   "/brands/CHAOYANG.html": [],
   "/kinekt/": [],
-  "/brands/BROOKS.html": [],
-  "/brands/Bafang.html": [],
-  "/brands/KMC.html": []
+  "/brands/BROOKS.html": []
  }
 }
