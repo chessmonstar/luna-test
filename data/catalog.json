@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T16:58:47.162Z",
+ "fetchedAt": "2026-12-28T20:50:09.300Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 791,
   "errors": 0,
-  "seconds": 71
+  "seconds": 88
  },
  "categories": [
   {
@@ -9594,7 +9594,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2373/15071/TALARIA_STING_FRONT_FENDER_-_01__75049.1692684496.jpg?compression=lossy"
