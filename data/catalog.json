@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T17:59:40.777Z",
+ "fetchedAt": "2026-12-30T17:41:31.528Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 791,
   "errors": 0,
-  "seconds": 92
+  "seconds": 71
  },
  "categories": [
   {
@@ -3593,7 +3593,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1260/7810/BBSXX_LUNA_750_DISPLAY-1-12__21657.1513326783.jpg?compression=lossy"
@@ -9663,7 +9663,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2425/15322/TALARIA_XXX_GRIPS_-_BLACK_01__79339.1696465662.jpg?compression=lossy"

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T18:00:36.817Z",
+ "fetchedAt": "2026-12-30T17:42:27.936Z",
  "origin": "https://lunacycle.com",
  "total": 882,
  "types": {
@@ -901,19 +901,15 @@
   "/eride/": "E Ride Pro Electric Dirt Bikes",
   "/brands/Golden-Motor.html": "Golden Motor",
   "/brands/CHAOYANG.html": "CHAOYANG",
-  "/brands/BROOKS.html": "BROOKS",
   "/kinekt/": "KINEKT",
-  "/brands/KMC.html": "KMC",
-  "/brands/Bafang.html": "Bafang"
+  "/brands/BROOKS.html": "BROOKS"
  },
  "brandProducts": {
   "/brands/Cyclone.html": [],
   "/eride/": [],
   "/brands/Golden-Motor.html": [],
   "/brands/CHAOYANG.html": [],
-  "/brands/BROOKS.html": [],
   "/kinekt/": [],
-  "/brands/KMC.html": [],
-  "/brands/Bafang.html": []
+  "/brands/BROOKS.html": []
  }
 }
