@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T17:41:31.528Z",
+ "fetchedAt": "2026-12-31T17:54:19.279Z",
  "origin": "https://lunacycle.com",
  "banner": "",
  "nav": [],
@@ -8,7 +8,7 @@
   "categories": 50,
   "requests": 791,
   "errors": 0,
-  "seconds": 71
+  "seconds": 64
  },
  "categories": [
   {
@@ -1983,7 +1983,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/1013/11053/BSB-1__78855.1710192955.png?compression=lossy"
@@ -12837,7 +12837,7 @@
    "was": null,
    "from": false,
    "high": null,
-   "avail": "in",
+   "avail": "out",
    "stock": null,
    "imgs": [
     "products/2412/15285/TALARIA_-_GEAR_OIL__75884.1696316793.jpg?compression=lossy"
